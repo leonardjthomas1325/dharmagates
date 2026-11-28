@@ -1,0 +1,1462 @@
+[
+ [
+  "\"La 3D n’a pas pu se charger.\"",
+  "\"The 3D view could not load.\""
+ ],
+ [
+  "\"Trait de craie\"",
+  "\"Chalk line\""
+ ],
+ [
+  "\"Couture au point de rakusu : un point tous les 4 mm\"",
+  "\"Seam in rakusu stitch: one stitch every 4 mm\""
+ ],
+ [
+  "`Digue horizontale de la bande ${b.id} : 2,5 cm du tissu de ${b.top}, qui recouvre ${b.bot}`",
+  "`Horizontal dike of strip ${b.id}: 2.5 cm of the ${b.top} fabric, covering ${b.bot}`"
+ ],
+ [
+  "`Digue verticale : 2,5 cm de la bande ${b.id} (${nm}) qui recouvrent la bande voisine`",
+  "`Vertical dike: 2.5 cm of strip ${b.id} (${nm}) covering the neighbouring strip`"
+ ],
+ [
+  "`${nm} · partie cachée sous la bande voisine (2,5 cm + 1 cm de marge)`",
+  "`${nm} · part hidden under the neighbouring strip (2.5 cm + 1 cm allowance)`"
+ ],
+ [
+  "`${nm} · ${nm[0]===\"A\"||nm[0]===\"C\"?\"pièce courte\":\"pièce longue\"} de la bande ${b.id}`",
+  "`${nm} · ${nm[0]===\"A\"||nm[0]===\"C\"?\"short piece\":\"long piece\"} of strip ${b.id}`"
+ ],
+ [
+  "\"Ourlet de 1 cm : la digue horizontale va jusqu’au bord\"",
+  "\"1 cm hem: the horizontal dike runs to the edge\""
+ ],
+ [
+  "\"Ourlet de 1 cm : à plat d’abord, puis replié sous le bord de la digue verticale\"",
+  "\"1 cm hem: flat at first, then folded under the edge of the vertical dike\""
+ ],
+ [
+  "\"Marge de 1 cm : au-delà de la première couture, elle reste couchée sous la digue verticale\"",
+  "\"1 cm allowance: beyond the first seam, it stays lying under the vertical dike\""
+ ],
+ [
+  "`Cadre E, ${front?\"face avant\":\"face arrière\"} : ${n}, 4 cm de large`",
+  "`Frame E, ${front?\"front face\":\"back face\"}: ${n}, 4 cm wide`"
+ ],
+ [
+  "\"côté du haut\"",
+  "\"top side\""
+ ],
+ [
+  "\"côté du bas\"",
+  "\"bottom side\""
+ ],
+ [
+  "\"côté gauche\"",
+  "\"left side\""
+ ],
+ [
+  "\"côté droit\"",
+  "\"right side\""
+ ],
+ [
+  "\"Couture de l’angle, à 45°\"",
+  "\"Corner seam, at 45°\""
+ ],
+ [
+  "\"Coton blanc, 20 × 30 cm, glissé sous la soie pour que l’encre ne traverse pas\"",
+  "\"White cotton, 20 × 30 cm, slipped under the silk so the ink does not go through\""
+ ],
+ [
+  "\"Soie blanche, 20 × 30 cm : l’enseignant y calligraphie le nom, la date, le lieu et pose les sceaux\"",
+  "\"White silk, 20 × 30 cm: the teacher writes the name, the date and the place on it and applies the seals\""
+ ],
+ [
+  "`Petit carré F${k+1} : 2,5 × 2,5 cm (coupé 4 × 4), à cheval sur l’angle intérieur du cadre`",
+  "`Small square F${k+1}: 2.5 × 2.5 cm (cut 4 × 4), straddling the inner corner of the frame`"
+ ],
+ [
+  "\"Couture du carré : visible aussi au dos, où elle dessine un carré régulier\"",
+  "\"Seam of the square: also visible on the back, where it draws a neat square\""
+ ],
+ [
+  "\"extérieure\"",
+  "\"outer\""
+ ],
+ [
+  "\"intérieure\"",
+  "\"inner\""
+ ],
+ [
+  "`Bretelle ${nm} : 95 × 4 cm finie (coupée 97 × 10). Elle recouvre le cadre sur 4 cm.`",
+  "`${nm} strap: 95 × 4 cm finished (cut 97 × 10). It covers the frame over 4 cm.`"
+ ],
+ [
+  "\"Couture des bretelles : le long du bord du haut du rakusu, à 4 cm du bout de la bretelle\"",
+  "\"Strap seam: along the top edge of the rakusu, 4 cm from the end of the strap\""
+ ],
+ [
+  "\"Pièce du cou (« pièce Soto ») : 9,5 × 10 cm finie (coupée 21 × 22). Les deux bretelles passent dedans.\"",
+  "\"Neck piece: 9.5 × 10 cm finished (cut 21 × 22). Both straps pass through it.\""
+ ],
+ [
+  "\"Le petit carré se coud à cheval sur l’angle intérieur du cadre, à travers toutes les épaisseurs\"",
+  "\"The small square is sewn astride the inner corner of the frame, through all the layers\""
+ ],
+ [
+  "\"Le cadre est une seule bande pliée : sa face avant et sa face arrière se rejoignent sur le bord extérieur\"",
+  "\"The frame is a single folded strip: its front and back faces meet on the outer edge\""
+ ],
+ [
+  "\"La soie se glisse sous la face arrière du cadre, qui la recouvre de 1,25 cm sur les côtés et de 1,75 cm en haut et en bas\"",
+  "\"The silk slips under the back face of the frame, which covers it by 1.25 cm on the sides and 1.75 cm at top and bottom\""
+ ],
+ [
+  "\"La bretelle se pose sur le côté du haut du cadre et le recouvre sur ses 4 cm\"",
+  "\"The strap lies on the top side of the frame and covers its 4 cm\""
+ ],
+ [
+  "`Aiguille de pin, passage ${k+1} sur 12 (${front?\"devant\":\"derrière\"})`",
+  "`Pine needle, pass ${k+1} of 12 (${front?\"front\":\"back\"})`"
+ ],
+ [
+  "`<table><thead><tr><th>Pièce</th><th>Nb</th><th>Coupe</th><th>Visible une fois cousue</th></tr></thead><tbody>\n<tr><td>A (A1, A2, A3)</td><td>3</td><td>9 × 10,5</td><td>4,5 de haut (+ 2,5 de digue ou cachés)</td></tr>\n<tr><td>B (B1, B2, B3)</td><td>3</td><td>14 × 10,5</td><td>9,5 de haut (+ 2,5)</td></tr>\n<tr><td>C (C1, C2)</td><td>2</td><td>9 × 8</td><td>4,5 de haut (+ 2,5 de digue)</td></tr>\n<tr><td>D (D1, D2)</td><td>2</td><td>14 × 8</td><td>9,5 de haut (+ 2,5 cachés)</td></tr>\n<tr><td>Cadre E</td><td>1</td><td>125 × 10</td><td>4 de large, sur les deux faces</td></tr>\n<tr><td>Bretelles</td><td>2</td><td>97 × 10</td><td>95 × 4</td></tr>\n<tr><td>Pièce du cou</td><td>1</td><td>21 × 22</td><td>environ 9,5 × 10</td></tr>\n<tr><td>Petits carrés F</td><td>4</td><td>4 × 4</td><td>2,5 × 2,5</td></tr>\n<tr><td>Soie du dos</td><td>1</td><td>20 × 30</td><td>dans le cadre arrière</td></tr>\n<tr><td>Pochette + soie</td><td>1 + 1</td><td>30 × 30</td><td></td></tr></tbody></table>`",
+  "`<table><thead><tr><th>Piece</th><th>Qty</th><th>Cut</th><th>Visible once sewn</th></tr></thead><tbody>\n<tr><td>A (A1, A2, A3)</td><td>3</td><td>9 × 10.5</td><td>4.5 high (+ 2.5 of dike or hidden)</td></tr>\n<tr><td>B (B1, B2, B3)</td><td>3</td><td>14 × 10.5</td><td>9.5 high (+ 2.5)</td></tr>\n<tr><td>C (C1, C2)</td><td>2</td><td>9 × 8</td><td>4.5 high (+ 2.5 of dike)</td></tr>\n<tr><td>D (D1, D2)</td><td>2</td><td>14 × 8</td><td>9.5 high (+ 2.5 hidden)</td></tr>\n<tr><td>Frame E</td><td>1</td><td>125 × 10</td><td>4 wide, on both faces</td></tr>\n<tr><td>Straps</td><td>2</td><td>97 × 10</td><td>95 × 4</td></tr>\n<tr><td>Neck piece</td><td>1</td><td>21 × 22</td><td>about 9.5 × 10</td></tr>\n<tr><td>Small squares F</td><td>4</td><td>4 × 4</td><td>2.5 × 2.5</td></tr>\n<tr><td>Back silk</td><td>1</td><td>20 × 30</td><td>inside the back frame</td></tr>\n<tr><td>Case + silk</td><td>1 + 1</td><td>30 × 30</td><td></td></tr></tbody></table>`"
+ ],
+ [
+  "\"Vue d’ensemble\"",
+  "\"Overview\""
+ ],
+ [
+  "\"Le rakusu terminé\"",
+  "\"The finished rakusu\""
+ ],
+ [
+  "`<p>Un rectangle de <strong>35,5 × 24,5 cm</strong> : un centre fait de neuf pièces, entouré d’un cadre de 4 cm. Quatre petits carrés marquent les angles. Deux bretelles partent des coins du haut et passent dans la pièce du cou, brodée de l’aiguille de pin.</p><p>Les couches s’écartent puis se referment. Pousse le curseur « Éclaté » pour les garder séparées, et fais tourner la vue. Des traits fins relient alors chaque pièce à l’endroit où elle se coud.</p>`",
+  "`<p>A rectangle of <strong>35.5 × 24.5 cm</strong>: a centre made of nine pieces, surrounded by a 4 cm frame. Four small squares mark the corners. Two straps leave the top corners and pass through the neck piece, which is embroidered with the pine needle.</p><p>The layers move apart, then close again. Push the “Exploded” slider to keep them apart, and turn the view. Thin lines then link each piece to the place where it is sewn.</p>`"
+ ],
+ [
+  "\"Rakusu : 35,5 × 24,5\"",
+  "\"Rakusu: 35.5 × 24.5\""
+ ],
+ [
+  "\"Centre : 27,5 × 16,5\"",
+  "\"Centre: 27.5 × 16.5\""
+ ],
+ [
+  "\"Cadre : 4 de large\"",
+  "\"Frame: 4 wide\""
+ ],
+ [
+  "\"Bretelles : 95 × 4, posées sur les 4 cm du cadre\"",
+  "\"Straps: 95 × 4, laid over the 4 cm of the frame\""
+ ],
+ [
+  "\"Le centre : cinq bandes, neuf pièces\"",
+  "\"The centre: five strips, nine pieces\""
+ ],
+ [
+  "`<p>Cinq bandes verticales. Chacune a une pièce courte (4,5 cm visibles) et une pièce longue (9,5 cm visibles), séparées par une digue de 2,5 cm.</p><p>Au centre et sur les côtés, la pièce courte est en haut (A1, C1, C2). Sur les bandes 2 et 4, la longue est en haut (B2, B3). La bande du centre recouvre ses voisines, qui recouvrent les bandes extérieures.</p>`",
+  "`<p>Five vertical strips. Each has a short piece (4.5 cm visible) and a long piece (9.5 cm visible), separated by a 2.5 cm dike.</p><p>In the centre and on the sides, the short piece is at the top (A1, C1, C2). On strips 2 and 4, the long one is at the top (B2, B3). The centre strip covers its neighbours, which cover the outer strips.</p>`"
+ ],
+ [
+  "\"Largeur : 3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 = 27,5\"",
+  "\"Width: 3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 = 27.5\""
+ ],
+ [
+  "\"Hauteur : 4,5 + 2,5 + 9,5 = 16,5\"",
+  "\"Height: 4.5 + 2.5 + 9.5 = 16.5\""
+ ],
+ [
+  "\"Marge de 1 cm tout autour, cachée sous le cadre\"",
+  "\"1 cm allowance all round, hidden under the frame\""
+ ],
+ [
+  "\"Le dos\"",
+  "\"The back\""
+ ],
+ [
+  "`<p>Au dos, une soie blanche de 20 × 30 cm, tenue par la face arrière du cadre. L’enseignant y écrit le nom reçu, la date et le lieu, une phrase d’un maître ancien, et y pose les sceaux.</p><p>Les deux faces ne sont pas cousues l’une à l’autre au centre : ce sont les coutures du cadre et les petits carrés qui les tiennent ensemble.</p>`",
+  "`<p>On the back, a white silk of 20 × 30 cm, held by the back face of the frame. The teacher writes on it the name received, the date and the place, a phrase from an old master, and applies the seals.</p><p>The two faces are not sewn to each other in the centre: the frame seams and the small squares hold them together.</p>`"
+ ],
+ [
+  "\"Soie : 20 × 30\"",
+  "\"Silk: 20 × 30\""
+ ],
+ [
+  "\"Coton blanc dessous, même taille\"",
+  "\"White cotton underneath, same size\""
+ ],
+ [
+  "\"Où chaque pièce se rattache\"",
+  "\"Where each piece attaches\""
+ ],
+ [
+  "`<p>Les cotes orange donnent la place de chaque pièce par rapport au bord intérieur du cadre et aux coins du rakusu.</p><p><strong>Petits carrés</strong> : ils dépassent d’environ 0,8 cm sur le cadre (un tiers du carré, à confirmer) et de 1,7 cm sur le centre, dans les deux sens. <strong>Bretelles</strong> : côte à côte, 4 cm chacune, la première au ras du bord extérieur. Elles recouvrent le côté du haut du cadre sur ses 4 cm. <strong>Centre</strong> : il passe de 1 cm sous le cadre, tout autour.</p><p>Pousse le curseur « Éclaté » : un trait fin relie chaque pièce à l’endroit où elle se coud.</p>`",
+  "`<p>The orange dimensions give the place of each piece relative to the inner edge of the frame and to the corners of the rakusu.</p><p><strong>Small squares</strong>: they overlap the frame by about 0.8 cm (a third of the square, to be confirmed) and the centre by 1.7 cm, in both directions. <strong>Straps</strong>: side by side, 4 cm each, the first one flush with the outer edge. They cover the 4 cm of the top side of the frame. <strong>Centre</strong>: it goes 1 cm under the frame, all round.</p><p>Push the “Exploded” slider: a thin line links each piece to the place where it is sewn.</p>`"
+ ],
+ [
+  "\"Carré : environ 0,8 sur le cadre + 1,7 sur le centre\"",
+  "\"Square: about 0.8 on the frame + 1.7 on the centre\""
+ ],
+ [
+  "\"Bretelles : 0 à 4 et 4 à 8 cm du coin\"",
+  "\"Straps: 0 to 4 and 4 to 8 cm from the corner\""
+ ],
+ [
+  "\"Recouvrement des bretelles : 4 cm de haut\"",
+  "\"Strap overlap: 4 cm high\""
+ ],
+ [
+  "\"Centre : 1 cm caché sous le cadre\"",
+  "\"Centre: 1 cm hidden under the frame\""
+ ],
+ [
+  "\"Soie sous le cadre arrière : 1,25 sur les côtés, 1,75 en haut et en bas\"",
+  "\"Silk under the back frame: 1.25 on the sides, 1.75 at top and bottom\""
+ ],
+ [
+  "\"cadre E\"",
+  "\"frame E\""
+ ],
+ [
+  "\"bretelle extérieure\"",
+  "\"outer strap\""
+ ],
+ [
+  "\"bretelle intérieure\"",
+  "\"inner strap\""
+ ],
+ [
+  "\"pièce du cou\"",
+  "\"neck piece\""
+ ],
+ [
+  "\"le centre passe de 1 cm sous le cadre\"",
+  "\"the centre goes 1 cm under the frame\""
+ ],
+ [
+  "\"carré : même débord\"",
+  "\"square: same overlap\""
+ ],
+ [
+  "\"bretelle ext.\"",
+  "\"outer strap\""
+ ],
+ [
+  "\"bretelle int.\"",
+  "\"inner strap\""
+ ],
+ [
+  "\"soie (calligraphie)\"",
+  "\"silk (calligraphy)\""
+ ],
+ [
+  "\"cadre, face arrière\"",
+  "\"frame, back face\""
+ ],
+ [
+  "\"1. Coupe\"",
+  "\"1. Cutting\""
+ ],
+ [
+  "\"Le plan de coupe\"",
+  "\"The cutting layout\""
+ ],
+ [
+  "`<p>Prévois au moins <strong>160 × 50 cm</strong> de tissu, plus de la soie blanche. Les pièces du rakusu tiennent dans 48,5 cm de large sur 125 cm de long, la longueur du cadre. Le reste de la longueur sert à la pochette (30 × 30).</p><p>Le dessin montre un tissu de 90 cm de large. À droite du pointillé, il reste 41,5 cm : assez pour la pochette, pas pour un second rakusu. Pour deux rakusu, prends 1 m de large.</p><p>Coupe toujours dans le <strong>droit-fil</strong> et écris à la craie le nom de chaque pièce dans sa marge.</p>`",
+  "`<p>Allow at least <strong>160 × 50 cm</strong> of fabric, plus some white silk. The pieces of the rakusu fit in 48.5 cm of width by 125 cm of length, the length of the frame. The rest of the length is used for the case (30 × 30).</p><p>The drawing shows a fabric 90 cm wide. To the right of the dotted line, 41.5 cm remain: enough for the case, not for a second rakusu. For two rakusu, take a width of 1 m.</p><p>Always cut on the <strong>straight grain</strong> and chalk the name of each piece in its allowance.</p>`"
+ ],
+ [
+  "\"Repasse le tissu.\"",
+  "\"Iron the fabric.\""
+ ],
+ [
+  "\"Trace toutes les pièces à la craie avant de couper.\"",
+  "\"Chalk all the pieces before cutting.\""
+ ],
+ [
+  "\"Coupe net, à angle droit.\"",
+  "\"Cut cleanly, at right angles.\""
+ ],
+ [
+  "\"Marque chaque pièce : A1, A2, A3, B1…\"",
+  "\"Mark each piece: A1, A2, A3, B1…\""
+ ],
+ [
+  "\"Tissu dessiné : 90 × 125\"",
+  "\"Fabric drawn: 90 × 125\""
+ ],
+ [
+  "\"Colonnes : 10,5 + 8 + 10 + 10 + 10 = 48,5\"",
+  "\"Columns: 10.5 + 8 + 10 + 10 + 10 = 48.5\""
+ ],
+ [
+  "\"Reste à droite : 41,5\"",
+  "\"Left over on the right: 41.5\""
+ ],
+ [
+  "\"Tissu : 90 cm de large. Le rakusu en prend 48,5 ; le reste donne la pochette (30 × 30).\"",
+  "\"Fabric: 90 cm wide. The rakusu takes 48.5; the rest gives the case (30 × 30).\""
+ ],
+ [
+  "`Petit carré F${i+1} : 4 × 4 cm`",
+  "`Small square F${i+1}: 4 × 4 cm`"
+ ],
+ [
+  "\"Bretelle : 97 × 10 cm\"",
+  "\"Strap: 97 × 10 cm\""
+ ],
+ [
+  "\"Cadre E : 125 × 10 cm\"",
+  "\"Frame E: 125 × 10 cm\""
+ ],
+ [
+  "\"Pièce du cou : 21 × 22 cm\"",
+  "\"Neck piece: 21 × 22 cm\""
+ ],
+ [
+  "\"reste : pochette 30 × 30\"",
+  "\"left over: case 30 × 30\""
+ ],
+ [
+  "\"2. Une digue\"",
+  "\"2. One dike\""
+ ],
+ [
+  "\"Les deux pièces de la bande du centre\"",
+  "\"The two pieces of the centre strip\""
+ ],
+ [
+  "`<p><strong>A1</strong>, la pièce courte, et <strong>B1</strong>, la pièce longue, endroit vers toi. A1 ira en haut et recouvrira B1.</p>`",
+  "`<p><strong>A1</strong>, the short piece, and <strong>B1</strong>, the long piece, right side facing you. A1 will go at the top and cover B1.</p>`"
+ ],
+ [
+  "\"Tracer deux lignes sur chaque pièce\"",
+  "\"Draw two lines on each piece\""
+ ],
+ [
+  "`<p>Sur A1 : une ligne à 1 cm du bas, une autre 2,5 cm plus haut. Il reste 5,5 cm au-dessus.</p><p>Sur B1 : une ligne à 1 cm du haut, une autre 2,5 cm plus bas. Il reste 10,5 cm en dessous.</p>`",
+  "`<p>On A1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On B1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`"
+ ],
+ [
+  "\"A1, depuis le bas : 1 · 2,5 · 5,5 = 9\"",
+  "\"A1, from the bottom: 1 · 2.5 · 5.5 = 9\""
+ ],
+ [
+  "\"B1, depuis le haut : 1 · 2,5 · 10,5 = 14\"",
+  "\"B1, from the top: 1 · 2.5 · 10.5 = 14\""
+ ],
+ [
+  "\"Rentrer 1 cm au bas de A1\"",
+  "\"Turn in 1 cm at the bottom of A1\""
+ ],
+ [
+  "`<p>Replie le centimètre du bas de A1 vers l’envers, sur la première ligne, et marque le pli au fer.</p>`",
+  "`<p>Fold the bottom centimetre of A1 to the wrong side, on the first line, and press the fold with the iron.</p>`"
+ ],
+ [
+  "\"Ourlet : 1 cm, vers l’envers\"",
+  "\"Hem: 1 cm, to the wrong side\""
+ ],
+ [
+  "\"Poser A1 sur B1, envers contre envers\"",
+  "\"Lay A1 on B1, wrong sides together\""
+ ],
+ [
+  "`<p>Retourne B1 et tourne-le tête en bas. Pose A1 dessus, endroit vers toi. Les deux envers se touchent.</p><p>La <strong>deuxième ligne de A1</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de B1</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p>`",
+  "`<p>Turn B1 over and upside down. Lay A1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of A1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of B1</strong> (1 cm from its edge). Pin through both lines.</p>`"
+ ],
+ [
+  "\"B1 dépasse de 1 cm sous la ligne\"",
+  "\"B1 extends 1 cm below the line\""
+ ],
+ [
+  "\"B1 monte de 13 cm au-dessus de la ligne\"",
+  "\"B1 rises 13 cm above the line\""
+ ],
+ [
+  "\"Première couture, sur la ligne\"",
+  "\"First seam, on the line\""
+ ],
+ [
+  "`<p>Couds sur la ligne au point de rakusu, à travers les deux tissus. Un droitier coud de droite à gauche.</p>`",
+  "`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`"
+ ],
+ [
+  "\"Un point tous les 4 mm environ\"",
+  "\"One stitch about every 4 mm\""
+ ],
+ [
+  "\"Couds d’un bord à l’autre, marges comprises\"",
+  "\"Sew from edge to edge, allowances included\""
+ ],
+ [
+  "\"Rabattre B1 vers le bas\"",
+  "\"Fold B1 down\""
+ ],
+ [
+  "`<p>Tire B1 par-derrière et rabats-le vers le bas : il prolonge A1, et son endroit redevient visible. Repasse devant et derrière.</p><p>La marge de 1 cm de B1 reste couchée vers le bas, enfermée entre la digue et B1.</p>`",
+  "`<p>Pull B1 from behind and fold it down: it continues A1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of B1 stays lying downwards, enclosed between the dike and B1.</p>`"
+ ],
+ [
+  "\"Sous la couture : 2,5 cm de A1 + son ourlet\"",
+  "\"Under the seam: 2.5 cm of A1 + its hem\""
+ ],
+ [
+  "\"Derrière : marge de B1, puis B1\"",
+  "\"Behind: allowance of B1, then B1\""
+ ],
+ [
+  "\"Deuxième couture, près du pli\"",
+  "\"Second seam, close to the fold\""
+ ],
+ [
+  "`<p>Couds le bord plié de A1 sur B1, à 1 ou 2 mm du pli. La digue est faite : 2,5 cm du tissu de A1, tenus par deux lignes de points.</p><p>B1 a perdu 2,5 cm sous la digue : il en reste 9,5 visibles.</p>`",
+  "`<p>Sew the folded edge of A1 onto B1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the A1 fabric, held by two lines of stitches.</p><p>B1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`"
+ ],
+ [
+  "\"La digue cousue passe en plus foncé\"",
+  "\"The sewn dike turns darker\""
+ ],
+ [
+  "\"A1 visible : 4,5 · digue : 2,5 · B1 visible : 9,5\"",
+  "\"A1 visible: 4.5 · dike: 2.5 · B1 visible: 9.5\""
+ ],
+ [
+  "\"Total : 16,5 (+ 1 de marge en haut et en bas)\"",
+  "\"Total: 16.5 (+ 1 of allowance at top and bottom)\""
+ ],
+ [
+  "\"En coupe\"",
+  "\"In section\""
+ ],
+ [
+  "`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : A1, l’ourlet de A1, la marge de B1, puis B1. Tous les bords coupés sont enfermés.</p><p>Pour les bandes 2 et 4, c’est l’inverse : la pièce longue (B2, B3) est en haut, porte l’ourlet et forme la digue sur A2 ou A3.</p>`",
+  "`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>For strips 2 and 4 it is the reverse: the long piece (B2, B3) is at the top, carries the hem and forms the dike over A2 or A3.</p>`"
+ ],
+ [
+  "\"Épaisseur affichée × 8\"",
+  "\"Thickness shown × 8\""
+ ],
+ [
+  "\"A1 · 4,5 cm visibles + 1 cm de marge en haut\"",
+  "\"A1 · 4.5 cm visible + 1 cm allowance at the top\""
+ ],
+ [
+  "\"A1 · ces 2,5 cm deviennent la digue\"",
+  "\"A1 · these 2.5 cm become the dike\""
+ ],
+ [
+  "\"A1 · ourlet de 1 cm replié vers l’envers\"",
+  "\"A1 · 1 cm hem folded to the wrong side\""
+ ],
+ [
+  "\"B1 · 2,5 cm qui resteront cachés sous la digue\"",
+  "\"B1 · 2.5 cm that will stay hidden under the dike\""
+ ],
+ [
+  "\"B1 · 9,5 cm visibles + 1 cm de marge en bas\"",
+  "\"B1 · 9.5 cm visible + 1 cm allowance at the bottom\""
+ ],
+ [
+  "\"B1 · marge de 1 cm, enfermée sous la digue\"",
+  "\"B1 · 1 cm allowance, enclosed under the dike\""
+ ],
+ [
+  "\"1 replié\"",
+  "\"1 folded\""
+ ],
+ [
+  "\"marge 1\"",
+  "\"allowance 1\""
+ ],
+ [
+  "\"à 1–2 mm du pli\"",
+  "\"1–2 mm from the fold\""
+ ],
+ [
+  "\"ourlet de A1 · 1 cm\"",
+  "\"hem of A1 · 1 cm\""
+ ],
+ [
+  "\"marge de B1 · 1 cm\"",
+  "\"allowance of B1 · 1 cm\""
+ ],
+ [
+  "\"digue (A1) · 2,5 cm\"",
+  "\"dike (A1) · 2.5 cm\""
+ ],
+ [
+  "\"3. Cinq bandes\"",
+  "\"3. Five strips\""
+ ],
+ [
+  "\"Cinq bandes, digues horizontales faites\"",
+  "\"Five strips, horizontal dikes done\""
+ ],
+ [
+  "`<p>Avant ce chapitre, chaque bande a reçu sa digue horizontale, avec les plis et les deux coutures du chapitre 2 : C1 sur D1, B2 sur A2, A1 sur B1, B3 sur A3, C2 sur D2. La pièce du haut recouvre toujours celle du bas.</p><p>Les côtés, eux, sont encore <strong>à plat</strong> : aucun pli vertical n’est fait. C’est le travail de ce chapitre.</p><p>Les bandes n’ont pas la même largeur de coupe : 10,5 cm pour les trois du milieu, 8 cm pour les deux extérieures.</p>`",
+  "`<p>Before this chapter, each strip has received its horizontal dike, with the folds and the two seams of chapter 2: C1 over D1, B2 over A2, A1 over B1, B3 over A3, C2 over D2. The top piece always covers the bottom one.</p><p>The sides are still <strong>flat</strong>: no vertical fold has been made. That is the work of this chapter.</p><p>The strips are not cut to the same width: 10.5 cm for the three middle ones, 8 cm for the two outer ones.</p>`"
+ ],
+ [
+  "\"Plus foncé = digue déjà cousue (ici, les digues horizontales)\"",
+  "\"Darker = dike already sewn (here, the horizontal dikes)\""
+ ],
+ [
+  "\"Bandes 2, 3, 4 : 10,5 de large\"",
+  "\"Strips 2, 3, 4: 10.5 wide\""
+ ],
+ [
+  "\"Bandes 1 et 5 : 8 de large\"",
+  "\"Strips 1 and 5: 8 wide\""
+ ],
+ [
+  "\"Toutes : 18,5 de haut (16,5 + 2 de marges)\"",
+  "\"All: 18.5 high (16.5 + 2 of allowances)\""
+ ],
+ [
+  "\"Tracer les côtés\"",
+  "\"Draw the sides\""
+ ],
+ [
+  "`<p>De chaque côté de la bande du centre (A1-B1) : une ligne à 1 cm du bord, une autre 2,5 cm plus loin. Entre les deux côtés, il reste 3,5 cm.</p><p>Sur les bandes 2 et 4, trace les mêmes lignes (1 puis 2,5) du côté qui touche le centre : il reste 7 cm.</p><p>On peut aussi tracer le second côté du centre plus tard, après la première couture, à 3,5 cm d’elle. Le résultat est le même.</p>`",
+  "`<p>On each side of the centre strip (A1-B1): a line 1 cm from the edge, another 2.5 cm further in. Between the two sides, 3.5 cm remain.</p><p>On strips 2 and 4, draw the same lines (1 then 2.5) on the side that touches the centre: 7 cm remain.</p><p>You can also draw the second side of the centre later, after the first seam, 3.5 cm from it. The result is the same.</p>`"
+ ],
+ [
+  "\"Centre : 1 · 2,5 · 3,5 · 2,5 · 1 = 10,5\"",
+  "\"Centre: 1 · 2.5 · 3.5 · 2.5 · 1 = 10.5\""
+ ],
+ [
+  "\"Bandes 2 et 4 : 1 · 2,5 · 7 = 10,5\"",
+  "\"Strips 2 and 4: 1 · 2.5 · 7 = 10.5\""
+ ],
+ [
+  "\"Plier 1 cm sur le côté gauche du centre\"",
+  "\"Fold 1 cm on the left side of the centre\""
+ ],
+ [
+  "`<p>Replie le premier centimètre de la bande du centre vers l’envers, sur la première ligne, et marque le pli au fer. Le pli emporte le bout de la digue horizontale.</p>`",
+  "`<p>Fold the first centimetre of the centre strip to the wrong side, on the first line, and press the fold with the iron. The fold takes the end of the horizontal dike with it.</p>`"
+ ],
+ [
+  "\"Il reste, depuis le pli : 2,5 · 3,5 · 2,5 · 1\"",
+  "\"From the fold, there remain: 2.5 · 3.5 · 2.5 · 1\""
+ ],
+ [
+  "\"Glisser la bande 2 sous le centre, envers contre envers\"",
+  "\"Slide strip 2 under the centre, wrong sides together\""
+ ],
+ [
+  "`<p>Retourne la bande 2 et glisse-la sous le centre : les deux envers se touchent.</p><p>La <strong>deuxième ligne du centre</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de la bande 2</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p><p>Vérifie la hauteur : 2,5 cm entre le bas de la digue du centre et le haut de celle de la bande 2.</p>`",
+  "`<p>Turn strip 2 over and slide it under the centre: the two wrong sides touch.</p><p>The <strong>second line of the centre</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of strip 2</strong> (1 cm from its edge). Pin through both lines.</p><p>Check the height: 2.5 cm between the bottom of the centre dike and the top of the dike of strip 2.</p>`"
+ ],
+ [
+  "\"La bande 2 dépasse de 1 cm au-delà de la ligne\"",
+  "\"Strip 2 extends 1 cm beyond the line\""
+ ],
+ [
+  "\"Ligne sur ligne, épingles à travers les deux\"",
+  "\"Line on line, pins through both\""
+ ],
+ [
+  "\"Première couture : sur la ligne\"",
+  "\"First seam: on the line\""
+ ],
+ [
+  "`<p>Couds exactement <strong>sur la ligne commune</strong>, au point de rakusu, à travers les deux tissus, d’un bout à l’autre de la bande.</p><p>C’est la couture qui sera au bord de la digue, côté centre.</p>`",
+  "`<p>Sew exactly <strong>on the shared line</strong>, in rakusu stitch, through both fabrics, from one end of the strip to the other.</p><p>This seam will be at the edge of the dike, on the centre side.</p>`"
+ ],
+ [
+  "\"Où : sur la 2e ligne du centre, à 3,5 cm de son bord\"",
+  "\"Where: on the 2nd line of the centre, 3.5 cm from its edge\""
+ ],
+ [
+  "\"Couds d’un bout à l’autre, marges comprises\"",
+  "\"Sew from end to end, allowances included\""
+ ],
+ [
+  "\"Rabattre la bande 2 vers la gauche\"",
+  "\"Fold strip 2 back to the left\""
+ ],
+ [
+  "`<p>Tire la bande 2 par-derrière et rabats-la vers la gauche : elle prolonge le centre et son endroit redevient visible. Repasse.</p><p>Sa marge de 1 cm reste couchée vers la gauche, enfermée sous la digue. « Voir l’envers » la montre.</p><p>Pendant ces étapes, les trois autres bandes sont écartées hors du champ.</p>`",
+  "`<p>Pull strip 2 from behind and fold it back to the left: it continues the centre and its right side shows again. Iron.</p><p>Its 1 cm allowance stays lying to the left, enclosed under the dike. “Show the back” reveals it.</p><p>During these steps, the three other strips are moved out of view.</p>`"
+ ],
+ [
+  "\"Sur la bande 2 : 2,5 cm du centre + son ourlet\"",
+  "\"On strip 2: 2.5 cm of the centre + its hem\""
+ ],
+ [
+  "\"Dessous : la marge de 1 cm de la bande 2\"",
+  "\"Underneath: the 1 cm allowance of strip 2\""
+ ],
+ [
+  "\"Deuxième couture : au ras du pli\"",
+  "\"Second seam: right at the fold\""
+ ],
+ [
+  "`<p>Couds le bord plié du centre sur la bande 2, <strong>à 1 ou 2 mm du pli</strong>. La digue verticale est faite : 2,5 cm de large, entre deux lignes de points.</p>`",
+  "`<p>Sew the folded edge of the centre onto strip 2, <strong>1 or 2 mm from the fold</strong>. The vertical dike is made: 2.5 cm wide, between two lines of stitches.</p>`"
+ ],
+ [
+  "\"Où : à 1 ou 2 mm du bord plié du centre\"",
+  "\"Where: 1 or 2 mm from the folded edge of the centre\""
+ ],
+ [
+  "\"Écart entre les deux coutures : environ 2,4 cm\"",
+  "\"Gap between the two seams: about 2.4 cm\""
+ ],
+ [
+  "\"Même chose à droite, avec la bande 4\"",
+  "\"The same on the right, with strip 4\""
+ ],
+ [
+  "`<p>Les cinq mêmes gestes de l’autre côté du centre : plier 1 cm, glisser la bande 4 dessous envers contre envers, première couture sur la ligne, rabattre, deuxième couture au ras du pli.</p><p>La bande 2 reste cousue à gauche pendant ce temps.</p>`",
+  "`<p>The same five gestures on the other side of the centre: fold 1 cm, slide strip 4 underneath wrong sides together, first seam on the line, fold back, second seam right at the fold.</p><p>Strip 2 stays sewn on the left meanwhile.</p>`"
+ ],
+ [
+  "\"Recouvrement : 2,5 de chaque côté du centre\"",
+  "\"Overlap: 2.5 on each side of the centre\""
+ ],
+ [
+  "\"Écart vertical entre digues : 2,5\"",
+  "\"Vertical gap between dikes: 2.5\""
+ ],
+ [
+  "\"Les bandes 2 et 4 sur les bandes extérieures\"",
+  "\"Strips 2 and 4 over the outer strips\""
+ ],
+ [
+  "`<p>Trace le bord libre des bandes 2 et 4 (1 cm puis 2,5), plie 1 cm, puis glisse dessous C1-D1 à gauche et C2-D2 à droite. Mêmes gestes : première couture sur la ligne, on rabat, deuxième couture au ras du pli.</p>`",
+  "`<p>Draw the free edge of strips 2 and 4 (1 cm then 2.5), fold 1 cm, then slide C1-D1 underneath on the left and C2-D2 on the right. Same gestures: first seam on the line, fold back, second seam right at the fold.</p>`"
+ ],
+ [
+  "\"Ordre de recouvrement : 3 → 2 et 4 → 1 et 5\"",
+  "\"Order of overlap: 3 → 2 and 4 → 1 and 5\""
+ ],
+ [
+  "\"Chaque digue verticale : 2,5 cm, deux coutures\"",
+  "\"Each vertical dike: 2.5 cm, two seams\""
+ ],
+ [
+  "\"Vérifier et tracer la place du cadre\"",
+  "\"Check and draw the place of the frame\""
+ ],
+ [
+  "`<p>Le centre doit mesurer <strong>27,5 × 16,5 cm</strong>. Trace ce rectangle à la craie : il reste 1 cm de marge tout autour, soit 29,5 × 18,5 cm en tout. Le cadre viendra se poser sur ce trait.</p><p>« Voir l’envers » montre les parties cachées de chaque bande.</p>`",
+  "`<p>The centre must measure <strong>27.5 × 16.5 cm</strong>. Chalk this rectangle: a 1 cm allowance remains all round, that is 29.5 × 18.5 cm in all. The frame will be laid on this line.</p><p>“Show the back” reveals the hidden parts of each strip.</p>`"
+ ],
+ [
+  "\"Avec les marges : 29,5 × 18,5\"",
+  "\"With the allowances: 29.5 × 18.5\""
+ ],
+ [
+  "\"Trait du cadre : 27,5 × 16,5 cm\"",
+  "\"Frame line: 27.5 × 16.5 cm\""
+ ],
+ [
+  "\"ourlet : 1 cm replié dessous\"",
+  "\"hem: 1 cm folded underneath\""
+ ],
+ [
+  "\"ligne sur ligne\"",
+  "\"line on line\""
+ ],
+ [
+  "\"1re couture : sur la ligne\"",
+  "\"1st seam: on the line\""
+ ],
+ [
+  "\"la marge de 1 cm reste sous la digue\"",
+  "\"the 1 cm allowance stays under the dike\""
+ ],
+ [
+  "\"1re couture\"",
+  "\"1st seam\""
+ ],
+ [
+  "\"2e, au ras du pli\"",
+  "\"2nd, right at the fold\""
+ ],
+ [
+  "\"ourlet 1, dessous\"",
+  "\"hem 1, underneath\""
+ ],
+ [
+  "\"marge 1, dessous\"",
+  "\"allowance 1, underneath\""
+ ],
+ [
+  "\"4. Cadre\"",
+  "\"4. Frame\""
+ ],
+ [
+  "\"La bande du cadre\"",
+  "\"The frame strip\""
+ ],
+ [
+  "`<p>Une bande de <strong>125 × 10 cm</strong>. Plie-la en deux dans la longueur et repasse : le cadre est double, il entoure le centre devant et derrière.</p><p>Trace une ligne à 4 cm du pli sur chaque face : il reste 1 cm jusqu’au bord, que tu rentres au fer vers l’intérieur.</p>`",
+  "`<p>A strip of <strong>125 × 10 cm</strong>. Fold it in half lengthwise and iron: the frame is double, it surrounds the centre front and back.</p><p>Draw a line 4 cm from the fold on each face: 1 cm remains to the edge, which you turn in with the iron.</p>`"
+ ],
+ [
+  "\"Coupe : 125 × 10\"",
+  "\"Cut: 125 × 10\""
+ ],
+ [
+  "\"1 (rentré) · 4 · 4 · 1 (rentré)\"",
+  "\"1 (turned in) · 4 · 4 · 1 (turned in)\""
+ ],
+ [
+  "\"Cadre fini : 4 de large, double\"",
+  "\"Finished frame: 4 wide, double\""
+ ],
+ [
+  "\"Marquer les repères sur la bande\"",
+  "\"Mark the reference points on the strip\""
+ ],
+ [
+  "`<p>Voici la bande pliée en deux, à plat, sur toute sa longueur. Marque à la craie, sur le bord rentré, les repères ci-dessous, de gauche à droite.</p><p>Chaque <strong>côté</strong> du centre prend sa longueur : 27,5 cm pour le haut et le bas, 16,5 cm pour les deux côtés. Chaque <strong>angle</strong> prend 8 cm, soit deux fois la largeur du cadre : ces 8 cm disparaissent dans le pli de l’angle.</p><p>Le départ et la fin gardent chacun <strong>5 cm</strong> : 4 cm pour le dernier angle, qui se ferme avec les deux bouts, et 1 cm rentré. Il reste 3 cm de réserve, à recouper à la fin.</p>`",
+  "`<p>Here is the strip folded in half, flat, over its whole length. With chalk, on the turned-in edge, mark the points below, from left to right.</p><p>Each <strong>side</strong> of the centre takes its length: 27.5 cm for the top and the bottom, 16.5 cm for the two sides. Each <strong>corner</strong> takes 8 cm, twice the width of the frame: these 8 cm disappear into the corner fold.</p><p>The start and the end each keep <strong>5 cm</strong>: 4 cm for the last corner, which is closed with the two ends, and 1 cm turned in. 3 cm are left in reserve, to trim at the end.</p>`"
+ ],
+ [
+  "\"Côtés : 27,5 + 16,5 + 27,5 + 16,5 = 88\"",
+  "\"Sides: 27.5 + 16.5 + 27.5 + 16.5 = 88\""
+ ],
+ [
+  "\"Angles : 3 × 8 = 24 · départ et fin : 5 + 5\"",
+  "\"Corners: 3 × 8 = 24 · start and end: 5 + 5\""
+ ],
+ [
+  "\"Coupe 125 : 3 cm de réserve\"",
+  "\"Cut 125: 3 cm in reserve\""
+ ],
+ [
+  "\"Poser le cadre sur le trait\"",
+  "\"Lay the frame on the line\""
+ ],
+ [
+  "`<p>Le cadre est <strong>une seule bande</strong>, pliée en deux : une moitié passe devant le centre, l’autre derrière. Pars du coin en haut à gauche. Pose le bord rentré de devant sur le trait du haut, tracé à 1 cm du bord du centre. Ne fixe que la face avant.</p><p>À chaque coin, la bande tourne à l’équerre. Les <strong>8 cm</strong> d’angle disparaissent dans le pli : 4 cm filent jusqu’au bord extérieur, 4 cm reviennent, et un triangle se replie dessous, à 45°. Le repère suivant retombe ainsi sur le coin du trait.</p><p>Ordre : haut, droite, bas, gauche. Le dernier angle, en haut à gauche, se ferme avec les deux bouts de la bande.</p>`",
+  "`<p>The frame is <strong>a single strip</strong>, folded in half: one half goes in front of the centre, the other behind. Start from the top left corner. Lay the turned-in front edge on the top line, drawn 1 cm from the edge of the centre. Fix the front face only.</p><p>At each corner, the strip turns at a right angle. The <strong>8 cm</strong> of the corner disappear into the fold: 4 cm run to the outer edge, 4 cm come back, and a triangle folds underneath, at 45°. The next mark thus falls on the corner of the line.</p><p>Order: top, right, bottom, left. The last corner, top left, is closed with the two ends of the strip.</p>`"
+ ],
+ [
+  "\"Ordre : haut → droite → bas → gauche\"",
+  "\"Order: top → right → bottom → left\""
+ ],
+ [
+  "\"Bord intérieur du cadre = le trait : 27,5 × 16,5\"",
+  "\"Inner edge of the frame = the line: 27.5 × 16.5\""
+ ],
+ [
+  "\"À chaque angle : 8 = 4 + 4\"",
+  "\"At each corner: 8 = 4 + 4\""
+ ],
+ [
+  "\"Bord extérieur : 35,5 × 24,5\"",
+  "\"Outer edge: 35.5 × 24.5\""
+ ],
+ [
+  "\"Le sens des angles\"",
+  "\"The direction of the corners\""
+ ],
+ [
+  "`<p>Devant, la longueur se plie <strong>sur</strong> la hauteur : les côtés du haut et du bas passent par-dessus les côtés gauche et droit. Derrière, c’est l’inverse : la hauteur sur la longueur. L’épaisseur est ainsi mieux répartie.</p><p>Dernier angle, en haut à gauche : il se fait avec les deux bouts de la bande. Chaque bout donne 4 cm ; rentre le dernier centimètre de chacun à l’intérieur. Appuie sur « Voir l’envers » pour voir les angles du dos.</p>`",
+  "`<p>In front, the length folds <strong>over</strong> the height: the top and bottom sides pass over the left and right sides. Behind, it is the reverse: the height over the length. The thickness is spread more evenly this way.</p><p>Last corner, top left: it is made with the two ends of the strip. Each end gives 4 cm; turn the last centimetre of each inside. Press “Show the back” to see the back corners.</p>`"
+ ],
+ [
+  "\"Devant : haut et bas par-dessus\"",
+  "\"Front: top and bottom on top\""
+ ],
+ [
+  "\"Derrière : gauche et droite par-dessus\"",
+  "\"Back: left and right on top\""
+ ],
+ [
+  "\"Angles à 45°\"",
+  "\"Corners at 45°\""
+ ],
+ [
+  "\"Coudre la face avant et les angles\"",
+  "\"Sew the front face and the corners\""
+ ],
+ [
+  "`<p>Couds le bord intérieur du cadre sur le centre à petits points de rakusu. Couds aussi les quatre angles de devant, le long du pli à 45°. L’aiguille ne traverse pas jusqu’au dos.</p><p>Retourne l’ouvrage et couds les quatre angles du dos. Les points imitent l’envers du point de rakusu. Chaque angle se coud d’un trait, sans s’arrêter.</p>`",
+  "`<p>Sew the inner edge of the frame onto the centre in small rakusu stitches. Also sew the four front corners, along the 45° fold. The needle does not go through to the back.</p><p>Turn the work over and sew the four back corners. The stitches imitate the reverse of the rakusu stitch. Each corner is sewn in one go, without stopping.</p>`"
+ ],
+ [
+  "\"Bord intérieur : 2 × (27,5 + 16,5) = 88 cm de couture\"",
+  "\"Inner edge: 2 × (27.5 + 16.5) = 88 cm of seam\""
+ ],
+ [
+  "\"Angles : 4 devant, puis 4 au dos\"",
+  "\"Corners: 4 in front, then 4 on the back\""
+ ],
+ [
+  "\"La soie au dos\"",
+  "\"The silk on the back\""
+ ],
+ [
+  "`<p>Retourne l’ouvrage. Pose une ou deux épaisseurs de coton blanc, puis la soie de 20 × 30 cm. Couds le bord intérieur du cadre arrière sur la soie et le coton au <strong>point invisible</strong> : une fois sous le bord du cadre, une fois dans la soie.</p><p>Le fil ne doit pas ressortir devant.</p>`",
+  "`<p>Turn the work over. Lay one or two layers of white cotton, then the 20 × 30 cm silk. Sew the inner edge of the back frame onto the silk and the cotton in <strong>slip stitch</strong>: once under the edge of the frame, once in the silk.</p><p>The thread must not come out on the front.</p>`"
+ ],
+ [
+  "\"Coton : 20 × 30, une ou deux épaisseurs\"",
+  "\"Cotton: 20 × 30, one or two layers\""
+ ],
+ [
+  "\"Les coutures qui traversent\"",
+  "\"The seams that go through\""
+ ],
+ [
+  "`<p>Deux lignes tiennent maintenant les deux faces ensemble : le tour extérieur du cadre, puis une ligne au milieu du cadre, sur les quatre côtés. Elles traversent toutes les épaisseurs.</p>`",
+  "`<p>Two lines now hold the two faces together: the outer round of the frame, then a line in the middle of the frame, on all four sides. They go through all the layers.</p>`"
+ ],
+ [
+  "\"Tour extérieur : près du bord\"",
+  "\"Outer round: close to the edge\""
+ ],
+ [
+  "\"Ligne du milieu : à 2 cm du bord\"",
+  "\"Middle line: 2 cm from the edge\""
+ ],
+ [
+  "\"Cadre E : face de 4 cm\"",
+  "\"Frame E: 4 cm face\""
+ ],
+ [
+  "\"Cadre E : 1 cm rentré vers l’intérieur\"",
+  "\"Frame E: 1 cm turned inwards\""
+ ],
+ [
+  "\"Cadre E plié en deux : 125 × 4 cm. Les repères se marquent sur le bord rentré.\"",
+  "\"Frame E folded in half: 125 × 4 cm. The marks go on the turned-in edge.\""
+ ],
+ [
+  "\"départ\"",
+  "\"start\""
+ ],
+ [
+  "\"à recouper\"",
+  "\"to trim\""
+ ],
+ [
+  "\"Repère à la craie\"",
+  "\"Chalk mark\""
+ ],
+ [
+  "`Cadre E, ${s>0?\"face avant\":\"face arrière\"} : ${nmS[k]}, 4 cm de large`",
+  "`Frame E, ${s>0?\"front face\":\"back face\"}: ${nmS[k]}, 4 cm wide`"
+ ],
+ [
+  "\"Angle du cadre : ce triangle se replie dessous, à 45°\"",
+  "\"Frame corner: this triangle folds underneath, at 45°\""
+ ],
+ [
+  "\"départ et fin : 4 d’angle + 1 rentré\"",
+  "\"start and end: 4 of corner + 1 turned in\""
+ ],
+ [
+  "\"bande du cadre, pliée en deux : 125 cm\"",
+  "\"frame strip, folded in half: 125 cm\""
+ ],
+ [
+  "\"1 cm rentré, sur chaque face\"",
+  "\"1 cm turned in, on each face\""
+ ],
+ [
+  "\"pli au milieu · 125 cm de long\"",
+  "\"fold in the middle · 125 cm long\""
+ ],
+ [
+  "\"angle : 8 = 4 + 4\"",
+  "\"corner: 8 = 4 + 4\""
+ ],
+ [
+  "\"départ et fin : 4 + 4\"",
+  "\"start and end: 4 + 4\""
+ ],
+ [
+  "\"le haut passe dessus\"",
+  "\"the top goes over\""
+ ],
+ [
+  "\"le côté passe dessous\"",
+  "\"the side goes under\""
+ ],
+ [
+  "\"dos : le haut passe dessous\"",
+  "\"back: the top goes under\""
+ ],
+ [
+  "\"dos : le côté passe dessus\"",
+  "\"back: the side goes over\""
+ ],
+ [
+  "\"5. Carrés\"",
+  "\"5. Squares\""
+ ],
+ [
+  "\"Préparer un petit carré\"",
+  "\"Prepare a small square\""
+ ],
+ [
+  "`<p>Dans un carré de 4 × 4 cm, rentre 0,75 cm sur les quatre côtés et repasse : il reste un carré de <strong>2,5 × 2,5 cm</strong>, bien d’équerre.</p><p>Il en faut quatre. Ces carrés sont le signe du zen Sōtō ; ils terminent le centre du rakusu.</p>`",
+  "`<p>In a 4 × 4 cm square, turn in 0.75 cm on all four sides and iron: a square of <strong>2.5 × 2.5 cm</strong> remains, perfectly true.</p><p>Four are needed. These squares are the sign of Sōtō Zen; they finish the centre of the rakusu.</p>`"
+ ],
+ [
+  "\"Coupe : 4 × 4\"",
+  "\"Cut: 4 × 4\""
+ ],
+ [
+  "\"Rentré : 0,75 de chaque côté\"",
+  "\"Turned in: 0.75 on each side\""
+ ],
+ [
+  "\"Fini : 2,5 × 2,5\"",
+  "\"Finished: 2.5 × 2.5\""
+ ],
+ [
+  "\"Les poser aux quatre angles\"",
+  "\"Place them at the four corners\""
+ ],
+ [
+  "`<p>Place un carré à chaque angle du centre, à cheval sur l’angle intérieur du cadre : un tiers du carré sur le cadre, deux tiers sur le centre. Couds-le tout autour au point de rakusu, en traversant toutes les épaisseurs.</p><p>Fais chaque point en deux temps : pique à la verticale, tire le fil, puis repique depuis le dos. Au dos, les points doivent dessiner un carré régulier.</p>`",
+  "`<p>Place a square at each corner of the centre, astride the inner corner of the frame: a third of the square on the frame, two thirds on the centre. Sew it all round in rakusu stitch, through all the layers.</p><p>Make each stitch in two movements: push the needle straight down, pull the thread, then come back up from the back. On the back, the stitches should draw a neat square.</p>`"
+ ],
+ [
+  "\"Débord sur le cadre : un tiers, environ 0,8 (à confirmer)\"",
+  "\"Overlap on the frame: a third, about 0.8 (to be confirmed)\""
+ ],
+ [
+  "\"Sur le centre : environ 1,7\"",
+  "\"On the centre: about 1.7\""
+ ],
+ [
+  "\"Couture : sur les quatre côtés, visible au dos\"",
+  "\"Seam: on all four sides, visible on the back\""
+ ],
+ [
+  "\"Petit carré : 2,5 × 2,5 cm fini\"",
+  "\"Small square: 2.5 × 2.5 cm finished\""
+ ],
+ [
+  "\"0,75 cm rentré vers l’envers\"",
+  "\"0.75 cm turned to the wrong side\""
+ ],
+ [
+  "\"6. Bretelles et cou\"",
+  "\"6. Straps and neck\""
+ ],
+ [
+  "\"Une bretelle\"",
+  "\"One strap\""
+ ],
+ [
+  "`<p>Bande de <strong>97 × 10 cm</strong>. Plie-la en deux dans la longueur, endroit contre endroit. Trace une ligne à 4 cm du pli et couds sur toute la longueur, au point arrière ou à la machine, ainsi qu’un des petits côtés.</p><p>Retourne-la avec une baguette. Rentre 1 cm à l’autre bout et ferme au point invisible. Repasse en décalant la couture de 0,5 cm, pour qu’elle reste à l’intérieur.</p>`",
+  "`<p>A strip of <strong>97 × 10 cm</strong>. Fold it in half lengthwise, right sides together. Draw a line 4 cm from the fold and sew along the whole length, in backstitch or by machine, as well as one of the short ends.</p><p>Turn it right side out with a rod. Turn in 1 cm at the other end and close in slip stitch. Iron with the seam shifted by 0.5 cm, so that it stays on the inside.</p>`"
+ ],
+ [
+  "\"Coupe : 97 × 10 (plus long pour une grande personne)\"",
+  "\"Cut: 97 × 10 (longer for a tall person)\""
+ ],
+ [
+  "\"Couture à 4 du pli\"",
+  "\"Seam 4 from the fold\""
+ ],
+ [
+  "\"Finie : 95 × 4 · il en faut deux, de même longueur\"",
+  "\"Finished: 95 × 4 · two are needed, of the same length\""
+ ],
+ [
+  "\"La pièce du cou\"",
+  "\"The neck piece\""
+ ],
+ [
+  "`<p>Pièce de <strong>21 × 22 cm</strong>. Plie-la en deux par le côté de 21, trace une ligne à 1 cm du bord et couds. Retourne-la : la couture se retrouve à l’intérieur, au milieu d’une face. Repasse à plat.</p><p>Tu obtiens une bande double de 9,5 cm de large sur 22 de long. Trace une ligne à 1 cm de chaque extrémité.</p>`",
+  "`<p>A piece of <strong>21 × 22 cm</strong>. Fold it in half across the 21 side, draw a line 1 cm from the edge and sew. Turn it right side out: the seam ends up inside, in the middle of one face. Iron flat.</p><p>You get a double band 9.5 cm wide and 22 long. Draw a line 1 cm from each end.</p>`"
+ ],
+ [
+  "\"Coupe : 21 × 22\"",
+  "\"Cut: 21 × 22\""
+ ],
+ [
+  "\"Pliée et cousue à 1 : 9,5 × 22\"",
+  "\"Folded and sewn at 1: 9.5 × 22\""
+ ],
+ [
+  "\"Lignes à 1 de chaque bout\"",
+  "\"Lines 1 from each end\""
+ ],
+ [
+  "\"Prendre les bretelles dans la pièce du cou\"",
+  "\"Catch the straps in the neck piece\""
+ ],
+ [
+  "`<p>Marque le milieu de chaque bretelle (47,5 cm) et le milieu de la pièce du cou. Ouvre la pièce du cou. Pose chaque bretelle en travers, à 1 cm d’une extrémité, milieu sur milieu, et rabats ce centimètre sur la bretelle.</p><p>Couds chaque bretelle au point droit, avec un fil de la couleur du tissu.</p>`",
+  "`<p>Mark the middle of each strap (47.5 cm) and the middle of the neck piece. Open the neck piece. Lay each strap across it, 1 cm from one end, middle on middle, and fold that centimetre over the strap.</p><p>Sew each strap in running stitch, with thread the colour of the fabric.</p>`"
+ ],
+ [
+  "\"Milieu d’une bretelle : 47,5\"",
+  "\"Middle of a strap: 47.5\""
+ ],
+ [
+  "\"Bretelle posée à 1 du bout\"",
+  "\"Strap laid 1 from the end\""
+ ],
+ [
+  "\"Entre les deux bretelles : 12\"",
+  "\"Between the two straps: 12\""
+ ],
+ [
+  "\"Fermer la pièce du cou\"",
+  "\"Close the neck piece\""
+ ],
+ [
+  "`<p>Replie la pièce du cou en deux : les deux bretelles se retrouvent l’une sur l’autre, à l’intérieur. Ferme les deux côtés au point invisible.</p><p>La pièce finie mesure environ 9,5 × 10 cm. Les bretelles occupent les 4 cm du haut.</p>`",
+  "`<p>Fold the neck piece in half: the two straps end up one on top of the other, inside. Close both sides in slip stitch.</p><p>The finished piece measures about 9.5 × 10 cm. The straps take up the top 4 cm.</p>`"
+ ],
+ [
+  "\"Pièce finie : environ 9,5 × 10\"",
+  "\"Finished piece: about 9.5 × 10\""
+ ],
+ [
+  "\"Bretelles superposées dans le haut\"",
+  "\"Straps stacked in the top part\""
+ ],
+ [
+  "\"Fixer les bretelles au rakusu\"",
+  "\"Attach the straps to the rakusu\""
+ ],
+ [
+  "`<p>Pose les bretelles sur le haut du rakusu : celle du dessus dans la pièce du cou va à l’<strong>intérieur</strong>, celle du dessous à l’<strong>extérieur</strong>, côte à côte dans chaque angle. Elles recouvrent le cadre sur 4 cm et s’arrêtent à son bord intérieur.</p><p>Couds à <strong>4 cm du bout des bretelles</strong>, c’est-à-dire le long du bord du haut du rakusu, à petits points de rakusu. Renforce les extrémités. La ligne de points est en haut, et le bout des bretelles ne montre pas de points.</p><p>À plat, la pièce du cou pointe vers l’extérieur de la boucle. Portée, elle descend dans le dos, sous la nuque.</p>`",
+  "`<p>Lay the straps on the top of the rakusu: the upper one in the neck piece goes to the <strong>inside</strong>, the lower one to the <strong>outside</strong>, side by side in each corner. They cover the frame over 4 cm and stop at its inner edge.</p><p>Sew <strong>4 cm from the end of the straps</strong>, that is along the top edge of the rakusu, in small rakusu stitches. Reinforce the ends. The line of stitches is at the top, and the end of the straps shows no stitches.</p><p>Laid flat, the neck piece points to the outside of the loop. When worn, it hangs down the back, below the nape.</p>`"
+ ],
+ [
+  "\"Recouvrement : 4\"",
+  "\"Overlap: 4\""
+ ],
+ [
+  "\"Couture : le long du bord du haut, à 4 du bout des bretelles\"",
+  "\"Seam: along the top edge, 4 from the end of the straps\""
+ ],
+ [
+  "\"Deux bretelles côte à côte : 8 de large par angle\"",
+  "\"Two straps side by side: 8 wide per corner\""
+ ],
+ [
+  "\"Bretelle : moitié de 5 cm (4 + 1 de marge)\"",
+  "\"Strap: half of 5 cm (4 + 1 of allowance)\""
+ ],
+ [
+  "\"Bretelle finie : 95 × 4 cm\"",
+  "\"Finished strap: 95 × 4 cm\""
+ ],
+ [
+  "\"Pièce du cou : moitié de 10,5 cm\"",
+  "\"Neck piece: half of 10.5 cm\""
+ ],
+ [
+  "\"Pièce du cou pliée et cousue : 9,5 × 22 cm, couture au milieu d’une face\"",
+  "\"Neck piece folded and sewn: 9.5 × 22 cm, seam in the middle of one face\""
+ ],
+ [
+  "\"Pièce du cou : moitié de 10 cm\"",
+  "\"Neck piece: half of 10 cm\""
+ ],
+ [
+  "`Bretelle ${s>0?\"du dessus (ira à l’intérieur)\":\"du dessous (ira à l’extérieur)\"} : 95 × 4 cm`",
+  "`${s>0?\"Upper strap (will go to the inside)\":\"Lower strap (will go to the outside)\"}: 95 × 4 cm`"
+ ],
+ [
+  "\"1 cm de la pièce du cou rabattu sur la bretelle\"",
+  "\"1 cm of the neck piece folded over the strap\""
+ ],
+ [
+  "\"Couture au point droit, fil de la couleur du tissu\"",
+  "\"Seam in running stitch, thread the colour of the fabric\""
+ ],
+ [
+  "\"95 cm de long une fois finie\"",
+  "\"95 cm long once finished\""
+ ],
+ [
+  "\"pièce du cou (ouverte)\"",
+  "\"neck piece (open)\""
+ ],
+ [
+  "\"bretelle du dessus\"",
+  "\"upper strap\""
+ ],
+ [
+  "\"bretelle du dessous\"",
+  "\"lower strap\""
+ ],
+ [
+  "\"milieu : à 47,5 du bout\"",
+  "\"middle: 47.5 from the end\""
+ ],
+ [
+  "\"environ 9,5 × 10, bretelles dans les 4 cm du haut\"",
+  "\"about 9.5 × 10, straps in the top 4 cm\""
+ ],
+ [
+  "\"couture le long du bord du haut\"",
+  "\"seam along the top edge\""
+ ],
+ [
+  "\"du nœud N vers H, la petite branche du haut\"",
+  "\"from the knot K to T, the small upper branch\""
+ ],
+ [
+  "\"de H, reviens à N par-derrière\"",
+  "\"from T, come back to K behind\""
+ ],
+ [
+  "\"de N vers B, la petite branche du bas\"",
+  "\"from K to B, the small lower branch\""
+ ],
+ [
+  "\"de B, reviens à N par-derrière\"",
+  "\"from B, come back to K behind\""
+ ],
+ [
+  "\"de N vers G, le bout gauche de la ligne\"",
+  "\"from K to L, the left end of the line\""
+ ],
+ [
+  "\"de G, reviens à N par-derrière\"",
+  "\"from L, come back to K behind\""
+ ],
+ [
+  "\"de N vers D, toute la ligne vers la droite\"",
+  "\"from K to R, the whole line to the right\""
+ ],
+ [
+  "\"de D, reviens à N par-derrière\"",
+  "\"from R, come back to K behind\""
+ ],
+ [
+  "\"de N vers P, la pointe\"",
+  "\"from K to P, the point\""
+ ],
+ [
+  "\"de P, descends par-derrière jusqu’à F, le bas de la grande branche\"",
+  "\"from P, go down behind to E, the bottom of the long branch\""
+ ],
+ [
+  "\"de F, remonte vers P par-devant\"",
+  "\"from E, go back up to P in front\""
+ ],
+ [
+  "\"de P, reviens à N par-derrière et noue à l’intérieur\"",
+  "\"from P, come back to K behind and knot on the inside\""
+ ],
+ [
+  "\"7. Aiguille de pin\"",
+  "\"7. Pine needle\""
+ ],
+ [
+  "\"Le tracé\"",
+  "\"The drawing\""
+ ],
+ [
+  "`<p>L’aiguille de pin se brode sur la pièce du cou, à travers les bretelles. Trace-la à la craie d’après les cotes : une ligne horizontale à 2,3 cm du haut, deux petites branches de 1 cm, et une grande branche qui monte en pointe et redescend en coupant la ligne.</p><p>Le fil est plus clair que le tissu : vert, brun clair ou gris.</p>`",
+  "`<p>The pine needle is embroidered on the neck piece, through the straps. Chalk it from the dimensions: a horizontal line 2.3 cm from the top, two small branches of 1 cm, and a long branch that rises to a point and comes down again, crossing the line.</p><p>The thread is lighter than the fabric: green, light brown or grey.</p>`"
+ ],
+ [
+  "\"Pièce : 9,5 × 9,5 sur le dessin\"",
+  "\"Piece: 9.5 × 9.5 on the drawing\""
+ ],
+ [
+  "\"Ligne : à 2,3 du haut, de 1,5 à 8 du bord gauche\"",
+  "\"Line: 2.3 from the top, from 1.5 to 8 from the left edge\""
+ ],
+ [
+  "\"Du nœud au croisement : 4,5\"",
+  "\"From the knot to the crossing: 4.5\""
+ ],
+ [
+  "\"Petites branches : 1 de haut\"",
+  "\"Small branches: 1 high\""
+ ],
+ [
+  "\"Les sept points du dessin\"",
+  "\"The seven points of the drawing\""
+ ],
+ [
+  "`<p>Ce n’est pas un point de couture répété : ce sont de longs traits de fil, tendus d’un point du tracé à un autre. Tout part du nœud N et tout y revient.</p><p>Chaque trait de devant est suivi d’un trait derrière. L’aiguille sort devant, pique au bout du trait, passe derrière, puis ressort.</p>`",
+  "`<p>This is not a repeated sewing stitch: these are long strokes of thread, stretched from one point of the drawing to another. Everything starts from the knot K and everything comes back to it.</p><p>Each stroke in front is followed by a stroke behind. The needle comes out in front, goes in at the end of the stroke, passes behind, then comes out again.</p>`"
+ ],
+ [
+  "\"N : le nœud, départ et arrivée\"",
+  "\"K: the knot, start and finish\""
+ ],
+ [
+  "\"H et B : bouts des petites branches\"",
+  "\"T and B: ends of the small branches\""
+ ],
+ [
+  "\"G et D : bouts de la ligne\"",
+  "\"L and R: ends of the line\""
+ ],
+ [
+  "\"P : la pointe · F : le bas de la grande branche\"",
+  "\"P: the point · E: the bottom of the long branch\""
+ ],
+ [
+  "`Passages ${2*k+1} et ${2*k+2}`",
+  "`Passes ${2*k+1} and ${2*k+2}`"
+ ],
+ [
+  "`<p><b>${2*k+1}, devant.</b> L’aiguille sort ${k===5?\"en F\":\"en N\"} : ${q[0]}. Pique au bout du trait et tire le fil jusqu’à ce qu’il soit tendu à plat.</p><p><b>${2*k+2}, derrière.</b> Sous le tissu, ${q[1]}. Ce trait est dessiné en pointillé : il ne se voit que sur l’envers.</p>`",
+  "`<p><b>${2*k+1}, in front.</b> The needle comes out ${k===5?\"at E\":\"at K\"}: ${q[0]}. Go in at the end of the stroke and pull the thread until it lies flat and taut.</p><p><b>${2*k+2}, behind.</b> Under the fabric, ${q[1]}. This stroke is drawn as a dotted line: it only shows on the back.</p>`"
+ ],
+ [
+  "\"Trait plein : fil devant\"",
+  "\"Solid line: thread in front\""
+ ],
+ [
+  "\"Pointillé : fil derrière, vu par transparence\"",
+  "\"Dotted line: thread behind, seen through the fabric\""
+ ],
+ [
+  "\"Le résultat, devant et derrière\"",
+  "\"The result, front and back\""
+ ],
+ [
+  "`<p>Devant, six traits. Derrière, six traits aussi : le dessin doit être aussi net au dos, en miroir. Appuie sur « Voir l’envers » pour comparer.</p>`",
+  "`<p>In front, six strokes. Behind, six strokes too: the drawing must be just as neat on the back, mirrored. Press “Show the back” to compare.</p>`"
+ ],
+ [
+  "\"Vérifie que chaque trait est tendu sans froncer le tissu.\"",
+  "\"Check that each stroke is taut without puckering the fabric.\""
+ ],
+ [
+  "\"Le nœud de fin se cache à l’intérieur, en N.\"",
+  "\"The final knot is hidden inside, at K.\""
+ ],
+ [
+  "\"Pièce du cou, avec les deux bretelles à l’intérieur\"",
+  "\"Neck piece, with the two straps inside\""
+ ],
+ [
+  "\"Bretelles (les deux, superposées dans la pièce du cou)\"",
+  "\"Straps (both, stacked inside the neck piece)\""
+ ],
+ [
+  "\"Fil qui passe derrière le tissu (passage \"",
+  "\"Thread passing behind the fabric (pass \""
+ ],
+ [
+  "`Passage ${2*K+1} sur 12 · devant · de ${PINNAME[a]} à ${PINNAME[b]}`",
+  "`Pass ${2*K+1} of 12 · front · from ${PINNAME[a]} to ${PINNAME[b]}`"
+ ],
+ [
+  "`Passage ${2*K+2} sur 12 · derrière · de ${PINNAME[b]} à ${PINNAME[c]}`",
+  "`Pass ${2*K+2} of 12 · back · from ${PINNAME[b]} to ${PINNAME[c]}`"
+ ],
+ [
+  "\"anneau vert : l’aiguille sort · anneau rouge : elle pique\"",
+  "\"green ring: the needle comes out · red ring: it goes in\""
+ ],
+ [
+  "\"Aiguille de 3 cm. Le fil passe dans le chas.\"",
+  "\"3 cm needle. The thread goes through the eye.\""
+ ],
+ [
+  "\"8. Les points\"",
+  "\"8. The stitches\""
+ ],
+ [
+  "\"Le point de rakusu\"",
+  "\"The rakusu stitch\""
+ ],
+ [
+  "`<p>Le point de presque toutes les coutures visibles. C’est un petit point arrière, un pas en arrière puis deux en avant : devant, de courts points séparés ; derrière, des traits plus longs qui se chevauchent. À chaque point, une récitation.</p><p>La main gauche tend le tissu, le pouce posé juste devant le point. Un doigt glissé dessous fait bomber le tissu : l’aiguille, presque à plat, entre et ressort d’un seul geste.</p><p>La petite fenêtre montre <strong>le dessous</strong> en même temps : l’aiguille y passe sous les deux épaisseurs, puis le fil s’y couche.</p>`",
+  "`<p>The stitch of nearly all the visible seams. It is a small backstitch, one step back then two forward: in front, short separate stitches; behind, longer overlapping strokes. With each stitch, a recitation.</p><p>The left hand keeps the fabric taut, the thumb placed just ahead of the stitch. A finger slipped underneath makes the fabric bulge: the needle, almost flat, goes in and comes out in a single movement.</p><p>The small window shows <strong>the underside</strong> at the same time: there the needle passes under both layers, then the thread lies down.</p>`"
+ ],
+ [
+  "\"Le fil sort devant, sur la ligne. Le pouce gauche avance et tend le tissu.\"",
+  "\"The thread comes out in front, on the line. The left thumb moves forward and keeps the fabric taut.\""
+ ],
+ [
+  "\"Pique 1,5 mm en arrière du fil (à droite), aiguille presque couchée, pointe vers la gauche.\"",
+  "\"Go in 1.5 mm behind the thread (to the right), needle almost flat, point to the left.\""
+ ],
+ [
+  "\"Pousse : l’aiguille passe sous les deux tissus et la pointe ressort 4 mm après la sortie précédente, devant le pouce.\"",
+  "\"Push: the needle passes under both fabrics and the point comes out 4 mm after the previous exit, ahead of the thumb.\""
+ ],
+ [
+  "\"Reprends l’aiguille par la pointe, tire-la, puis tire le fil jusqu’à ce que la boucle disparaisse, sans froncer.\"",
+  "\"Take the needle by the point, pull it, then pull the thread until the loop disappears, without puckering.\""
+ ],
+ [
+  "\"Point visible : 1,5 mm · un point tous les 4 mm\"",
+  "\"Visible stitch: 1.5 mm · one stitch every 4 mm\""
+ ],
+ [
+  "\"Dessous : traits de 5,5 mm qui se chevauchent\"",
+  "\"Underneath: overlapping strokes of 5.5 mm\""
+ ],
+ [
+  "\"L’aiguille entre et sort en un seul geste\"",
+  "\"The needle goes in and out in a single movement\""
+ ],
+ [
+  "\"Droitier : de droite à gauche\"",
+  "\"Right-handed: from right to left\""
+ ],
+ [
+  "\"Aiguille de 3 cm, à l’échelle\"",
+  "\"3 cm needle, to scale\""
+ ],
+ [
+  "\"Le point invisible\"",
+  "\"The slip stitch\""
+ ],
+ [
+  "`<p>Pour fixer un bord plié sans que le fil se voie : le cadre arrière sur la soie, les côtés de la pièce du cou, le bout des bretelles.</p><p>Ici le fil est orange pour qu’on le suive, et son trajet caché est dessiné en clair. En vrai, il est de la couleur du tissu.</p><p>Regarde la fenêtre du dessous : à chaque point, l’aiguille traverse le tissu du dessous sur 1 à 2 mm. Il y reste une rangée de tout petits points réguliers.</p>`",
+  "`<p>To fix a folded edge without the thread showing: the back frame on the silk, the sides of the neck piece, the end of the straps.</p><p>Here the thread is orange so that you can follow it, and its hidden path is drawn in a light colour. In reality, it is the colour of the fabric.</p><p>Watch the underside window: at each stitch, the needle goes through the lower fabric over 1 to 2 mm. A row of tiny regular stitches is left there.</p>`"
+ ],
+ [
+  "\"Le nœud est caché dans le pli. Le fil sort au ras du pli.\"",
+  "\"The knot is hidden in the fold. The thread comes out right at the fold.\""
+ ],
+ [
+  "\"Pique juste en face de la sortie : d’abord dans le tissu du dessous, puis dans le pli.\"",
+  "\"Go in just opposite the exit: first into the lower fabric, then into the fold.\""
+ ],
+ [
+  "\"Dans le tissu du dessous, prends 1 à 2 mm et ressors. Dans le pli, glisse l’aiguille sur 5 mm à l’intérieur.\"",
+  "\"In the lower fabric, take 1 to 2 mm and come out. In the fold, slide the needle 5 mm inside.\""
+ ],
+ [
+  "\"Tire le fil : il ne reste qu’un minuscule point entre le pli et le tissu.\"",
+  "\"Pull the thread: only a tiny stitch remains between the fold and the fabric.\""
+ ],
+ [
+  "\"Avance : environ 5 mm\"",
+  "\"Advance: about 5 mm\""
+ ],
+ [
+  "\"Le fil voyage à l’abri dans le pli\"",
+  "\"The thread travels hidden in the fold\""
+ ],
+ [
+  "\"Dessous : un petit point de 1 à 2 mm tous les 6 à 7 mm\"",
+  "\"Underneath: a small stitch of 1 to 2 mm every 6 to 7 mm\""
+ ],
+ [
+  "\"Le point de bâti\"",
+  "\"The basting stitch\""
+ ],
+ [
+  "`<p>Un point provisoire, long et simple, en fil de couleur vive. Il tient les couches en place avant la vraie couture, puis on le retire.</p>`",
+  "`<p>A temporary stitch, long and simple, in brightly coloured thread. It holds the layers in place before the real seam, then it is removed.</p>`"
+ ],
+ [
+  "\"Le fil sort devant, sur la ligne.\"",
+  "\"The thread comes out in front, on the line.\""
+ ],
+ [
+  "\"Pique 8 mm plus loin, vers la gauche.\"",
+  "\"Go in 8 mm further on, to the left.\""
+ ],
+ [
+  "\"Pousse l’aiguille et ressors 8 mm plus loin.\"",
+  "\"Push the needle and come out 8 mm further on.\""
+ ],
+ [
+  "\"Tire le fil sans serrer. Laisse une queue de fil à chaque bout.\"",
+  "\"Pull the thread without tightening. Leave a tail of thread at each end.\""
+ ],
+ [
+  "\"Points de 6 à 10 mm\"",
+  "\"Stitches of 6 to 10 mm\""
+ ],
+ [
+  "\"Fil de couleur contrastée\"",
+  "\"Thread in a contrasting colour\""
+ ],
+ [
+  "\"À retirer une fois la couture faite\"",
+  "\"To remove once the seam is done\""
+ ],
+ [
+  "\"Tissu du dessous (par exemple la soie du dos)\"",
+  "\"Lower fabric (for example the back silk)\""
+ ],
+ [
+  "\"Bord plié : épaisseur du dessous\"",
+  "\"Folded edge: lower layer\""
+ ],
+ [
+  "\"Bord plié : épaisseur du dessus (par exemple le cadre)\"",
+  "\"Folded edge: upper layer (for example the frame)\""
+ ],
+ [
+  "\"Le pli : le fil y voyage à l’abri\"",
+  "\"The fold: the thread travels hidden inside\""
+ ],
+ [
+  "\"Le tissu se soulève sur l’aiguille\"",
+  "\"The fabric lifts on the needle\""
+ ],
+ [
+  "\"Tissu du dessus\"",
+  "\"Upper fabric\""
+ ],
+ [
+  "\"Tissu du dessous\"",
+  "\"Lower fabric\""
+ ],
+ [
+  "\"Fil à l’endroit\"",
+  "\"Thread on the right side\""
+ ],
+ [
+  "\"Trajet caché du fil, dans le pli ou dans l’épaisseur\"",
+  "\"Hidden path of the thread, in the fold or within the layer\""
+ ],
+ [
+  "\"Fil à l’envers\"",
+  "\"Thread on the wrong side\""
+ ],
+ [
+  "\"Pouce gauche : il tend le tissu juste devant le point\"",
+  "\"Left thumb: it keeps the fabric taut just ahead of the stitch\""
+ ],
+ [
+  "\"Pouce droit : il tient l’aiguille\"",
+  "\"Right thumb: it holds the needle\""
+ ],
+ [
+  "\"Index droit\"",
+  "\"Right index finger\""
+ ],
+ [
+  "\"Doigt de la main gauche glissé sous le tissu : il le fait bomber\"",
+  "\"Finger of the left hand slipped under the fabric: it makes it bulge\""
+ ],
+ [
+  "\"bord plié\"",
+  "\"folded edge\""
+ ],
+ [
+  "\"tissu du dessous\"",
+  "\"lower fabric\""
+ ],
+ [
+  "`${mode.tab} · étape ${step+1} sur ${mode.steps.length}`",
+  "`${mode.tab} · step ${step+1} of ${mode.steps.length}`"
+ ],
+ [
+  "`<button aria-label=\"Étape ${k+1} : ${s.t}\" ${k===step?'aria-current=\"true\"':\"\"} data-k=\"${k}\">${k+1}</button>`",
+  "`<button aria-label=\"Step ${k+1}: ${s.t}\" ${k===step?'aria-current=\"true\"':\"\"} data-k=\"${k}\">${k+1}</button>`"
+ ],
+ [
+  "\"Chapitre suivant\"",
+  "\"Next chapter\""
+ ]
+]
