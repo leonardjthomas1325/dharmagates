@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sewing the rakusu in 3D, step by step · DharmaGates</title>
+<meta name="description" content="Sewing a rakusu in the Deshimaru lineage style: cutting, dikes, the five strips, the frame, the straps, the pine needle and the stitches, shown in 3D to scale, with all measurements in cm.">
+<link rel="canonical" href="https://dharmagates.eu/en/rakusu/">
+<link rel="alternate" hreflang="fr" href="https://dharmagates.eu/rakusu/">
+<link rel="alternate" hreflang="en" href="https://dharmagates.eu/en/rakusu/">
+<link rel="alternate" hreflang="x-default" href="https://dharmagates.eu/rakusu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DharmaGates">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dharmagates.eu/en/rakusu/">
+<meta property="og:title" content="Sewing the rakusu in 3D, step by step · DharmaGates">
+<meta property="og:description" content="Cutting, folds, seams and stitches of the rakusu, in 3D and to scale.">
+<meta property="og:image" content="https://dharmagates.eu/hannya-shingyo/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../hannya-shingyo/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../../hannya-shingyo/hannya.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Mise en page : chapitres en onglets, visionneuse 3D + carte d'étape (empilées sur téléphone, côte à côte au-delà de 980px). */
+:root{
+  --bg:#eef0f2; --paper:#f8f9fa; --ink:#1d2430; --muted:#5b6575; --line:#cfd5dd;
+  --accent:#2f5d8a; --chip:#e3e8ef; --stage1:#f6f7f9; --stage2:#d9dfe7;
+  --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141922; --paper:#1b212c; --ink:#e4e8ee; --muted:#9aa4b3; --line:#2e3644;
+  --accent:#7fb0e0; --chip:#252d3a; --stage1:#2a3341; --stage2:#171c25; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141922; --paper:#1b212c; --ink:#e4e8ee; --muted:#9aa4b3; --line:#2e3644;
+  --accent:#7fb0e0; --chip:#252d3a; --stage1:#2a3341; --stage2:#171c25; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:18px 60px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;gap:14px}
+h1,h2{font-family:var(--display);text-wrap:balance;line-height:1.25;margin:0}
+h1{font-size:1.8rem}h2{font-size:1.3rem}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:75ch}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:inherit;font-size:.86rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.main{display:grid;gap:14px}
+@media (min-width:980px){.main{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start}}
+.stage{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.view{position:relative;background:radial-gradient(ellipse at 50% 35%,var(--stage1),var(--stage2))}
+#cv{display:block;width:100%;aspect-ratio:4/3;touch-action:none;cursor:grab}
+@media (max-width:600px){#cv{aspect-ratio:1/1}}
+.stepnav{display:flex;align-items:center;gap:8px;padding:8px 10px;border-top:1px solid var(--line)}
+.stepnav span{flex:1;min-width:0;text-align:center;font-size:.82rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stepnav button{font:inherit;font-size:.9rem;font-weight:600;padding:9px 14px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
+.stepnav button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stepnav button:disabled{opacity:.4;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;border-top:1px solid var(--line)}
+.tools button,.tools .chk{font:inherit;font-size:.8rem;padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.tools button{cursor:pointer}
+.tools .chk{display:inline-flex;gap:6px;align-items:center}
+.tools .chk input[type=range]{width:90px}
+.tools button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.info{position:absolute;top:10px;left:10px;max-width:min(340px,80%);font-size:.82rem;padding:8px 10px;border-radius:6px;background:color-mix(in srgb,var(--paper) 94%,transparent);border:1px solid var(--line)}
+.gatha{position:absolute;top:10px;right:10px;font-family:var(--display);font-size:1rem;padding:6px 10px;border-radius:6px;background:color-mix(in srgb,var(--paper) 90%,transparent);border:1px solid var(--line)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:12px}
+.stepnum{font-family:var(--mono);font-size:.8rem;color:var(--accent)}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.nav button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.nav button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.nav button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dots button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--muted);font:500 .72rem var(--mono);cursor:pointer;padding:0}
+.dots button[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.measure{font-family:var(--mono);font-size:.8rem;background:var(--chip);border-radius:6px;padding:8px 10px;display:grid;gap:2px}
+.src{font-size:.8rem;color:var(--muted)}
+.todo{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:.93rem}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.8rem;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;white-space:nowrap}
+th{font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.foot{font-size:.82rem;color:var(--muted);max-width:90ch}
+[hidden]{display:none!important}
+.pip{position:absolute;right:8px;bottom:8px;width:40%;height:40%;border:2px solid var(--ink);border-radius:6px;cursor:move;touch-action:none}
+.pip span{position:absolute;left:0;top:0;font:600 .72rem var(--mono);background:var(--ink);color:var(--bg);padding:2px 6px;border-bottom-right-radius:4px}
+.warn{font-size:.85rem;border-left:3px solid var(--accent);padding:2px 0 2px 10px;color:var(--muted)}
+
+.site{max-width:1240px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.9rem}
+.site a{color:var(--ink);text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.05rem}
+.site a.back{font-family:var(--body);font-weight:500;font-size:.86rem;color:var(--muted)}
+.site a:hover{text-decoration:underline}
+.sitefoot{max-width:1240px;margin:26px auto 0;padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.sitefoot a{color:inherit}
+</style>
+</head>
+<body>
+<header class="site"><a href="../" aria-label="DharmaGates, home">DharmaGates</a><span style="display:flex;gap:16px"><a class="back" href="../#pratiquer">← Practice</a><a class="back" href="../../rakusu/" hreflang="fr" lang="fr" aria-label="Version française">FR</a></span></header>
+<noscript><p>This page shows how to sew the rakusu in 3D and needs JavaScript.</p></noscript>
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <span class="eyebrow">Sōtō Zen · rakusu in the Deshimaru lineage style · all measurements in cm, to scale</span>
+    <h1>Sewing the rakusu</h1>
+    <p class="lead">An overview and eight chapters, from cutting to the stitches. Each piece is modelled at its real size. Turn the view, zoom, touch a piece to identify it.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Chapters" id="tabs"></div>
+
+  <div class="main">
+    <div class="stage">
+      <div class="view">
+        <canvas id="cv" aria-label="3D view of the step"></canvas>
+        <div class="info" id="info" hidden></div>
+        <div class="gatha" id="gatha" hidden></div>
+        <div class="pip" id="pip" hidden><span>Underside, seen from behind · drag to move</span></div>
+      </div>
+      <div class="stepnav">
+        <button id="vprev">‹ Previous</button>
+        <span id="vlab" aria-hidden="true"></span>
+        <button id="vnext" class="primary">Next ›</button>
+      </div>
+      <div class="tools">
+        <button id="b-replay">Replay</button>
+        <button id="b-pause" aria-pressed="false">Pause</button>
+        <button id="b-slow" aria-pressed="false">Slow</button>
+        <button id="b-back" aria-pressed="false">Show the back</button>
+        <button id="b-cut" aria-pressed="false">Section</button>
+        <button id="b-reset">Recentre</button>
+        <label class="chk"><input type="checkbox" id="c-dims" checked> Dimensions</label>
+        <label class="chk"><input type="checkbox" id="c-names" checked> Names</label>
+        <label class="chk"><input type="checkbox" id="c-fam" checked> One colour per piece</label>
+        <label class="chk" id="l-hands"><input type="checkbox" id="c-hands" checked> Hands</label>
+        <label class="chk" id="l-under"><input type="checkbox" id="c-under" checked> Underside</label>
+        <label class="chk" id="l-exp" for="r-exp">Exploded <input type="range" id="r-exp" min="0" max="100" value="0"></label>
+      </div>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <span class="stepnum" id="num"></span>
+      <h2 id="title"></h2>
+      <div id="text" style="display:grid;gap:8px"></div>
+      <ol class="todo" id="todo" hidden></ol>
+      <div class="measure" id="measure" hidden></div>
+      <div class="tbl" id="tbl" hidden></div>
+      <div class="dots" id="dots"></div>
+      <div class="nav">
+        <button id="prev">Previous</button>
+        <button id="next" class="primary">Next</button>
+      </div>
+      <p class="src" id="src"></p>
+    </section>
+  </div>
+
+  <p class="warn">Measurements and method: a rakusu in the Deshimaru lineage style. Three points remain to be confirmed on a real rakusu: how far the small squares overlap the frame (“a third”, about 0.8 cm), which way the pine needle points when the rakusu is worn, and the exact height of its point.</p>
+  <p class="foot">The thickness of the fabric is slightly enlarged so that the layers can be read. A rakusu is normally sewn in a workshop, with a teacher.</p>
+</div>
+
+<script src="../../rakusu/three.min.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+if(!window.THREE){$("#title").textContent="The 3D view could not load.";return;}
+const T=0.08, LV=3*T;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ease=p=>p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2, lerp=(a,b,p)=>a+(b-a)*p, seg=(p,a,b)=>Math.min(1,Math.max(0,(p-a)/(b-a)));
+const V=(x,y,z)=>new THREE.Vector3(x,y,z||0);
+
+// ---------- matières ----------
+const FAM={A:0x3f5f96,B:0x2c7479,C:0x6470ad,D:0x3d8a6c,E:0x2a3550,F:0x8a5f8f,S:0x33415f,K:0x3b4a6b,silk:0xf2eee2,cot:0xdcd8cc,lin:0xb9c2cf};
+const UNI=0x2b3550;
+let famOn=true;const reg=[];
+const tex=(()=>{const c=document.createElement("canvas");c.width=c.height=64;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,64,64);
+  for(let i=0;i<64;i+=8){x.fillStyle="rgba(0,0,0,.10)";x.fillRect(i,0,1,64);x.fillRect(0,i,64,1);x.fillStyle="rgba(0,0,0,.05)";x.fillRect(i+4,0,1,64);x.fillRect(0,i+4,64,1);}
+  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=4;return t;})();
+function shade(hex,f){const c=new THREE.Color(hex);return c.multiplyScalar(f);}
+function envers(hex){return new THREE.Color(hex).lerp(new THREE.Color(0xd3d9e2),.55);}
+function mat(fam,o={}){const m=new THREE.MeshStandardMaterial({map:(fam==="silk"||fam==="cot")?null:tex,roughness:1,metalness:0,side:THREE.DoubleSide});
+  reg.push({m,fam,dark:o.dark||1,back:!!o.back});paint(reg[reg.length-1]);return m;}
+function paint(r){const fixed=r.fam==="silk"||r.fam==="cot"||r.fam==="lin";const base=(famOn||fixed)?FAM[r.fam]:UNI;
+  r.m.color.copy(r.back&&!fixed?envers(base):shade(base,r.dark));}
+const plain=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.7,side:THREE.DoubleSide,...o});
+
+function panel(w,h,fam,info,o={}){const g=new THREE.BoxGeometry(w,h,o.t||T),uv=g.attributes.uv;
+  for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*w,uv.getY(i)*h);
+  const f=mat(fam,{dark:o.dark}),b=mat(fam,{back:!o.same,dark:o.dark});
+  const e=mat(fam,{dark:(o.dark||1)*.62});const m=new THREE.Mesh(g,[e,e,e,e,f,b]);m.userData.info=info;return m;}
+function rect(x0,x1,y0,y1,z,fam,info,o){const m=panel(x1-x0,y1-y0,fam,info,o);m.position.set((x0+x1)/2,(y0+y1)/2,z);return m;}
+function poly(pts,z,fam,info,o={}){const sh=new THREE.Shape();pts.forEach((p,i)=>i?sh.lineTo(p[0],p[1]):sh.moveTo(p[0],p[1]));
+  const g=new THREE.ExtrudeGeometry(sh,{depth:T,bevelEnabled:false});
+  const m=new THREE.Mesh(g,[mat(fam,{dark:o.dark}),mat(fam,{dark:.6})]);m.position.z=z-T/2;m.userData.info=info;return m;}
+function chalk(parent,x1,y1,x2,y2,z,o={}){const g=new THREE.Group(),L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1);
+  const m=new THREE.MeshBasicMaterial({color:o.color||0xf7f5ea,transparent:true,opacity:1});
+  [1,-1].forEach(s=>{if(o.one&&s<0)return;const l=new THREE.Mesh(new THREE.BoxGeometry(L,.05,.006),m);l.position.set((x1+x2)/2,(y1+y2)/2,z+s*(T/2+.004));l.rotation.z=a;l.userData.info=o.info||"Chalk line";g.add(l);});
+  g.userData.m=m;parent.add(g);return g;}
+const showLine=(g,o)=>{g.userData.m.opacity=o;g.visible=o>.01;};
+const threadM=plain(0xefe6cc,{roughness:.5}),threadB=plain(0xc8463c,{roughness:.5}),pineM=plain(0x6f9a4a,{roughness:.5});
+const dummy=new THREE.Object3D();
+function seam(parent,x1,y1,x2,y2,z,o={}){const L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1),gap0=o.gap||.4,n=Math.max(1,Math.round(L/gap0)),gap=L/n;
+  const im=new THREE.InstancedMesh(new THREE.BoxGeometry(o.len||.2,.05,.03),o.mat||threadM,n);
+  for(let i=0;i<n;i++){const d=(i+.5)*gap;dummy.position.set(x1+Math.cos(a)*d,y1+Math.sin(a)*d,z);dummy.rotation.set(0,0,a+(o.straight?0:-.6));dummy.updateMatrix();im.setMatrixAt(i,dummy.matrix);}
+  im.userData.n=n;im.userData.info=o.info||"Seam in rakusu stitch: one stitch every 4 mm";parent.add(im);return im;}
+const reveal=(im,p)=>{im.count=Math.round(im.userData.n*Math.min(1,Math.max(0,p)));im.visible=im.count>0;};
+
+// ---------- rendu, caméra ----------
+const cv=$("#cv"),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.localClippingEnabled=true;
+const scene=new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff,0x66707e,1.0));
+const d1=new THREE.DirectionalLight(0xffffff,.5);d1.position.set(20,30,40);scene.add(d1);
+const d2=new THREE.DirectionalLight(0xffffff,.3);d2.position.set(-20,-10,-30);scene.add(d2);
+const cam2=new THREE.PerspectiveCamera(30,1,.3,80),cam=new THREE.PerspectiveCamera(30,1,.05,2000),root=new THREE.Group();scene.add(root);
+const camS={th:0,ph:0,r:40,tx:0,ty:0,goal:null};
+function applyCam(){const c=Math.cos(camS.ph);cam.position.set(camS.tx+camS.r*c*Math.sin(camS.th),camS.ty+camS.r*Math.sin(camS.ph),camS.r*c*Math.cos(camS.th));cam.lookAt(camS.tx,camS.ty,0);cam.near=camS.r*.14;cam.far=camS.r*12;cam.updateProjectionMatrix();}
+let dirty=true;function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dirty=true;}
+addEventListener("resize",size);
+let drag=null,pinch=null,moved=0;const ptrs=new Map();
+cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;
+  if(ptrs.size===1)drag={x:e.clientX,y:e.clientY,th:camS.th,ph:camS.ph,tx:camS.tx,ty:camS.ty,pan:e.shiftKey||e.button===2};
+  if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),r:camS.r};drag=null;}camS.goal=null;});
+cv.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pinch&&ptrs.size===2){const [a,b]=[...ptrs.values()];camS.r=clampR(pinch.r*pinch.d/Math.max(20,Math.hypot(a.x-b.x,a.y-b.y)));dirty=true;return;}
+  if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+    if(drag.pan){const k=camS.r*.0012;camS.tx=drag.tx-dx*k*Math.cos(camS.th);camS.ty=drag.ty+dy*k;}
+    else{camS.th=drag.th-dx*.008;camS.ph=Math.max(-1.5,Math.min(1.5,drag.ph+dy*.008));}dirty=true;}});
+function up(e){const was=ptrs.size===1&&drag&&moved<6;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size){drag=null;if(was)pick(e);}}
+cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);cv.addEventListener("contextmenu",e=>e.preventDefault());
+const clampR=r=>Math.max(1.5,Math.min(400,r));
+cv.addEventListener("wheel",e=>{e.preventDefault();camS.r=clampR(camS.r*(1+e.deltaY*.001));camS.goal=null;dirty=true;},{passive:false});
+const ray=new THREE.Raycaster();
+function pick(e){const r=cv.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
+  const hit=ray.intersectObjects(root.children,true).find(h=>{let o=h.object;if(!o.userData.info||o.isSprite)return false;for(;o;o=o.parent)if(!o.visible)return false;return true;});
+  const box=$("#info");if(hit){box.textContent=hit.object.userData.info;box.hidden=false;}else box.hidden=true;}
+
+// ---------- cotes et noms ----------
+const ann=[],view={back:false,cut:false,dims:true,names:true,exp:0,hands:true,slow:false,under:true,pr:8,pb:8};
+function sprite(txt,fg,bg,size){const c=document.createElement("canvas"),x=c.getContext("2d"),f="600 40px Inter,system-ui,sans-serif";
+  x.font=f;const w=Math.ceil(x.measureText(txt).width)+28;c.width=w;c.height=60;x.font=f;
+  x.fillStyle=bg;x.beginPath();x.moveTo(12,2);x.arcTo(w-2,2,w-2,58,10);x.arcTo(w-2,58,2,58,10);x.arcTo(2,58,2,2,10);x.arcTo(2,2,w-2,2,10);x.fill();
+  x.fillStyle=fg;x.textBaseline="middle";x.fillText(txt,14,32);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),depthTest:false,transparent:true}));
+  sp.userData.asp=w/60;sp.userData.size=size;sp.renderOrder=20;return sp;}
+const dimM=new THREE.MeshBasicMaterial({color:0xd08a12,depthTest:false});
+function dim(parent,a,b,txt,off){const g=new THREE.Group();g.userData.ann="dims";const A=V(...a),B=V(...b);
+  const cy=(p,q)=>{const l=new THREE.Mesh(new THREE.BoxGeometry(1,1,1),dimM);l.position.copy(p).add(q).multiplyScalar(.5);l.userData.dl=[p.clone(),q.clone()];l.renderOrder=19;g.add(l);};
+  cy(A,B);const d=B.clone().sub(A).normalize(),n=Math.abs(d.x)>Math.abs(d.y)?V(0,1,0):V(1,0,0);g.userData.ticks=[A,B,n];
+  [A,B].forEach(P=>{const l=new THREE.Mesh(new THREE.BoxGeometry(1,1,1),dimM);l.userData.tick=[P.clone(),n];l.renderOrder=19;g.add(l);});
+  const sp=sprite(txt,"#7a4700","rgba(255,255,255,.95)",.8);sp.userData.at=A.clone().add(B).multiplyScalar(.5);sp.userData.off=V(...(off||[0,0,0]));g.add(sp);
+  parent.add(g);ann.push(g);return g;}
+function note(parent,a,txt){const sp=sprite(txt,"#7a4700","rgba(255,255,255,.95)",.8);sp.position.set(...a);sp.userData.ann="dims";parent.add(sp);ann.push(sp);return sp;}
+function name(parent,a,txt,small){const sp=sprite(txt,"#fff","rgba(24,30,42,.88)",small?.75:1);sp.position.set(...a);sp.userData.ann="names";parent.add(sp);ann.push(sp);return sp;}
+function clearAnn(){ann.forEach(o=>o.parent&&o.parent.remove(o));ann.length=0;}
+function layoutAnn(){const u=camS.r*.028*(mode.annK||1),up=mode===POINTS||mode===PIN||prog>=.97;
+  ann.forEach(o=>{o.visible=up&&(o.userData.ann==="dims"?view.dims:view.names)&&(!o.userData.face||(o.userData.face>0)!==view.back);if(!o.visible)return;
+    const fit=sp=>sp.scale.set(u*sp.userData.size*sp.userData.asp,u*sp.userData.size,1);
+    if(o.isSprite){fit(o);return;}
+    o.children.forEach(c=>{if(c.isSprite){fit(c);c.position.copy(c.userData.at).addScaledVector(c.userData.off,u);}
+      else if(c.userData.dl){const [p,q]=c.userData.dl,L=p.distanceTo(q);c.scale.set(u*.07,L,u*.07);c.quaternion.setFromUnitVectors(V(0,1,0),q.clone().sub(p).normalize());}
+      else if(c.userData.tick){const [p,n]=c.userData.tick;c.position.copy(p);c.scale.set(u*.07,u*.6,u*.07);c.quaternion.setFromUnitVectors(V(0,1,0),n);}});});}
+
+// ---------- géométrie du rakusu (cm, origine au centre du champ) ----------
+// colonnes : champ 3,5 | digue 2,5 | 3,5 | 2,5 | 3,5 | 2,5 | 3,5 | 2,5 | 3,5 = 27,5 ; hauteur 4,5 + 2,5 + 9,5 = 16,5
+const BANDS=[
+ {id:1,lvl:0,top:"C1",bot:"D1",short:true ,cols:[[-14.75,-10.25,0],[-10.25,-7.75,2],[-7.75,-6.75,2]],x:-12},
+ {id:2,lvl:1,top:"B2",bot:"A2",short:false,cols:[[-10.25,-7.75,1],[-7.75,-4.25,0],[-4.25,-1.75,2],[-1.75,-.75,2]],x:-6},
+ {id:3,lvl:2,top:"A1",bot:"B1",short:true ,cols:[[-4.25,-1.75,1],[-1.75,1.75,0],[1.75,4.25,1]],x:0},
+ {id:4,lvl:1,top:"B3",bot:"A3",short:false,cols:[[.75,1.75,2],[1.75,4.25,2],[4.25,7.75,0],[7.75,10.25,1]],x:6},
+ {id:5,lvl:0,top:"C2",bot:"D2",short:true ,cols:[[6.75,7.75,2],[7.75,10.25,2],[10.25,14.75,0]],x:12}];
+function buildBand(b){const g=new THREE.Group(),z=b.lvl*LV;
+  const rows=b.short?[[3.75,9.25,"top",0],[1.25,3.75,"top",1],[-9.25,1.25,"bot",0]]:[[-1.25,9.25,"top",0],[-3.75,-1.25,"top",1],[-9.25,-3.75,"bot",0]];
+  const mc=b.cols.find(c=>c[2]===2&&Math.abs(c[1]-c[0]-1)<1e-6);
+  rows.forEach(([y0,y1,who,dk])=>b.cols.forEach(([x0,x1,kind])=>{if(mc&&x0===mc[0])return;const nm=b[who],fam=nm[0];
+    const info=dk?`Horizontal dike of strip ${b.id}: 2.5 cm of the ${b.top} fabric, covering ${b.bot}`
+      :kind===1?`Vertical dike: 2.5 cm of strip ${b.id} (${nm}) covering the neighbouring strip`
+      :kind===2?`${nm} · part hidden under the neighbouring strip (2.5 cm + 1 cm allowance)`
+      :`${nm} · ${nm[0]==="A"||nm[0]==="C"?"short piece":"long piece"} of strip ${b.id}`;
+    const pm=rect(x0-b.x,x1-b.x,y0,y1,z+(dk?T:0),fam,info,{dark:(dk||kind===1)?.78:1});g.add(pm);if(dk)g.add(rect(x0-b.x,x1-b.x,y0,y1,z,fam,info,{dark:.78}));if(kind===1&&!dk){pm.userData.sd=Math.sign((x0+x1)/2-b.x);pm.userData.vd=[mat(fam,{}),pm.material[4]];(g.userData.vds=g.userData.vds||[]).push(pm);}}));
+  // ourlets latéraux de 1 cm repliés dessous, du côté qui recouvre
+  const vis=b.cols.filter(c=>c[2]!==2),xl=vis[0][0],xr=vis[vis.length-1][1];
+  if(b.lvl>0){[[xl,1],[xr,-1]].forEach(([x,s])=>{if(b.lvl===1&&((b.id===2&&s<0)||(b.id===4&&s>0)))return;
+    const H=new THREE.Group();rows.forEach(([y0,y1,who,dk])=>{const h=panel(1,y1-y0,b[who][0],dk?"1 cm hem: the horizontal dike runs to the edge":"1 cm hem: flat at first, then folded under the edge of the vertical dike",{dark:dk?.78:1});h.position.set(-s*.5,(y0+y1)/2,T/2+(dk?T:0));H.add(h);});
+    const yh=b.short?[3.7,1.4]:[-1.3,-3.6];H.userData.sm=yh.map(y=>seam(H,0,y,-s,y,T*2.1,{gap:.4}));
+    H.position.set(x-b.x,0,z-T/2);H.userData.s=s;H.rotation.y=-s*Math.PI;g.add(H);(g.userData.hems=g.userData.hems||[]).push(H);});}
+  if(mc){const dir=b.x<0?1:-1,ax=dir>0?mc[0]:mc[1],M=new THREE.Group();rows.forEach(([y0,y1,who,dk])=>{const h=panel(1,y1-y0,b[who][0],"1 cm allowance: beyond the first seam, it stays lying under the vertical dike",{dark:dk?.78:1});h.position.set(dir*.5,(y0+y1)/2,-T/2);M.add(h);});
+    M.userData.sm=(b.short?[3.7,1.4]:[-1.3,-3.6]).map(y=>seam(M,0,y,dir,y,T*.1));M.position.set(ax-b.x,0,z+T/2);M.userData.dir=dir;M.rotation.y=-dir*Math.PI;g.add(M);g.userData.marg=M;}
+  // coutures de la digue horizontale
+  const yd=b.short?[3.75,1.25]:[-1.25,-3.75];const cs=b.cols.filter(c=>c!==mc),X0=cs[0][0],X1=cs[cs.length-1][1];g.userData.seams=[seam(g,X1-b.x,yd[0]-.05,X0-b.x,yd[0]-.05,z+T*1.6),seam(g,X1-b.x,yd[1]+.15,X0-b.x,yd[1]+.15,z+T*1.6),...(g.userData.hems||[]).flatMap(H=>H.userData.sm),...(g.userData.marg?g.userData.marg.userData.sm:[])];
+  g.userData.b=b;g.userData.side=[];
+  // coutures des digues verticales (ajoutées à la bande qui recouvre)
+  b.cols.filter(c=>c[2]===1).forEach(([x0,x1])=>{const outer=(x0+x1)/2<b.x?x0:x1,inner=outer===x0?x1:x0,s=outer<inner?1:-1;
+    g.userData.side.push(seam(g,inner-b.x-s*.05,9.25,inner-b.x-s*.05,-9.25,z+T*1.6),seam(g,outer-b.x+s*.15,9.25,outer-b.x+s*.15,-9.25,z+T*1.6));});
+  g.position.set(b.x,0,0);return g;}
+const FZ=7.5*T; // niveau du cadre avant
+function buildFrame(front){const g=new THREE.Group(),o=17.75,i=13.75,O=12.25,I=8.25,s=front?1:-1,z=s*(front?FZ:5*T),hi=s*T*.6;
+  const inf=n=>`Frame E, ${front?"front face":"back face"}: ${n}, 4 cm wide`;
+  const zt=front?z+hi:z,zl=front?z:z+hi; // devant : haut et bas par-dessus ; derrière : les côtés par-dessus
+  const top=poly([[-o,O],[o,O],[i,I],[-i,I]],zt,"E",inf("top side")),bot=poly([[-o,-O],[-i,-I],[i,-I],[o,-O]],zt,"E",inf("bottom side"));
+  const lf=poly([[-o,O],[-i,I],[-i,-I],[-o,-O]],zl,"E",inf("left side"),{dark:.9}),rt=poly([[o,O],[o,-O],[i,-I],[i,I]],zl,"E",inf("right side"),{dark:.9});
+  g.add(top,rt,bot,lf);g.userData.sides=[top,rt,bot,lf];const zs=z+s*(T*1.4),S={};
+  S.inner=[seam(g,i,I-.15+.3,-i,I+.15,zs),seam(g,i+.15,-I,i+.15,I,zs),seam(g,-i,-I-.15,i,-I-.15,zs),seam(g,-i-.15,I,-i-.15,-I,zs)];
+  S.diag=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([a,b])=>seam(g,a*o,b*O,a*i,b*I,zs,{info:"Corner seam, at 45°"}));
+  S.mid=[seam(g,15.75,10.25,-15.75,10.25,zs),seam(g,15.75,-10.25,15.75,10.25,zs),seam(g,-15.75,-10.25,15.75,-10.25,zs),seam(g,-15.75,10.25,-15.75,-10.25,zs)];
+  S.out=[seam(g,17.5,12,-17.5,12,zs),seam(g,17.5,-12,17.5,12,zs),seam(g,-17.5,-12,17.5,-12,zs),seam(g,-17.5,12,-17.5,-12,zs)];
+  g.userData.S=S;return g;}
+function ribbon(pts,w,z,fam,info){const c=new THREE.CatmullRomCurve3(pts.map(p=>V(p[0],p[1],0))),N=60,pos=[],idx=[],uv=[];
+  for(let k=0;k<=N;k++){const p=c.getPoint(k/N),t=c.getTangent(k/N),n=V(-t.y,t.x,0);pos.push(p.x+n.x*w/2,p.y+n.y*w/2,z,p.x-n.x*w/2,p.y-n.y*w/2,z);uv.push(0,k*1.5,w,k*1.5);
+    if(k<N){const a=k*2;idx.push(a,a+1,a+2,a+1,a+3,a+2);}}
+  const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setAttribute("uv",new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();
+  const m=new THREE.Mesh(g,mat(fam));m.userData.info=info;return m;}
+const PINE={N:[2.5,2.3],U:[2.95,1.3],D:[2.95,3.3],L:[1.5,2.3],R:[8,2.3],P:[6,.95],E:[7.75,3.3]};
+const PINEORD=[["N","U",1],["U","N",0],["N","D",1],["D","N",0],["N","L",1],["L","N",0],["N","R",1],["R","N",0],["N","P",1],["P","E",0],["E","P",1],["P","N",0]];
+function buildRakusu(){const o={g:new THREE.Group()};root.add(o.g);
+  o.bands=BANDS.map(b=>{const g=buildBand(b);o.g.add(g);return g;});
+  o.fF=buildFrame(true);o.fB=buildFrame(false);o.g.add(o.fF,o.fB);
+  o.cot=rect(-15,15,-10,10,-2.2*T,"cot","White cotton, 20 × 30 cm, slipped under the silk so the ink does not go through",{same:true});
+  o.silk=rect(-15,15,-10,10,-3.4*T,"silk","White silk, 20 × 30 cm: the teacher writes the name, the date and the place on it and applies the seals",{same:true});o.g.add(o.cot,o.silk);
+  o.sq=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([a,b],k)=>{const g=new THREE.Group(),m=panel(2.5,2.5,"F",`Small square F${k+1}: 2.5 × 2.5 cm (cut 4 × 4), straddling the inner corner of the frame`);g.add(m);
+    g.position.set(a*13.3,b*7.8,FZ+2.4*T);g.userData.s=[seam(g,1.1,1.1,-1.1,1.1,T*.8),seam(g,-1.1,1.1,-1.1,-1.1,T*.8),seam(g,-1.1,-1.1,1.1,-1.1,T*.8),seam(g,1.1,-1.1,1.1,1.1,T*.8)];
+    g.userData.s.forEach(s=>s.userData.info="Seam of the square: also visible on the back, where it draws a neat square");
+    g.userData.sb=[[1.1,1.1,-1.1,1.1],[-1.1,1.1,-1.1,-1.1],[-1.1,-1.1,1.1,-1.1],[1.1,-1.1,1.1,1.1]].map(q=>seam(g,...q,-(FZ+2.4*T)-6.2*T,{straight:true,len:.25}));o.g.add(g);return g;});
+  // bretelles (95 × 4) et pièce du cou
+  o.straps=new THREE.Group();o.g.add(o.straps);const zS=FZ+3*T;
+  const path=(x,s,top)=>[[s*x,8.25],[s*x,15],[s*(x-2.2),27],[s*(x>14?9.5:8.2),38],[s*4.75,top],[0,top]];
+  [[15.75,"outer",45.6,0],[11.75,"inner",45.9,T]].forEach(([x,nm,top,dz])=>[-1,1].forEach(s=>o.straps.add(ribbon(path(x,s,top),4,zS+dz,"S",`${nm} strap: 95 × 4 cm finished (cut 97 × 10). It covers the frame over 4 cm.`))));
+  o.strapSeam=[-1,1].map(s=>seam(o.straps,s*17.6,12,s*9.9,12,zS+2*T,{info:"Strap seam: along the top edge of the rakusu, 4 cm from the end of the strap"}));
+  o.neck=new THREE.Group();o.neck.position.set(-4.75,43.6,zS+2.5*T);o.neck.scale.y=-1; // à plat, la pièce pointe vers l'extérieur de la boucle
+  o.straps.add(o.neck);
+  const nk=panel(9.5,10,"K","Neck piece: 9.5 × 10 cm finished (cut 21 × 22). Both straps pass through it.",{same:true});nk.position.set(4.75,-5,0);o.neck.add(nk);
+  o.pine=pine(o.neck,T);
+  const lkM=new THREE.MeshBasicMaterial({color:0x2a3142,transparent:true,opacity:.75});o.links=[];
+  const lk=(x,y,a,b,need,info)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(.15,.15,1),lkM);m.userData.info=info;m.userData.lk={x,y,a,b,need};o.g.add(m);o.links.push(m);};
+  const zSq=E=>FZ+2.4*T+E*3,zFF=E=>FZ+E*2.2,zFB=E=>-5*T-E*2.6,zSt=E=>FZ+3*T+E*3.8,zSi=E=>-3.4*T-E*1.8;
+  [[-1,1],[1,1],[1,-1],[-1,-1]].forEach(([a,b])=>{lk(a*13.3,b*7.8,zSq,zFB,["sq","fB"],"The small square is sewn astride the inner corner of the frame, through all the layers");
+    lk(a*17.75,b*12.25,zFF,zFB,["fF","fB"],"The frame is a single folded strip: its front and back faces meet on the outer edge");
+    lk(a*15,b*10,zSi,zFB,["silk","fB"],"The silk slips under the back face of the frame, which covers it by 1.25 cm on the sides and 1.75 cm at top and bottom");});
+  [-15.75,-11.75,11.75,15.75].forEach(x=>lk(x,10.25,zSt,zFF,["straps","fF"],"The strap lies on the top side of the frame and covers its 4 cm"));
+  return o;}
+function pine(parent,z){const g=new THREE.Group();parent.add(g);const segs=[];
+  PINEORD.forEach(([a,b,front],k)=>{const A=PINE[a],B=PINE[b],L=Math.hypot(B[0]-A[0],B[1]-A[1]);
+    const m=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.03),pineM);m.position.set((A[0]+B[0])/2,-(A[1]+B[1])/2,front?z:-z);m.rotation.z=-Math.atan2(B[1]-A[1],B[0]-A[0]);
+    m.userData.info=`Pine needle, pass ${k+1} of 12 (${front?"front":"back"})`;g.add(m);segs.push(m);});
+  g.userData.segs=segs;return g;}
+function poseRakusu(o,f,ex){const E=(ex===undefined?view.exp:ex)*6;
+  o.bands.forEach(g=>{g.visible=f.bands!==0;g.position.set(g.userData.b.x,0,g.userData.b.lvl*E*.5);});
+  o.fF.visible=!!f.fF;o.fF.position.z=E*2.2;o.fB.visible=!!f.fB;o.fB.position.z=-E*2.6;
+  o.cot.visible=o.silk.visible=!!f.silk;o.cot.position.z=-2.2*T-E*1.0;o.silk.position.z=-3.4*T-E*1.8;
+  o.sq.forEach(g=>{g.visible=!!f.sq;g.position.z=FZ+2.4*T+E*3;});
+  o.straps.visible=!!f.straps;o.straps.position.z=E*3.8;
+  o.links.forEach(m=>{const k=m.userData.lk,a=k.a(E),b=k.b(E);m.visible=E>.25&&k.need.every(n=>!!f[n]);m.position.set(k.x,k.y,(a+b)/2);m.scale.z=Math.max(.01,Math.abs(a-b));});}
+const sAll=(arr,p)=>arr.forEach((s,i)=>reveal(s,p*arr.length-i));
+
+// =================== CHAPITRES ===================
+const k_=(s,p)=>i=>s>i?1:s<i?0:ease(p);
+const TABLE=`<table><thead><tr><th>Piece</th><th>Qty</th><th>Cut</th><th>Visible once sewn</th></tr></thead><tbody>
+<tr><td>A (A1, A2, A3)</td><td>3</td><td>9 × 10.5</td><td>4.5 high (+ 2.5 of dike or hidden)</td></tr>
+<tr><td>B (B1, B2, B3)</td><td>3</td><td>14 × 10.5</td><td>9.5 high (+ 2.5)</td></tr>
+<tr><td>C (C1, C2)</td><td>2</td><td>9 × 8</td><td>4.5 high (+ 2.5 of dike)</td></tr>
+<tr><td>D (D1, D2)</td><td>2</td><td>14 × 8</td><td>9.5 high (+ 2.5 hidden)</td></tr>
+<tr><td>Frame E</td><td>1</td><td>125 × 10</td><td>4 wide, on both faces</td></tr>
+<tr><td>Straps</td><td>2</td><td>97 × 10</td><td>95 × 4</td></tr>
+<tr><td>Neck piece</td><td>1</td><td>21 × 22</td><td>about 9.5 × 10</td></tr>
+<tr><td>Small squares F</td><td>4</td><td>4 × 4</td><td>2.5 × 2.5</td></tr>
+<tr><td>Back silk</td><td>1</td><td>20 × 30</td><td>inside the back frame</td></tr>
+<tr><td>Case + silk</td><td>1 + 1</td><td>30 × 30</td><td></td></tr></tbody></table>`;
+
+const ENSEMBLE={tab:"Overview",src:"",explode:true,
+ steps:[
+  {t:"The finished rakusu",x:`<p>A rectangle of <strong>35.5 × 24.5 cm</strong>: a centre made of nine pieces, surrounded by a 4 cm frame. Four small squares mark the corners. Two straps leave the top corners and pass through the neck piece, which is embroidered with the pine needle.</p><p>The layers move apart, then close again. Push the “Exploded” slider to keep them apart, and turn the view. Thin lines then link each piece to the place where it is sewn.</p>`,dur:6500,
+   m:["Rakusu: 35.5 × 24.5","Centre: 27.5 × 16.5","Frame: 4 wide","Straps: 95 × 4, laid over the 4 cm of the frame"],cam:[.55,.2,150,0,21]},
+  {t:"The centre: five strips, nine pieces",x:`<p>Five vertical strips. Each has a short piece (4.5 cm visible) and a long piece (9.5 cm visible), separated by a 2.5 cm dike.</p><p>In the centre and on the sides, the short piece is at the top (A1, C1, C2). On strips 2 and 4, the long one is at the top (B2, B3). The centre strip covers its neighbours, which cover the outer strips.</p>`,
+   m:["Width: 3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 = 27.5","Height: 4.5 + 2.5 + 9.5 = 16.5","1 cm allowance all round, hidden under the frame"],cam:[0,.05,58,0,0]},
+  {t:"The back",x:`<p>On the back, a white silk of 20 × 30 cm, held by the back face of the frame. The teacher writes on it the name received, the date and the place, a phrase from an old master, and applies the seals.</p><p>The two faces are not sewn to each other in the centre: the frame seams and the small squares hold them together.</p>`,
+   m:["Silk: 20 × 30","White cotton underneath, same size"],cam:[Math.PI,.05,70,0,0]},
+  {t:"Where each piece attaches",x:`<p>The orange dimensions give the place of each piece relative to the inner edge of the frame and to the corners of the rakusu.</p><p><strong>Small squares</strong>: they overlap the frame by about 0.8 cm (a third of the square, to be confirmed) and the centre by 1.7 cm, in both directions. <strong>Straps</strong>: side by side, 4 cm each, the first one flush with the outer edge. They cover the 4 cm of the top side of the frame. <strong>Centre</strong>: it goes 1 cm under the frame, all round.</p><p>Push the “Exploded” slider: a thin line links each piece to the place where it is sewn.</p>`,
+   m:["Square: about 0.8 on the frame + 1.7 on the centre","Straps: 0 to 4 and 4 to 8 cm from the corner","Strap overlap: 4 cm high","Centre: 1 cm hidden under the frame","Silk under the back frame: 1.25 on the sides, 1.75 at top and bottom"],cam:[0,.05,66,0,2]}],
+ build(){this.o=buildRakusu();},
+ pose(s,p){const o=this.o;poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:1},s===0?Math.max(view.exp,Math.sin(Math.PI*seg(p,.15,1))*.75):view.exp);
+   [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...Object.values(o.fB.userData.S).flat(),...o.sq.flatMap(g=>[...g.userData.s,...g.userData.sb]),...o.strapSeam].forEach(m=>reveal(m,1));
+   o.fB.userData.S.inner.forEach(m=>m.visible=false);},
+ ann(s){const o=this.o.g,z=FZ+5*T;
+   if(s===0){name(o,[0,0,z],"centre");name(o,[0,-10.25,z],"frame E");name(o,[-13.3,7.8,z],"F1",1);name(o,[13.3,7.8,z],"F2",1);name(o,[13.3,-7.8,z],"F3",1);name(o,[-13.3,-7.8,z],"F4",1);
+     name(o,[-16.5,26,z],"outer strap",1);name(o,[11,22,z],"inner strap",1);name(o,[0,50,z],"neck piece",1);
+     dim(o,[-17.75,-13.4,z],[17.75,-13.4,z],"35.5",[0,-.9,0]);dim(o,[19.2,-12.25,z],[19.2,12.25,z],"24.5",[1.3,0,0]);dim(o,[-17.75,-11,z],[-13.75,-11,z],"4",[0,.9,0]);
+     dim(o,[-4.75,54.6,z],[4.75,54.6,z],"9.5",[0,.9,0]);dim(o,[6.2,43.6,z],[6.2,53.6,z],"10",[1.1,0,0]);dim(o,[-19.3,8.25,z],[-19.3,12.25,z],"4",[-1,0,0]);}
+   if(s===1){BANDS.forEach(b=>{const cx=b.cols.find(c=>c[2]===0);const x=(cx[0]+cx[1])/2;name(o,[Math.max(-12,Math.min(12,x)),b.short?6:3.5,z],b.top);name(o,[Math.max(-12,Math.min(12,x)),b.short?-3.5:-6,z],b.bot);});
+     const xs=[-13.75,-10.25,-7.75,-4.25,-1.75,1.75,4.25,7.75,10.25,13.75];xs.slice(0,-1).forEach((x,i)=>dim(o,[x,-9.6,z],[xs[i+1],-9.6,z],i%2?"2.5":"3.5",[0,-.9,0]));
+     dim(o,[-15,8.25,z],[-15,3.75,z],"4.5",[-1.1,0,0]);dim(o,[-15,3.75,z],[-15,1.25,z],"2.5",[-1.1,0,0]);dim(o,[-15,1.25,z],[-15,-8.25,z],"9.5",[-1.1,0,0]);
+     dim(o,[-13.75,9.8,z],[13.75,9.8,z],"27.5",[0,.9,0]);dim(o,[15.2,-8.25,z],[15.2,8.25,z],"16.5",[1.2,0,0]);}
+   if(s===3){const q=FZ+6*T;
+     dim(o,[-14.55,6,q],[-13.75,6,q],"0.8",[-1.3,-.9,0]);dim(o,[-13.75,6,q],[-12.05,6,q],"1.7",[.4,-.9,0]);
+     dim(o,[-11.5,8.25,q],[-11.5,9.05,q],"0.8",[1.3,.5,0]);dim(o,[-11.5,6.55,q],[-11.5,8.25,q],"1.7",[1.1,0,0]);
+     dim(o,[13.75,13,q],[17.75,13,q],"4",[0,.9,0]);dim(o,[9.75,13,q],[13.75,13,q],"4",[0,.9,0]);dim(o,[19,8.25,q],[19,12.25,q],"4",[1.1,0,0]);
+     dim(o,[-17.75,-13.2,q],[-13.75,-13.2,q],"4",[0,-.9,0]);dim(o,[-13.75,-13.2,q],[13.75,-13.2,q],"27.5",[0,-.9,0]);dim(o,[13.75,-13.2,q],[17.75,-13.2,q],"4",[0,-.9,0]);
+     dim(o,[-19,-12.25,q],[-19,-8.25,q],"4",[-1.1,0,0]);dim(o,[-19,-8.25,q],[-19,8.25,q],"16.5",[-1.4,0,0]);
+     note(o,[0,-7.2,q],"the centre goes 1 cm under the frame");note(o,[13.3,5,q],"square: same overlap");
+     name(o,[15.75,17,q],"outer strap",1);name(o,[10.6,20,q],"inner strap",1);name(o,[-13.3,10.7,q],"F1",1);}
+   if(s===2){const zb=-9*T;name(o,[0,0,zb],"silk (calligraphy)");name(o,[0,-10.25,zb],"frame, back face",1);dim(o,[-15,-11.2,zb],[15,-11.2,zb],"30",[0,-.9,0]);dim(o,[-16.2,-10,zb],[-16.2,10,zb],"20",[1.2,0,0]);}}
+};
+
+const COUPE={tab:"1. Cutting",src:"",
+ steps:[
+  {t:"The cutting layout",x:`<p>Allow at least <strong>160 × 50 cm</strong> of fabric, plus some white silk. The pieces of the rakusu fit in 48.5 cm of width by 125 cm of length, the length of the frame. The rest of the length is used for the case (30 × 30).</p><p>The drawing shows a fabric 90 cm wide. To the right of the dotted line, 41.5 cm remain: enough for the case, not for a second rakusu. For two rakusu, take a width of 1 m.</p><p>Always cut on the <strong>straight grain</strong> and chalk the name of each piece in its allowance.</p>`,
+   todo:["Iron the fabric.","Chalk all the pieces before cutting.","Cut cleanly, at right angles.","Mark each piece: A1, A2, A3, B1…"],
+   m:["Fabric drawn: 90 × 125","Columns: 10.5 + 8 + 10 + 10 + 10 = 48.5","Left over on the right: 41.5"],table:true,cam:[0,.05,290,45,60]}],
+ annK:.75,build(){const g=new THREE.Group();root.add(g);this.g=g;this.lab=[];const ly=[18,34,50];
+   const P=(x,y,w,h,fam,nm,info)=>{const m=rect(x+.12,x+w-.12,125-y-h+.12,125-y-.12,T,fam,info);g.add(m);this.lab.push([x+w/2,h>60?125-y-ly.shift():125-y-h/2,nm,w<9]);};
+   g.add(rect(0,90,0,125,-T,"lin","Fabric: 90 cm wide. The rakusu takes 48.5; the rest gives the case (30 × 30).",{same:true}));
+   ["A1","A2","A3"].forEach((n,i)=>P(0,i*9,10.5,9,"A",n,`${n}: 9 × 10.5 cm`));["B1","B2","B3"].forEach((n,i)=>P(0,27+i*14,10.5,14,"B",n,`${n}: 14 × 10.5 cm`));
+   ["C1","C2"].forEach((n,i)=>P(10.5,i*9,8,9,"C",n,`${n}: 9 × 8 cm`));["D1","D2"].forEach((n,i)=>P(10.5,18+i*14,8,14,"D",n,`${n}: 14 × 8 cm`));
+   [[0,0],[4,0],[0,4],[4,4]].forEach(([a,b],i)=>P(10.5+a,46+b,4,4,"F","F",`Small square F${i+1}: 4 × 4 cm`));
+   P(18.5,0,10,97,"S","strap","Strap: 97 × 10 cm");P(28.5,0,10,97,"S","strap","Strap: 97 × 10 cm");P(38.5,0,10,125,"E","frame E","Frame E: 125 × 10 cm");
+   P(16.5,98,22,21,"K","neck piece","Neck piece: 21 × 22 cm");
+   chalk(g,48.5,0,48.5,125,T,{one:true,color:0x7d8794});},
+ pose(){},
+ ann(){const g=this.g,z=3*T;this.lab.forEach(([x,y,n,sm])=>name(g,[x,y,z],n,sm));
+   dim(g,[0,-3,z],[90,-3,z],"90",[0,-.9,0]);dim(g,[28.5,126.2,z],[38.5,126.2,z],"10",[0,.8,0]);dim(g,[48.5,121,z],[90,121,z],"41.5",[0,-.8,0]);dim(g,[-3,0,z],[-3,125,z],"125",[-1.2,0,0]);
+   dim(g,[0,126.2,z],[10.5,126.2,z],"10.5",[0,.8,0]);dim(g,[10.5,126.2,z],[18.5,126.2,z],"8",[0,.8,0]);dim(g,[18.5,126.2,z],[28.5,126.2,z],"10",[0,.8,0]);dim(g,[38.5,126.2,z],[48.5,126.2,z],"10",[0,.8,0]);
+   dim(g,[-1.2,116,z],[-1.2,125,z],"9",[-1,0,0]);dim(g,[-1.2,84,z],[-1.2,98,z],"14",[-1,0,0]);dim(g,[17.3,28,z],[17.3,125,z],"97",[-1.1,0,0]);
+   dim(g,[16.5,5,z],[38.5,5,z],"22",[0,-.8,0]);dim(g,[40,6,z],[40,27,z],"21",[1,0,0]);note(g,[69,62,z],"left over: case 30 × 30");}
+};
+
+const DIGUE={tab:"2. One dike",src:"",cut:true,explode:true,
+ steps:[
+  {t:"The two pieces of the centre strip",x:`<p><strong>A1</strong>, the short piece, and <strong>B1</strong>, the long piece, right side facing you. A1 will go at the top and cover B1.</p>`,
+   m:["A1: 9 × 10.5","B1: 14 × 10.5"],cam:[0,.1,50,0,0]},
+  {t:"Draw two lines on each piece",x:`<p>On A1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On B1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`,
+   m:["A1, from the bottom: 1 · 2.5 · 5.5 = 9","B1, from the top: 1 · 2.5 · 10.5 = 14"],cam:[0,.1,50,0,0]},
+  {t:"Turn in 1 cm at the bottom of A1",x:`<p>Fold the bottom centimetre of A1 to the wrong side, on the first line, and press the fold with the iron.</p>`,
+   m:["Hem: 1 cm, to the wrong side"],cam:[.6,.3,42,-4,0]},
+  {t:"Lay A1 on B1, wrong sides together",x:`<p>Turn B1 over and upside down. Lay A1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of A1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of B1</strong> (1 cm from its edge). Pin through both lines.</p>`,
+   m:["B1 extends 1 cm below the line","B1 rises 13 cm above the line"],cam:[.5,.4,50,0,3]},
+  {t:"First seam, on the line",x:`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`,
+   m:["One stitch about every 4 mm","Sew from edge to edge, allowances included"],cam:[0,.45,26,0,0]},
+  {t:"Fold B1 down",x:`<p>Pull B1 from behind and fold it down: it continues A1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of B1 stays lying downwards, enclosed between the dike and B1.</p>`,
+   m:["Under the seam: 2.5 cm of A1 + its hem","Behind: allowance of B1, then B1"],cam:[.75,.25,50,0,-2]},
+  {t:"Second seam, close to the fold",x:`<p>Sew the folded edge of A1 onto B1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the A1 fabric, held by two lines of stitches.</p><p>B1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`,
+   m:["The sewn dike turns darker","A1 visible: 4.5 · dike: 2.5 · B1 visible: 9.5","Total: 16.5 (+ 1 of allowance at top and bottom)"],cam:[0,.1,46,0,-2]},
+  {t:"In section",x:`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>For strips 2 and 4 it is the reverse: the long piece (B2, B3) is at the top, carries the hem and forms the dike over A2 or A3.</p>`,
+   m:["Thickness shown × 8"],cam:[1.2,.05,40,0,-.5]}],
+ build(){const W=10.5,o={};this.o=o;
+   o.A=new THREE.Group();root.add(o.A);let m;
+   m=panel(W,5.5,"A","A1 · 4.5 cm visible + 1 cm allowance at the top");m.position.y=2.75;o.A.add(m);
+   m=panel(W,2.5,"A","A1 · these 2.5 cm become the dike",{dark:.8});m.position.y=-1.25;o.A.add(m);m.userData.vd=[mat("A",{}),m.material[4]];o.dk=m;
+   o.hem=new THREE.Group();o.hem.position.set(0,-2.5,-T/2);o.A.add(o.hem);m=panel(W,1,"A","A1 · 1 cm hem folded to the wrong side");m.position.set(0,-.5,T/2);o.hem.add(m);
+   o.cA=[chalk(o.A,-W/2,-2.5,W/2,-2.5,0),chalk(o.A,-W/2,0,W/2,0,0)];
+   o.B=new THREE.Group();root.add(o.B);
+   m=panel(W,2.5,"B","B1 · 2.5 cm that will stay hidden under the dike");m.position.y=-1.25;o.B.add(m);
+   m=panel(W,10.5,"B","B1 · 9.5 cm visible + 1 cm allowance at the bottom");m.position.y=-7.75;o.B.add(m);
+   o.al=new THREE.Group();o.al.position.set(0,0,T/2);o.B.add(o.al);m=panel(W,1,"B","B1 · 1 cm allowance, enclosed under the dike");m.position.set(0,.5,-T/2);o.al.add(m);
+   o.cB=[chalk(o.B,-W/2,0,W/2,0,0),chalk(o.B,-W/2,-2.5,W/2,-2.5,0)];
+   o.s1=seam(root,5.2,-.02,-5.2,-.02,0);o.s2=seam(root,5.2,-2.36,-5.2,-2.36,0);o.nd=mkNeedle();root.add(o.nd);},
+ pose(s,p){const o=this.o,k=k_(s,p),E=view.exp*3;
+   [...o.cA,...o.cB].forEach(g=>showLine(g,k(1)*(view.cut?0:1)));o.nd.visible=false;o.dk.material[4]=o.dk.userData.vd[s>6||(s===6&&p>.97)?1:0];
+   o.hem.rotation.x=Math.PI*k(2);o.hem.position.z=-T/2-E*.4;
+   const m=k(3),lift=Math.sin(Math.PI*m),op=k(5);
+   o.A.position.set(lerp(-6.5,0,m),lerp(1.5,0,m),lift*6+E);
+   o.B.position.set(lerp(6.5,0,m),lerp(6,0,m),(s<5?lerp(0,-T,m)+lift*2:lerp(-T,-2*T,op))-E);
+   o.B.rotation.x=s<5?Math.PI*m:Math.PI*(1-op);o.al.rotation.x=Math.PI*seg(op,.5,1);o.al.position.z=T/2+E*.4;
+   const z=o.A.position.z+T/2+.02;o.s1.position.z=z;o.s2.position.z=z;
+   reveal(o.s1,view.cut?0:s<4?0:s>4?1:p);reveal(o.s2,view.cut?0:s<6?0:s>6?1:p);
+   const sm=s===4?o.s1:s===6?o.s2:null;if(sm&&p>0&&p<1&&!view.cut){o.nd.visible=true;const u=(p*sm.userData.n)%1;aim(o.nd,V(5.05-sm.count*.4-.1,(s===4?-.02:-2.36)+.03,z+.03+Math.sin(Math.PI*u)*.12),V(-1,.05,.12-.3*Math.abs(u-.5)).normalize());}
+   setGatha(s===4&&p<1?o.s1.count:-1);},
+ ann(s){const o=this.o,L=-6.3,Rr=6.3,z=T;
+   name(o.A,[0,2.9,z],"A1");name(o.B,[0,-7.5,z],"B1");
+   if(s===0){dim(o.A,[-5.25,6.4,0],[5.25,6.4,0],"10.5",[0,.9,0]);dim(o.A,[L,-3.5,0],[L,5.5,0],"9",[-1.1,0,0]);dim(o.B,[Rr,-13,0],[Rr,1,0],"14",[1.1,0,0]);dim(o.B,[-5.25,-13.9,0],[5.25,-13.9,0],"10.5",[0,-.9,0]);}
+   if(s===1){dim(o.A,[L,-3.5,0],[L,-2.5,0],"1",[-1,0,0]);dim(o.A,[L,-2.5,0],[L,0,0],"2.5",[-1.1,0,0]);dim(o.A,[L,0,0],[L,5.5,0],"5.5",[-1.1,0,0]);
+     dim(o.B,[Rr,1,0],[Rr,0,0],"1",[1,0,0]);dim(o.B,[Rr,0,0],[Rr,-2.5,0],"2.5",[1.1,0,0]);dim(o.B,[Rr,-2.5,0],[Rr,-13,0],"10.5",[1.2,0,0]);}
+   if(s===2){name(o.hem,[3,-.5,-z],"hem",1);dim(o.A,[L,-2.5,0],[L,-1.5,0],"1 folded",[-1.6,0,0]);}
+   if(s===3||s===4){dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[Rr,-1,z],[Rr,0,z],"1",[1,0,0]);dim(root,[Rr,0,z],[Rr,13,z],"13",[1.1,0,0]);}
+   if(s===4)dim(root,[4.1,.9,z],[3.7,.9,z],"4 mm",[0,.9,0]);
+   if(s>=5&&s<7){name(root,[-3,-1.25,z*2],"dike",1);}
+   if(s===5)dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);
+   if(s===6){dim(root,[L,0,z],[L,4.5,z],"4.5",[-1.1,0,0]);dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[L,-12,z],[L,-2.5,z],"9.5",[-1.1,0,0]);
+     dim(root,[Rr,4.5,z],[Rr,5.5,z],"allowance 1",[1.6,0,0]);dim(root,[Rr,-13,z],[Rr,-12,z],"allowance 1",[1.6,0,0]);note(root,[8.6,-2.36,z],"1–2 mm from the fold");}
+   if(s===7){name(o.hem,[5.6,-.5,0],"hem of A1 · 1 cm",1);name(o.al,[5.6,.5,0],"allowance of B1 · 1 cm",1);name(o.A,[5.6,-1.25,.02],"dike (A1) · 2.5 cm",1);}}
+};
+
+const CINQ={tab:"3. Five strips",src:"",explode:true,
+ steps:[
+  {t:"Five strips, horizontal dikes done",x:`<p>Before this chapter, each strip has received its horizontal dike, with the folds and the two seams of chapter 2: C1 over D1, B2 over A2, A1 over B1, B3 over A3, C2 over D2. The top piece always covers the bottom one.</p><p>The sides are still <strong>flat</strong>: no vertical fold has been made. That is the work of this chapter.</p><p>The strips are not cut to the same width: 10.5 cm for the three middle ones, 8 cm for the two outer ones.</p>`,
+   m:["Darker = dike already sewn (here, the horizontal dikes)","Strips 2, 3, 4: 10.5 wide","Strips 1 and 5: 8 wide","All: 18.5 high (16.5 + 2 of allowances)"],cam:[0,.08,92,0,0]},
+  {t:"Draw the sides",x:`<p>On each side of the centre strip (A1-B1): a line 1 cm from the edge, another 2.5 cm further in. Between the two sides, 3.5 cm remain.</p><p>On strips 2 and 4, draw the same lines (1 then 2.5) on the side that touches the centre: 7 cm remain.</p><p>You can also draw the second side of the centre later, after the first seam, 3.5 cm from it. The result is the same.</p>`,
+   m:["Centre: 1 · 2.5 · 3.5 · 2.5 · 1 = 10.5","Strips 2 and 4: 1 · 2.5 · 7 = 10.5"],cam:[0,.08,92,0,0]},
+  {t:"Fold 1 cm on the left side of the centre",x:`<p>Fold the first centimetre of the centre strip to the wrong side, on the first line, and press the fold with the iron. The fold takes the end of the horizontal dike with it.</p>`,
+   m:["Hem: 1 cm, to the wrong side","From the fold, there remain: 2.5 · 3.5 · 2.5 · 1"],cam:[.5,.4,52,-3,0]},
+  {t:"Slide strip 2 under the centre, wrong sides together",x:`<p>Turn strip 2 over and slide it under the centre: the two wrong sides touch.</p><p>The <strong>second line of the centre</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of strip 2</strong> (1 cm from its edge). Pin through both lines.</p><p>Check the height: 2.5 cm between the bottom of the centre dike and the top of the dike of strip 2.</p>`,
+   m:["Strip 2 extends 1 cm beyond the line","Line on line, pins through both"],cam:[.5,.4,56,-2,0]},
+  {t:"First seam: on the line",x:`<p>Sew exactly <strong>on the shared line</strong>, in rakusu stitch, through both fabrics, from one end of the strip to the other.</p><p>This seam will be at the edge of the dike, on the centre side.</p>`,
+   m:["Where: on the 2nd line of the centre, 3.5 cm from its edge","One stitch about every 4 mm","Sew from end to end, allowances included"],cam:[0,.4,44,-2,0]},
+  {t:"Fold strip 2 back to the left",x:`<p>Pull strip 2 from behind and fold it back to the left: it continues the centre and its right side shows again. Iron.</p><p>Its 1 cm allowance stays lying to the left, enclosed under the dike. “Show the back” reveals it.</p><p>During these steps, the three other strips are moved out of view.</p>`,
+   m:["On strip 2: 2.5 cm of the centre + its hem","Underneath: the 1 cm allowance of strip 2"],cam:[.55,.35,58,-4,0]},
+  {t:"Second seam: right at the fold",x:`<p>Sew the folded edge of the centre onto strip 2, <strong>1 or 2 mm from the fold</strong>. The vertical dike is made: 2.5 cm wide, between two lines of stitches.</p>`,
+   m:["Where: 1 or 2 mm from the folded edge of the centre","The sewn dike turns darker","Gap between the two seams: about 2.4 cm"],cam:[0,.2,62,-4,-1.5]},
+  {t:"The same on the right, with strip 4",x:`<p>The same five gestures on the other side of the centre: fold 1 cm, slide strip 4 underneath wrong sides together, first seam on the line, fold back, second seam right at the fold.</p><p>Strip 2 stays sewn on the left meanwhile.</p>`,
+   m:["Overlap: 2.5 on each side of the centre","Vertical gap between dikes: 2.5"],cam:[-.35,.4,62,2,0],dur:26000},
+  {t:"Strips 2 and 4 over the outer strips",x:`<p>Draw the free edge of strips 2 and 4 (1 cm then 2.5), fold 1 cm, then slide C1-D1 underneath on the left and C2-D2 on the right. Same gestures: first seam on the line, fold back, second seam right at the fold.</p>`,
+   m:["Order of overlap: 3 → 2 and 4 → 1 and 5","Each vertical dike: 2.5 cm, two seams"],cam:[.3,.45,76,0,0],dur:26000},
+  {t:"Check and draw the place of the frame",x:`<p>The centre must measure <strong>27.5 × 16.5 cm</strong>. Chalk this rectangle: a 1 cm allowance remains all round, that is 29.5 × 18.5 cm in all. The frame will be laid on this line.</p><p>“Show the back” reveals the hidden parts of each strip.</p>`,
+   m:["3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 + 2.5 + 3.5 = 27.5","4.5 + 2.5 + 9.5 = 16.5","With the allowances: 29.5 × 18.5"],cam:[0,.08,58,0,0]}],
+ build(){const o={};this.o=o;o.bands=BANDS.map(b=>{const g=buildBand(b);root.add(g);return g;});
+   o.lines=[];const L=(g,x,i)=>o.lines.push([chalk(g,x,-9.25,x,9.25,g.userData.b.lvl*LV+T*.6,{one:true}),i]);
+   [-4.25,-1.75,1.75,4.25].forEach(x=>L(o.bands[2],x,1));L(o.bands[1],-1.75+6,1);L(o.bands[1],-4.25+6,1);L(o.bands[3],1.75-6,1);L(o.bands[3],4.25-6,1);
+   L(o.bands[1],-10.25+6,3);L(o.bands[1],-7.75+6,3);L(o.bands[3],10.25-6,3);L(o.bands[3],7.75-6,3);L(o.bands[0],-7.75+12,3);L(o.bands[4],7.75-12,3);
+   o.box=[[-13.75,8.25,13.75,8.25],[13.75,8.25,13.75,-8.25],[13.75,-8.25,-13.75,-8.25],[-13.75,-8.25,-13.75,8.25]].map(q=>chalk(root,...q,2*LV+2.2*T,{one:true,info:"Frame line: 27.5 × 16.5 cm"}));
+   // les quatre assemblages : A recouvre B ; ax = ligne de couture ; hs = côté de l'ourlet de A ; si = rang des coutures de A
+   o.joints=[{A:2,B:1,ax:-1.75,hs:1,si:0,sh:-5.5},{A:2,B:3,ax:1.75,hs:-1,si:2,sh:5.5},{A:1,B:0,ax:-7.75,hs:1,si:0,sh:-5.5},{A:3,B:4,ax:7.75,hs:-1,si:0,sh:5.5}];},
+ pose(S,P){const o=this.o,k=k_(S,P),E=view.exp*6;
+   const all=q=>({hem:seg(q,0,.14),in:ease(seg(q,.14,.4)),s1:seg(q,.42,.56),out:ease(seg(q,.58,.82)),s2:seg(q,.84,1)});
+   const Q=[{hem:k(2),in:k(3),s1:S>4?1:S<4?0:P,out:k(5),s2:S>6?1:S<6?0:P},all(S>7?1:S<7?0:P),all(S>8?1:S<8?0:P),all(S>8?1:S<8?0:P)];
+   o.bands.forEach(g=>{const b=g.userData.b;g.rotation.y=0;g.position.set(b.x,0,b.lvl*E*.5);g.userData.seams.forEach(m=>reveal(m,1));});
+   // les bandes qui ne sont pas concernées s'écartent hors du champ
+   const away=t=>16*k(2)*(S>t?0:S===t?1-ease(seg(P,0,.14)):1),far=[0,away(7),away(8),away(8)];
+   o.joints.forEach((j,n)=>{const q=Q[n],A=o.bands[j.A],B=o.bands[j.B],bb=B.userData.b,d=bb.x-j.ax,sg=Math.sign(d),zfl=A.userData.b.lvl*LV+bb.lvl*LV-T;
+     A.userData.hems.filter(H=>H.userData.s===j.hs).forEach(H=>H.rotation.y=-H.userData.s*Math.PI*q.hem);
+     const th=sg*Math.PI*(q.out>0?1-q.out:q.in),axx=j.ax+j.sh*(1-q.in)*(n>1?2:1)*(q.out>0?0:1)+Math.sign(j.sh)*far[n];
+     const dip=q.out>0?0:Math.sin(Math.PI*q.in)*2.5;
+     B.rotation.y=th;B.position.set(axx+d*Math.cos(th),0,-d*Math.sin(th)+(q.out>0?lerp(zfl,0,q.out):lerp(0,zfl,q.in))-dip+bb.lvl*E*.5);
+     const mg=B.userData.marg;if(mg)mg.rotation.y=-mg.userData.dir*Math.PI*q.out;
+     reveal(A.userData.side[j.si],q.s1);reveal(A.userData.side[j.si+1],q.s2);
+     (A.userData.vds||[]).filter(m=>A.userData.b.lvl<2||m.userData.sd===-j.hs).forEach(m=>{m.material[4]=m.userData.vd[q.s2>.97?1:0];});});
+   // avant son tour, la bande 4 reste à l'écart ; les bandes 1 et 5 aussi
+   const ln=i=>i===1?(S<1?0:S===1?k(1):S<8?1:S===8?1-seg(P,0,.4):0):(S<7?0:S===7?k(7):S===8?1-seg(P,.5,.9):0);
+   o.lines.forEach(([g,i])=>showLine(g,ln(i)));
+   o.box.forEach(g=>showLine(g,k(9)));setGatha(-1);},
+ ann(S){const o=this.o,z=2*LV+3*T;
+   o.bands.forEach((g,n)=>{if(n===1&&(S===3||S===4))return;const b=g.userData.b,cx=b.cols.find(c=>c[2]===0),x=(cx[0]+cx[1])/2-b.x;name(g,[x,b.short?6:3.5,z],b.top);name(g,[x,b.short?-3.5:-6,z],b.bot);});
+   if(S===0){o.bands.forEach(g=>{const b=g.userData.b,x0=b.cols[0][0]-b.x-(b.lvl===2||b.id===2?1:0),x1=b.cols[b.cols.length-1][1]-b.x+(b.lvl===2||b.id===4?1:0);
+       dim(g,[x0,10.4,z],[x1,10.4,z],b.lvl===0?"8":"10.5",[0,.9,0]);});dim(o.bands[0],[-3.6,-9.25,z],[-3.6,9.25,z],"18.5",[-1.3,0,0]);}
+   if(S===1||S===2){const g=o.bands[2];[[-5.25,-4.25,"1"],[-4.25,-1.75,"2.5"],[-1.75,1.75,"3.5"],[1.75,4.25,"2.5"],[4.25,5.25,"1"]].slice(S===2?1:0).forEach(([a,b,t])=>dim(g,[a,-10.2,z],[b,-10.2,z],t,[0,-.9,0]));}
+   if(S===1){const h=o.bands[1];[[-1.75,-.75,"1"],[-4.25,-1.75,"2.5"],[-11.25,-4.25,"7"]].forEach(([a,b,t])=>dim(h,[a+6,10.4,z],[b+6,10.4,z],t,[0,.9,0]));}
+   if(S===2)note(root,[-4.75,11,z],"hem: 1 cm folded underneath");
+   if(S===3){note(root,[-1.75,11,z],"line on line");}
+   if(S===4)note(root,[-1.75,11,z],"1st seam: on the line");
+   if(S===5)note(root,[-3,11,z],"the 1 cm allowance stays under the dike");
+   if(S===6)dim(root,[-6.6,1.25,z],[-6.6,-1.25,z],"2.5",[-1.2,0,0]);
+   if(S===6||S===7){note(root,[-.4,11,z],"1st seam");note(root,[-5.8,12.5,z],"2nd, right at the fold");
+     dim(root,[-4.25,-10.2,z],[-1.75,-10.2,z],"2.5",[0,-.9,0]);dim(root,[-4.25,-12,z],[-3.25,-12,z],"hem 1, underneath",[-2.6,-.9,0]);dim(root,[-2.75,-12,z],[-1.75,-12,z],"allowance 1, underneath",[1.2,-2.2,0]);}
+   if(S===7){note(root,[1.2,12.5,z],"1st");note(root,[4.7,11,z],"2nd");dim(root,[1.75,-10.2,z],[4.25,-10.2,z],"2.5",[0,-.9,0]);dim(root,[5.2,1.25,z],[5.2,-1.25,z],"2.5",[1.2,0,0]);}
+   if(S===8){note(root,[-7.75,11.2,z],"1st seam");note(root,[-10.6,12.6,z],"2nd, right at the fold");note(root,[7.75,11.2,z],"1st seam");note(root,[10.6,12.6,z],"2nd, right at the fold");
+     dim(root,[-10.25,-10.2,z],[-7.75,-10.2,z],"2.5",[0,-.9,0]);dim(root,[7.75,-10.2,z],[10.25,-10.2,z],"2.5",[0,-.9,0]);}
+   if(S===9){dim(root,[-13.75,10.6,z],[13.75,10.6,z],"27.5",[0,.9,0]);dim(root,[-16.2,-8.25,z],[-16.2,8.25,z],"16.5",[-1.3,0,0]);
+     dim(root,[16,8.25,z],[16,3.75,z],"4.5",[1.1,0,0]);dim(root,[16,3.75,z],[16,1.25,z],"2.5",[1.1,0,0]);dim(root,[16,1.25,z],[16,-8.25,z],"9.5",[1.1,0,0]);
+     const xs=[-13.75,-10.25,-7.75,-4.25,-1.75,1.75,4.25,7.75,10.25,13.75];xs.slice(0,-1).forEach((x,i)=>dim(root,[x,-10.4,z],[xs[i+1],-10.4,z],i%2?"2.5":"3.5",[0,-.9,0]));
+     dim(root,[13.75,-11.8,z],[14.75,-11.8,z],"allowance 1",[1.4,-.6,0]);}}
+};
+
+const CADRE={tab:"4. Frame",src:"",explode:true,
+ steps:[
+  {t:"The frame strip",x:`<p>A strip of <strong>125 × 10 cm</strong>. Fold it in half lengthwise and iron: the frame is double, it surrounds the centre front and back.</p><p>Draw a line 4 cm from the fold on each face: 1 cm remains to the edge, which you turn in with the iron.</p>`,
+   m:["Cut: 125 × 10","1 (turned in) · 4 · 4 · 1 (turned in)","Finished frame: 4 wide, double"],cam:[.45,.55,52,-52,0]},
+  {t:"Mark the reference points on the strip",x:`<p>Here is the strip folded in half, flat, over its whole length. With chalk, on the turned-in edge, mark the points below, from left to right.</p><p>Each <strong>side</strong> of the centre takes its length: 27.5 cm for the top and the bottom, 16.5 cm for the two sides. Each <strong>corner</strong> takes 8 cm, twice the width of the frame: these 8 cm disappear into the corner fold.</p><p>The start and the end each keep <strong>5 cm</strong>: 4 cm for the last corner, which is closed with the two ends, and 1 cm turned in. 3 cm are left in reserve, to trim at the end.</p>`,
+   m:["5 + 27.5 + 8 + 16.5 + 8 + 27.5 + 8 + 16.5 + 5 = 122","Sides: 27.5 + 16.5 + 27.5 + 16.5 = 88","Corners: 3 × 8 = 24 · start and end: 5 + 5","Cut 125: 3 cm in reserve"],cam:[0,.08,215,0,-3]},
+  {t:"Lay the frame on the line",x:`<p>The frame is <strong>a single strip</strong>, folded in half: one half goes in front of the centre, the other behind. Start from the top left corner. Lay the turned-in front edge on the top line, drawn 1 cm from the edge of the centre. Fix the front face only.</p><p>At each corner, the strip turns at a right angle. The <strong>8 cm</strong> of the corner disappear into the fold: 4 cm run to the outer edge, 4 cm come back, and a triangle folds underneath, at 45°. The next mark thus falls on the corner of the line.</p><p>Order: top, right, bottom, left. The last corner, top left, is closed with the two ends of the strip.</p>`,
+   m:["Order: top → right → bottom → left","Inner edge of the frame = the line: 27.5 × 16.5","At each corner: 8 = 4 + 4","Outer edge: 35.5 × 24.5"],cam:[0,.08,90,2,-1],dur:22000},
+  {t:"The direction of the corners",x:`<p>In front, the length folds <strong>over</strong> the height: the top and bottom sides pass over the left and right sides. Behind, it is the reverse: the height over the length. The thickness is spread more evenly this way.</p><p>Last corner, top left: it is made with the two ends of the strip. Each end gives 4 cm; turn the last centimetre of each inside. Press “Show the back” to see the back corners.</p>`,
+   m:["Front: top and bottom on top","Back: left and right on top","Corners at 45°"],cam:[-.35,.4,30,-13,8]},
+  {t:"Sew the front face and the corners",x:`<p>Sew the inner edge of the frame onto the centre in small rakusu stitches. Also sew the four front corners, along the 45° fold. The needle does not go through to the back.</p><p>Turn the work over and sew the four back corners. The stitches imitate the reverse of the rakusu stitch. Each corner is sewn in one go, without stopping.</p>`,
+   m:["Inner edge: 2 × (27.5 + 16.5) = 88 cm of seam","Corners: 4 in front, then 4 on the back"],cam:[0,.08,70,0,0]},
+  {t:"The silk on the back",x:`<p>Turn the work over. Lay one or two layers of white cotton, then the 20 × 30 cm silk. Sew the inner edge of the back frame onto the silk and the cotton in <strong>slip stitch</strong>: once under the edge of the frame, once in the silk.</p><p>The thread must not come out on the front.</p>`,
+   m:["Silk: 20 × 30","Cotton: 20 × 30, one or two layers"],cam:[Math.PI,.08,70,0,0]},
+  {t:"The seams that go through",x:`<p>Two lines now hold the two faces together: the outer round of the frame, then a line in the middle of the frame, on all four sides. They go through all the layers.</p>`,
+   m:["Outer round: close to the edge","Middle line: 2 cm from the edge"],cam:[0,.08,70,0,0]}],
+ build(){const o=buildRakusu();this.o=o;o.strip=new THREE.Group();root.add(o.strip);const L=125,h=n=>{const g=new THREE.Group();o.strip.add(g);return g;};
+   // bande dépliée : deux moitiés articulées sur le pli central, ourlets articulés
+   o.h1=h();o.h2=h();[[o.h1,1],[o.h2,-1]].forEach(([g,s])=>{const m=panel(L,4,"E","Frame E: 4 cm face");m.position.set(0,s*2,0);g.add(m);
+     const hm=new THREE.Group();hm.position.set(0,s*4,-T/2);g.add(hm);const e=panel(L,1,"E","Frame E: 1 cm turned inwards");e.position.set(0,s*.5,T/2);hm.add(e);g.userData.hem=hm;g.userData.s=s;});
+   // règle des repères : la bande pliée, à plat
+   o.rule=new THREE.Group();root.add(o.rule);const rb=panel(L,4,"E","Frame E folded in half: 125 × 4 cm. The marks go on the turned-in edge.");o.rule.add(rb);
+   o.marks=[[5,"start"],[27.5,"top side"],[8,"corner"],[16.5,"right side"],[8,"corner"],[27.5,"bottom side"],[8,"corner"],[16.5,"left side"],[5,"end"],[3,"to trim"]];
+   let xx=-L/2;o.marks.forEach(m=>{m.x0=xx;xx+=m[0];m.x1=xx;if(xx<L/2-.01)chalk(o.rule,xx,-2,xx,2,T/2+.01,{one:true,info:"Chalk mark"});});
+   // la pose : une seule bande, quatre tronçons articulés sur les coins extérieurs ; le tronçon du dessus replie un triangle à 45°
+   const Ls=[35.5,24.5,35.5,24.5],nmS=["top side","right side","bottom side","left side"];
+   o.wrap=new THREE.Group();o.g.add(o.wrap);o.wseg=[];o.wfl=[[],[],[],[]];o.wface=[[],[]];let par=o.wrap;
+   Ls.forEach((Lk,k)=>{const G=new THREE.Group();G.position.set(k?Ls[k-1]:0,0,0);par.add(G);par=G;o.wseg.push(G);
+     [1,-1].forEach((s,fi)=>{const F=new THREE.Group();G.add(F);o.wface[fi].push(F);const z=s*(s>0?FZ:5*T),hi=s*T*.6,over=(k%2===0)===(s>0),info=`Frame E, ${s>0?"front face":"back face"}: ${nmS[k]}, 4 cm wide`;
+       if(!over){F.add(poly([[0,0],[Lk,0],[Lk,-4],[0,-4]],z,"E",info,{dark:.9}));return;}
+       F.add(poly([[0,0],[Lk,0],[Lk-4,-4],[4,-4]],z+hi,"E",info));
+       [[0,k,-Math.PI/4,-1],[Lk,(k+1)%4,-3*Math.PI/4,1]].forEach(([x,c,a,sy])=>{const H=new THREE.Group();H.position.set(x,0,z+hi);H.rotation.z=a;F.add(H);const Rg=new THREE.Group();H.add(Rg);
+         Rg.add(poly([[0,0],[5.657,0],[2.828,sy*2.828]],0,"E","Frame corner: this triangle folds underneath, at 45°"));Rg.userData={s,sy,H,z0:z+hi};o.wfl[c].push(Rg);});});});},
+ pose(N,P){const o=this.o,s=N>1?N-1:N,p=P,k=k_(s,p);o.rule.visible=N===1;
+   if(N===1){o.strip.visible=false;o.g.visible=false;setGatha(-1);return;}
+   poseRakusu(o,{fF:s>=2,fB:s>=2,silk:s>=4,sq:0,straps:0});o.strip.visible=s===0;o.g.visible=s>=1;
+   if(s===0){const f=seg(ease(p),.35,1);[o.h1,o.h2].forEach(g=>{g.userData.hem.rotation.x=-g.userData.s*Math.PI*seg(ease(p),0,.35);g.rotation.x=-g.userData.s*(Math.PI/2-.5)*f;});}
+   // pose : la bande arrive par le haut, puis tourne à chaque coin ; le triangle de l'angle se replie dessous
+   o.wrap.visible=s===1;
+   if(s===1){const E=view.exp*6,W=[[.17,.37],[.41,.61],[.65,.85]];o.wface[0].forEach(F=>F.position.z=E*2.2);o.wface[1].forEach(F=>F.position.z=-E*2.6);
+     o.wrap.position.set(-17.75,12.25+(1-ease(seg(p,0,.13)))*9,0);
+     o.wseg.forEach((G,k)=>{if(k)G.rotation.z=-Math.PI/2*ease(seg(p,W[k-1][0],W[k-1][1]));});
+     o.wfl.forEach((arr,c)=>{const f=c?ease(seg(p,W[c-1][0]+.09,W[c-1][1]+.03)):ease(seg(p,.88,1));arr.forEach(Rg=>{const u=Rg.userData;const c=Math.cos(Math.PI*f);Rg.scale.y=Math.abs(c)<.02?.02:c;u.H.position.z=u.z0-u.s*T*.35*f;});});}
+   const S=o.fF.userData.S,B=o.fB.userData.S;
+   sAll(S.inner,s>3?1:s===3?seg(p,0,.45):0);sAll(S.diag,s>3?1:s===3?seg(p,.45,.72):0);
+   sAll(B.inner,0);sAll(B.diag,s>3?1:s===3?seg(p,.74,1):0);
+   [S,B].forEach(X=>{sAll(X.out,s>5?1:s===5?seg(p,0,.5):0);sAll(X.mid,s>5?1:s===5?seg(p,.5,1):0);});
+   o.bands.forEach(g=>[...g.userData.seams,...g.userData.side].forEach(m=>reveal(m,1)));
+   if(s===4){const q=k(4);o.cot.position.z-=(1-seg(q,0,.5))*8;o.silk.position.z-=(1-seg(q,.4,1))*8;}
+   setGatha(-1);},
+ ann(S){const o=this.o,z=FZ+4*T,s=S>1?S-1:S===1?-1:0;
+   if(S===1){o.marks.forEach((m,i)=>{const ang=m[0]===8,lab=String(m[0]);dim(o.rule,[m.x0,3.2,.1],[m.x1,3.2,.1],lab,[0,i===0||i===9?2.3:.9,0]);
+       name(o.rule,[(m.x0+m.x1)/2,i===9?-13.5:ang||m[0]===5?-9.5:-5.5,.1],m[1],1);});
+     note(o.rule,[-34,-15,.1],"start and end: 4 of corner + 1 turned in");
+     note(o.rule,[0,17,.1],"frame strip, folded in half: 125 cm");dim(o.rule,[-64.5,-2,.1],[-64.5,2,.1],"4",[-1.2,0,0]);}
+   if(s===0){dim(o.h1,[-59,0,.2],[-59,4,.2],"4",[-1,0,0]);dim(o.h2,[-59,0,.2],[-59,-4,.2],"4",[-1,0,0]);note(o.h1,[-52,4.6,.2],"1 cm turned in, on each face");note(o.strip,[-46,0,-3.2],"fold in the middle · 125 cm long");name(o.h1,[-41,2,.3],"frame E");}
+   if(s===1){dim(o.g,[-17.75,13.6,z],[17.75,13.6,z],"35.5",[0,.9,0]);dim(o.g,[19.3,-12.25,z],[19.3,12.25,z],"24.5",[1.3,0,0]);dim(o.g,[-17.75,-10.25,z],[-13.75,-10.25,z],"4",[0,.9,0]);
+     dim(o.g,[-13.75,7.2,z],[13.75,7.2,z],"27.5",[0,-.9,0]);dim(o.g,[12.6,-8.25,z],[12.6,8.25,z],"16.5",[-1.4,0,0]);
+     dim(o.g,[13.75,10.25,z],[17.75,10.25,z],"4",[0,.9,0]);dim(o.g,[15.75,8.25,z],[15.75,12.25,z],"4",[1.1,-.6,0]);note(o.g,[11.5,15.2,z],"corner: 8 = 4 + 4");
+     note(o.g,[-12.5,15.2,z],"start and end: 4 + 4");name(o.g,[0,10.25,z],"top side",1);name(o.g,[15.75,0,z],"right side",1);name(o.g,[0,-10.25,z],"bottom side",1);name(o.g,[-15.75,0,z],"left side",1);}
+   if(s===2){const zb=-8*T;[[name(o.g,[-10,10.25,z],"the top goes over",1),name(o.g,[-15.75,2,z],"the side goes under",1),note(o.g,[-15.75,10.25,z],"45°")],
+       [name(o.g,[-10,10.25,zb],"back: the top goes under",1),name(o.g,[-15.75,2,zb],"back: the side goes over",1),note(o.g,[-15.75,10.25,zb],"45°")]].forEach((a,i)=>a.forEach(sp=>sp.userData.face=i?-1:1));}
+   if(s===3){dim(o.g,[-13.75,7,z],[13.75,7,z],"27.5",[0,-.9,0]);dim(o.g,[-12.4,-8.25,z],[-12.4,8.25,z],"16.5",[1.3,0,0]);}
+   if(s===4){const zb=-9*T;name(o.g,[0,0,zb],"silk");dim(o.g,[-15,-11.3,zb],[15,-11.3,zb],"30",[0,-.9,0]);dim(o.g,[-16.2,-10,zb],[-16.2,10,zb],"20",[1.2,0,0]);}
+   if(s===5){dim(o.g,[13.75,-10.25,z],[15.75,-10.25,z],"2",[0,-.9,0]);dim(o.g,[15.75,-10.25,z],[17.75,-10.25,z],"2",[0,-.9,0]);}}
+};
+
+const CARRES={tab:"5. Squares",src:"",explode:true,
+ steps:[
+  {t:"Prepare a small square",x:`<p>In a 4 × 4 cm square, turn in 0.75 cm on all four sides and iron: a square of <strong>2.5 × 2.5 cm</strong> remains, perfectly true.</p><p>Four are needed. These squares are the sign of Sōtō Zen; they finish the centre of the rakusu.</p>`,
+   m:["Cut: 4 × 4","Turned in: 0.75 on each side","Finished: 2.5 × 2.5"],cam:[.4,.5,13,0,0]},
+  {t:"Place them at the four corners",x:`<p>Place a square at each corner of the centre, astride the inner corner of the frame: a third of the square on the frame, two thirds on the centre. Sew it all round in rakusu stitch, through all the layers.</p><p>Make each stitch in two movements: push the needle straight down, pull the thread, then come back up from the back. On the back, the stitches should draw a neat square.</p>`,
+   m:["Overlap on the frame: a third, about 0.8 (to be confirmed)","On the centre: about 1.7","Seam: on all four sides, visible on the back"],cam:[0,.08,70,0,0]}],
+ build(){const o=buildRakusu();this.o=o;o.one=new THREE.Group();root.add(o.one);
+   const c=panel(2.5,2.5,"F","Small square: 2.5 × 2.5 cm finished");o.one.add(c);o.fl=[[0,1],[1,0],[0,-1],[-1,0]].map(([a,b])=>{const g=new THREE.Group();g.position.set(a*1.25,b*1.25,-T/2);o.one.add(g);
+     const m=panel(a?.75:2.5,a?2.5:.75,"F","0.75 cm turned to the wrong side");m.position.set(a*.375,b*.375,T/2);g.add(m);g.userData.ax=[a,b];return g;});},
+ pose(s,p){const o=this.o,k=k_(s,p);o.one.visible=s===0;o.g.visible=s===1;
+   o.fl.forEach(g=>{const [a,b]=g.userData.ax,q=s===0?ease(p):1;g.rotation.set(-b*Math.PI*q*.97,a*Math.PI*q*.97,0);});
+   poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:0});
+   [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...o.fB.userData.S.out,...o.fB.userData.S.mid,...o.fB.userData.S.diag].forEach(m=>reveal(m,1));
+   o.fB.userData.S.inner.forEach(m=>m.visible=false);
+   o.sq.forEach((g,i)=>{const q=s===1?ease(seg(p,i*.1,i*.1+.4)):1;g.position.z+=(1-q)*8;sAll(g.userData.s,s===1?seg(p,.5,1):1);sAll(g.userData.sb,s===1?seg(p,.5,1):1);});setGatha(-1);},
+ ann(s){const o=this.o,z=FZ+5*T;
+   if(s===0){dim(o.one,[-1.25,1.7,.2],[1.25,1.7,.2],"2.5",[0,.9,0]);dim(o.one,[1.7,-1.25,.2],[1.7,1.25,.2],"2.5",[1.2,0,0]);name(o.one,[0,0,.3],"F");}
+   if(s===1){[["F1",-13.3,7.8],["F2",13.3,7.8],["F3",13.3,-7.8],["F4",-13.3,-7.8]].forEach(([n,x,y])=>name(o.g,[x,y,z],n,1));
+     dim(o.g,[-14.55,5.3,z],[-12.05,5.3,z],"2.5",[0,-.9,0]);dim(o.g,[-14.55,10,z],[-13.75,10,z],"0.8",[0,.9,0]);}}
+};
+
+const BRET={tab:"6. Straps and neck",src:"",explode:true,
+ steps:[
+  {t:"One strap",x:`<p>A strip of <strong>97 × 10 cm</strong>. Fold it in half lengthwise, right sides together. Draw a line 4 cm from the fold and sew along the whole length, in backstitch or by machine, as well as one of the short ends.</p><p>Turn it right side out with a rod. Turn in 1 cm at the other end and close in slip stitch. Iron with the seam shifted by 0.5 cm, so that it stays on the inside.</p>`,
+   m:["Cut: 97 × 10 (longer for a tall person)","Seam 4 from the fold","Finished: 95 × 4 · two are needed, of the same length"],cam:[.5,.55,40,-37,0]},
+  {t:"The neck piece",x:`<p>A piece of <strong>21 × 22 cm</strong>. Fold it in half across the 21 side, draw a line 1 cm from the edge and sew. Turn it right side out: the seam ends up inside, in the middle of one face. Iron flat.</p><p>You get a double band 9.5 cm wide and 22 long. Draw a line 1 cm from each end.</p>`,
+   m:["Cut: 21 × 22","Folded and sewn at 1: 9.5 × 22","Lines 1 from each end"],cam:[.4,.5,52,0,0]},
+  {t:"Catch the straps in the neck piece",x:`<p>Mark the middle of each strap (47.5 cm) and the middle of the neck piece. Open the neck piece. Lay each strap across it, 1 cm from one end, middle on middle, and fold that centimetre over the strap.</p><p>Sew each strap in running stitch, with thread the colour of the fabric.</p>`,
+   m:["Middle of a strap: 47.5","Strap laid 1 from the end","Between the two straps: 12"],cam:[0,.35,66,0,0]},
+  {t:"Close the neck piece",x:`<p>Fold the neck piece in half: the two straps end up one on top of the other, inside. Close both sides in slip stitch.</p><p>The finished piece measures about 9.5 × 10 cm. The straps take up the top 4 cm.</p>`,
+   m:["Finished piece: about 9.5 × 10","Straps stacked in the top part"],cam:[.35,.5,40,0,5]},
+  {t:"Attach the straps to the rakusu",x:`<p>Lay the straps on the top of the rakusu: the upper one in the neck piece goes to the <strong>inside</strong>, the lower one to the <strong>outside</strong>, side by side in each corner. They cover the frame over 4 cm and stop at its inner edge.</p><p>Sew <strong>4 cm from the end of the straps</strong>, that is along the top edge of the rakusu, in small rakusu stitches. Reinforce the ends. The line of stitches is at the top, and the end of the straps shows no stitches.</p><p>Laid flat, the neck piece points to the outside of the loop. When worn, it hangs down the back, below the nape.</p>`,
+   m:["Overlap: 4","Seam: along the top edge, 4 from the end of the straps","Two straps side by side: 8 wide per corner"],cam:[0,.05,142,0,21]}],
+ build(){const o=buildRakusu();this.o=o;const A=n=>{const g=new THREE.Group();root.add(g);o[n]=g;return g;};
+   // 0 : bretelle à plat, pliée dans la longueur
+   A("s0");o.sh=[1,-1].map(s=>{const g=new THREE.Group();o.s0.add(g);const m=panel(97,5,"S","Strap: half of 5 cm (4 + 1 of allowance)");m.position.y=s*2.5;g.add(m);g.userData.s=s;return g;});
+   o.sl=chalk(o.sh[0],-48.5,4,48.5,4,0);o.fin=panel(95,4,"S","Finished strap: 95 × 4 cm",{t:2*T});o.s0.add(o.fin);
+   // 1 : pièce du cou 21 × 22 → 9,5 × 22
+   A("s1");o.kh=[1,-1].map(s=>{const g=new THREE.Group();o.s1.add(g);const m=panel(10.5,22,"K","Neck piece: half of 10.5 cm");m.position.x=s*5.25;g.add(m);g.userData.s=s;return g;});
+   o.kfin=panel(9.5,22,"K","Neck piece folded and sewn: 9.5 × 22 cm, seam in the middle of one face",{t:2*T});o.s1.add(o.kfin);
+   o.kl=[chalk(o.kfin,-4.75,10,4.75,10,T/2),chalk(o.kfin,-4.75,-10,4.75,-10,T/2)];
+   // 2-3 : bretelles en travers de la pièce du cou ouverte (22 de long, axe Y), puis pliage
+   A("s2");o.half=[1,-1].map(s=>{const g=new THREE.Group();o.s2.add(g);const k=panel(9.5,10,"K","Neck piece: half of 10 cm",{t:2*T});k.position.y=s*5;k.rotation.y=Math.PI;g.add(k);
+     const st=panel(95,4,"S",`${s>0?"Upper strap (will go to the inside)":"Lower strap (will go to the outside)"}: 95 × 4 cm`,{t:2*T,same:true});st.position.set(0,s*8,3*T);g.add(st);
+     const fl=new THREE.Group();fl.position.set(0,s*10,T);g.add(fl);const f=panel(9.5,1,"K","1 cm of the neck piece folded over the strap",{dark:.85,same:true});f.position.set(0,s*.5,0);fl.add(f);g.userData.fl=fl;g.userData.s=s;
+     g.userData.seam=seam(g,4.7,s*9.5,-4.7,s*9.5,5.2*T,{info:"Seam in running stitch, thread the colour of the fabric",straight:true});return g;});},
+ pose(s,p){const o=this.o,k=k_(s,p),e=ease(p);
+   o.s0.visible=s===0;o.s1.visible=s===1;o.s2.visible=s===2||s===3;o.g.visible=s===4;
+   if(s===0){const f=seg(e,0,.5);o.sh.forEach(g=>{g.rotation.x=g.userData.s*(Math.PI/2)*f*.985;g.visible=e<.72;});showLine(o.sl,seg(e,.45,.6));o.fin.visible=e>=.72;}
+   if(s===1){const f=seg(e,0,.5);o.kh.forEach(g=>{g.rotation.y=-g.userData.s*(Math.PI/2)*f*.985;g.visible=e<.7;});o.kfin.visible=e>=.7;o.kl.forEach(l=>showLine(l,seg(e,.85,1)));}
+   if(s===2||s===3){const a=s===2?e:1,c=s===3?e:0;
+     o.half.forEach(g=>{const sg=g.userData.s;g.children[1].position.z=3*T+(1-seg(a,0,.4))*8;g.userData.fl.rotation.x=sg*Math.PI*seg(a,.45,.8)*.97;g.userData.fl.position.z=T+seg(a,.45,.8)*4*T;
+       reveal(g.userData.seam,s===3?1:seg(a,.82,1));g.rotation.x=sg<0?-Math.PI*c:0;g.position.z=sg<0?10*T*c+view.exp*2*c:0;});}
+   poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:s===4});
+   if(s===4){o.straps.position.z+=(1-e)*10;o.strapSeam.forEach(m=>reveal(m,seg(p,.6,1)));
+     [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...o.sq.flatMap(g=>[...g.userData.s,...g.userData.sb]),...o.fB.userData.S.out,...o.fB.userData.S.mid,...o.fB.userData.S.diag].forEach(m=>reveal(m,1));
+     o.fB.userData.S.inner.forEach(m=>m.visible=false);}
+   setGatha(-1);},
+ ann(s){const o=this.o,z=FZ+6*T;
+   if(s===0){dim(o.s0,[-43,-2,.4],[-43,2,.4],"4",[-1,0,0]);note(o.s0,[-36,0,2.5],"95 cm long once finished");name(o.s0,[-28,0,.4],"strap");}
+   if(s===1){dim(o.s1,[-4.75,12,.3],[4.75,12,.3],"9.5",[0,.9,0]);dim(o.s1,[6,-11,.3],[6,11,.3],"22",[1.2,0,0]);dim(o.s1,[-6,10,.3],[-6,11,.3],"1",[-1,0,0]);dim(o.s1,[-6,-11,.3],[-6,-10,.3],"1",[-1,0,0]);name(o.s1,[0,0,.4],"neck piece");}
+   if(s===2){const g=o.s2,zz=.8;name(g,[0,0,zz],"neck piece (open)",1);name(g,[13,8,zz],"upper strap",1);name(g,[13,-8,zz],"lower strap",1);
+     dim(g,[6,6,zz],[6,10,zz],"4",[1,0,0]);dim(g,[6,10,zz],[6,11,zz],"1",[1,0,0]);dim(g,[-6,-6,zz],[-6,6,zz],"12",[-1.2,0,0]);dim(g,[-4.75,12.4,zz],[4.75,12.4,zz],"9.5",[0,.9,0]);
+     note(g,[-12.5,12.6,zz],"middle: 47.5 from the end");}
+   if(s===3){note(o.s2,[0,-3,1],"about 9.5 × 10, straps in the top 4 cm");}
+   if(s===4){name(o.g,[-16.5,26,z],"outer strap",1);name(o.g,[11,22,z],"inner strap",1);name(o.g,[0,50,z],"neck piece",1);
+     dim(o.g,[-19.3,8.25,z],[-19.3,12.25,z],"4",[-1,0,0]);dim(o.g,[-17.75,14,z],[-13.75,14,z],"4",[0,.9,0]);dim(o.g,[-13.75,14,z],[-9.75,14,z],"4",[0,.9,0]);note(o.g,[8,15.2,z],"seam along the top edge");}}
+};
+
+const PINNAME={N:"K",U:"T",D:"B",L:"L",R:"R",P:"P",E:"E"};
+const PINSTEP=[["from the knot K to T, the small upper branch","from T, come back to K behind"],["from K to B, the small lower branch","from B, come back to K behind"],["from K to L, the left end of the line","from L, come back to K behind"],["from K to R, the whole line to the right","from R, come back to K behind"],["from K to P, the point","from P, go down behind to E, the bottom of the long branch"],["from E, go back up to P in front","from P, come back to K behind and knot on the inside"]];
+const PIN={tab:"7. Pine needle",src:"",
+ steps:[
+  {t:"The drawing",x:`<p>The pine needle is embroidered on the neck piece, through the straps. Chalk it from the dimensions: a horizontal line 2.3 cm from the top, two small branches of 1 cm, and a long branch that rises to a point and comes down again, crossing the line.</p><p>The thread is lighter than the fabric: green, light brown or grey.</p>`,
+   m:["Piece: 9.5 × 9.5 on the drawing","Line: 2.3 from the top, from 1.5 to 8 from the left edge","From the knot to the crossing: 4.5","Small branches: 1 high"],cam:[0,.05,24,4.75,-4.5]},
+  {t:"The seven points of the drawing",x:`<p>This is not a repeated sewing stitch: these are long strokes of thread, stretched from one point of the drawing to another. Everything starts from the knot K and everything comes back to it.</p><p>Each stroke in front is followed by a stroke behind. The needle comes out in front, goes in at the end of the stroke, passes behind, then comes out again.</p>`,
+   m:["K: the knot, start and finish","T and B: ends of the small branches","L and R: ends of the line","P: the point · E: the bottom of the long branch"],cam:[0,.05,20,4.75,-2.6]},
+  ...PINSTEP.map((q,k)=>({t:`Passes ${2*k+1} and ${2*k+2}`,x:`<p><b>${2*k+1}, in front.</b> The needle comes out ${k===5?"at E":"at K"}: ${q[0]}. Go in at the end of the stroke and pull the thread until it lies flat and taut.</p><p><b>${2*k+2}, behind.</b> Under the fabric, ${q[1]}. This stroke is drawn as a dotted line: it only shows on the back.</p>`,
+   m:["Solid line: thread in front","Dotted line: thread behind, seen through the fabric"],cam:[0,.3,17,4.75,-2.4],dur:11000})),
+  {t:"The result, front and back",x:`<p>In front, six strokes. Behind, six strokes too: the drawing must be just as neat on the back, mirrored. Press “Show the back” to compare.</p>`,
+   todo:["Check that each stroke is taut without puckering the fabric.","The final knot is hidden inside, at K."],cam:[0,.05,20,4.75,-2.6]}],
+ build(){const g=new THREE.Group();root.add(g);this.g=g;const m=panel(9.5,9.5,"K","Neck piece, with the two straps inside",{t:4*T,same:true});m.position.set(4.75,-4.75,0);g.add(m);
+   [-1,1].forEach(s=>{const st=panel(14,4,"S","Straps (both, stacked inside the neck piece)",{t:2.5*T,same:true});st.position.set(4.75+s*11.7,-2,0);g.add(st);});
+   this.lines=["NU","ND","LR","NP","PE"].map(q=>{const A=PINE[q[0]],B=PINE[q[1]];return chalk(g,A[0],-A[1],B[0],-B[1],0,{one:false});});this.lines.forEach(l=>l.children.forEach(c=>c.position.z=Math.sign(c.position.z)*(2*T+.004)));
+   const z=2*T+.03;this.z=z;this.segs=[];this.dash=[];const gm=new THREE.MeshBasicMaterial({color:0xdff3a8});
+   PINEORD.forEach(([a,b,front],k)=>{const A=PINE[a],B=PINE[b],L=Math.hypot(B[0]-A[0],B[1]-A[1]),P=new THREE.Group();P.position.set(A[0],-A[1],front?z:-z);P.rotation.z=-Math.atan2(B[1]-A[1],B[0]-A[0]);
+     const mm=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.03),pineM);mm.position.x=L/2;mm.userData.info=`Pine needle, pass ${k+1} of 12 (${front?"front":"back"})`;P.add(mm);g.add(P);this.segs.push(P);
+     if(!front){const D=new THREE.Group();D.position.set(A[0],-A[1],z);D.rotation.z=P.rotation.z;const n=Math.max(2,Math.round(L/.32));for(let i=0;i<n;i++){const d=new THREE.Mesh(new THREE.BoxGeometry(L/n*.5,.07,.02),gm);d.position.set((i+.5)*L/n,-.14,0);d.userData.info="Thread passing behind the fabric (pass "+(k+1)+")";D.add(d);}g.add(D);this.dash[k]=D;}});
+   this.nd=mkNeedle();this.nd.scale.set(2.2,1,2.2);g.add(this.nd);this.live=new THREE.Mesh(new THREE.BoxGeometry(1,.05,.05),pineM);g.add(this.live);
+   const rg=(c)=>{const r=new THREE.Mesh(new THREE.TorusGeometry(.22,.035,8,28),new THREE.MeshBasicMaterial({color:c}));g.add(r);return r;};this.rOut=rg(0x39b36b);this.rIn=rg(0xe0503a);},
+ pose(s,p){const z=this.z,PT=q=>V(PINE[q][0],-PINE[q][1],z);
+   this.lines.forEach(l=>showLine(l,s===0?ease(p):1));
+   const set=(k,q)=>{const P=this.segs[k];P.visible=q>0;P.scale.x=Math.max(.001,q);const D=this.dash[k];if(D)D.children.forEach((d,i)=>d.visible=view.back?false:q*D.children.length>i+.5);};
+   const K=s-2;for(let k=0;k<12;k++)set(k,K>=6||k<2*K?1:0);
+   const g=$("#gatha");this.nd.visible=this.live.visible=this.rOut.visible=this.rIn.visible=false;g.hidden=true;
+   if(K<0||K>5)return;
+   const [a,b]=PINEORD[2*K],c=PINEORD[2*K+1][1],A=PT(a),B=PT(b),C=PT(c),L=A.distanceTo(B),u=B.clone().sub(A).normalize(),up=V(0,0,1);
+   const e1=ease(seg(p,.03,.2)),e2=ease(seg(p,.2,.5)),e3=ease(seg(p,.5,.7)),e4=seg(p,.74,1);
+   this.rOut.position.copy(A);this.rIn.position.copy(B);this.rOut.visible=!view.back&&p<.72;this.rIn.visible=!view.back&&p>.18&&p<.72;if(p>=.74&&!view.back){this.rOut.position.copy(C);this.rOut.visible=K<5;}
+   let tip,dir;
+   if(p<.2){dir=up.clone();tip=A.clone().addScaledVector(up,-.3+3.4*e1);}
+   else if(p<.5){dir=slerpDir(up,u.clone().multiplyScalar(.75).add(V(0,0,-.66)).normalize(),e2);tip=A.clone().addScaledVector(up,3.1).lerp(B.clone().addScaledVector(up,.12),e2);}
+   else{dir=u.clone().multiplyScalar(.75).add(V(0,0,-.66)).normalize();tip=B.clone().addScaledVector(up,.12).addScaledVector(dir,3.6*e3);}
+   aim(this.nd,tip,dir);this.nd.visible=!view.back&&p>.03&&p<.7;
+   const eye=tip.clone().addScaledVector(dir,-NL),tight=seg(p,.62,.72);
+   if(p<.72){set(2*K,tight>=1?1:0);if(p>.03&&tight<1&&eye.z>=z-.01){const d=eye.clone().sub(A),len=Math.max(.01,d.length());this.live.visible=!view.back;this.live.position.copy(A).addScaledVector(d,.5);this.live.quaternion.setFromUnitVectors(V(1,0,0),d.normalize());this.live.scale.set(len,1,1);}
+     else if(p>=.5&&tight<1){const P=this.segs[2*K];P.visible=true;P.scale.x=1;}}
+   else set(2*K,1);
+   set(2*K+1,e4);
+   g.hidden=false;g.textContent=p<.74?`Pass ${2*K+1} of 12 · front · from ${PINNAME[a]} to ${PINNAME[b]}`:`Pass ${2*K+2} of 12 · back · from ${PINNAME[b]} to ${PINNAME[c]}`;},
+ ann(s){const g=this.g,z=.4,Y=y=>-y;
+   if(s===0){dim(g,[0,.9,z],[9.5,.9,z],"9.5",[0,.9,0]);dim(g,[10.4,0,z],[10.4,Y(2.3),z],"2.3",[1.1,0,0]);dim(g,[0,Y(4.2),z],[1.5,Y(4.2),z],"1.5",[0,-.9,0]);dim(g,[1.5,Y(4.2),z],[2.5,Y(4.2),z],"1",[0,-.9,0]);
+     dim(g,[2.5,Y(5.4),z],[7,Y(5.4),z],"4.5",[0,-.9,0]);dim(g,[7,Y(4.2),z],[8,Y(4.2),z],"1",[0,-.9,0]);dim(g,[8,Y(4.2),z],[9.5,Y(4.2),z],"1.5",[0,-.9,0]);
+     dim(g,[3.7,Y(1.3),z],[3.7,Y(2.3),z],"1",[.9,0,0]);dim(g,[3.7,Y(2.3),z],[3.7,Y(3.3),z],"1",[.9,0,0]);dim(g,[6,Y(.3),z],[7,Y(.3),z],"1",[0,.9,0]);}
+   else{[["K",2.15,2.85],["T",3.2,.85],["B",3.2,3.8],["L",1.05,2.3],["R",8.5,2.3],["P",6,.45],["E",8.05,3.75]].forEach(([t,x,y])=>name(g,[x,Y(y),z],t,true));
+     if(s>=2&&s<=7){const q=PINEORD[2*(s-2)];note(g,[4.75,Y(5.6),z],"green ring: the needle comes out · red ring: it goes in");}}}
+};
+
+// ---------- les points : mains, aiguille, fil qui se tend, tissu plié sur le doigt ----------
+const NL=3, needleM=plain(0xe6eaef,{metalness:.35,roughness:.3});
+function mkNeedle(){const g=new THREE.Group();
+  const tip=new THREE.Mesh(new THREE.ConeGeometry(.03,.45,12),needleM);tip.rotation.x=Math.PI;tip.position.y=.225;
+  const sh=new THREE.Mesh(new THREE.CylinderGeometry(.03,.03,NL-.7,12),needleM);sh.position.y=.45+(NL-.7)/2;
+  const eye=new THREE.Mesh(new THREE.BoxGeometry(.07,.25,.03),needleM);eye.position.y=NL-.125;
+  const hole=new THREE.Mesh(new THREE.BoxGeometry(.022,.13,.034),plain(0x30363f));hole.position.y=NL-.12;
+  g.add(tip,sh,eye,hole);g.children.forEach(c=>c.userData.info="3 cm needle. The thread goes through the eye.");return g;}
+function aim(nd,tip,dir){nd.position.copy(tip);nd.quaternion.setFromUnitVectors(V(0,-1,0),dir);}
+const skinM=plain(0xb07a5e,{roughness:1}),nailM=plain(0xd2ab98,{roughness:.6});
+const skinT=plain(0xb07a5e,{roughness:1,transparent:true,opacity:.5,depthWrite:false});
+function mkFinger(len,r,info,m){m=m||skinM;const g=new THREE.Group();
+  const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r*1.1,len,18,1,true),m);c.position.y=-len/2;
+  const s=new THREE.Mesh(new THREE.SphereGeometry(r,18,12),m);const e=new THREE.Mesh(new THREE.SphereGeometry(r*1.1,18,12),m);e.position.y=-len;g.add(e);
+  const n=new THREE.Mesh(new THREE.SphereGeometry(1,14,10),nailM);n.scale.set(r*.6,r*.75,r*.2);n.position.set(0,-r*.35,r*.86);
+  g.add(c,s,n);g.children.forEach(m=>m.userData.info=info);return g;}
+function placeFinger(g,tip,d,up){const Y=d.clone().normalize(),Z=up.clone().addScaledVector(Y,-up.dot(Y)).normalize(),X=Y.clone().cross(Z);
+  g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X,Y,Z));g.position.copy(tip);}
+function tube(pts,m,r){const q=[pts[0]];for(let i=1;i<pts.length;i++)if(pts[i].distanceTo(q[q.length-1])>1e-3)q.push(pts[i]);
+  if(q.length<2)return null;const c=new THREE.CatmullRomCurve3(q,false,"catmullrom",0);
+  return new THREE.Mesh(new THREE.TubeGeometry(c,Math.max(6,q.length*3),r||.015,6,false),m);}
+function sag(P,Q,e,dir){const c=P.distanceTo(Q),h=Math.sqrt(Math.max(0,.375*c*e)),M=P.clone().add(Q).multiplyScalar(.5),C=M.clone().addScaledVector(dir,2*h),out=[];
+  for(let k=0;k<=18;k++){const t=k/18;out.push(P.clone().multiplyScalar((1-t)*(1-t)).addScaledVector(C,2*t*(1-t)).addScaledVector(Q,t*t));}return out;}
+function loop(P,Q,e,dir){if(e<.03)return[P.clone(),Q.clone()];const M=P.clone().add(Q).multiplyScalar(.5),sd=Q.clone().sub(P).normalize(),w=e*.15;
+  const c=new THREE.CatmullRomCurve3([P,M.clone().addScaledVector(sd,-w).addScaledVector(dir,e*.24),M.clone().addScaledVector(dir,e*.46),M.clone().addScaledVector(sd,w).addScaledVector(dir,e*.24),Q],false,"centripetal");
+  return c.getPoints(22);}
+const slerpDir=(a,b,q)=>{const qa=new THREE.Quaternion().setFromUnitVectors(V(0,-1,0),a),qb=new THREE.Quaternion().setFromUnitVectors(V(0,-1,0),b);return V(0,-1,0).applyQuaternion(qa.slerp(qb,q));};
+const SAGDIR=V(.15,-.9,.4).normalize(), ghostM=new THREE.MeshBasicMaterial({color:0xffd27a,transparent:true,opacity:.75,depthTest:false});
+const threadO=plain(0xe9862f,{roughness:.5});
+
+const POINTS={tab:"8. The stitches",src:"",
+ steps:[
+  {t:"The rakusu stitch",x:`<p>The stitch of nearly all the visible seams. It is a small backstitch, one step back then two forward: in front, short separate stitches; behind, longer overlapping strokes. With each stitch, a recitation.</p><p>The left hand keeps the fabric taut, the thumb placed just ahead of the stitch. A finger slipped underneath makes the fabric bulge: the needle, almost flat, goes in and comes out in a single movement.</p><p>The small window shows <strong>the underside</strong> at the same time: there the needle passes under both layers, then the thread lies down.</p>`,
+   todo:["The thread comes out in front, on the line. The left thumb moves forward and keeps the fabric taut.","Go in 1.5 mm behind the thread (to the right), needle almost flat, point to the left.","Push: the needle passes under both fabrics and the point comes out 4 mm after the previous exit, ahead of the thumb.","Take the needle by the point, pull it, then pull the thread until the loop disappears, without puckering."],
+   m:["Visible stitch: 1.5 mm · one stitch every 4 mm","Underneath: overlapping strokes of 5.5 mm","The needle goes in and out in a single movement","Right-handed: from right to left","3 cm needle, to scale"],cam:[0,-.62,11,-.3,1],dur:30000},
+  {t:"The slip stitch",x:`<p>To fix a folded edge without the thread showing: the back frame on the silk, the sides of the neck piece, the end of the straps.</p><p>Here the thread is orange so that you can follow it, and its hidden path is drawn in a light colour. In reality, it is the colour of the fabric.</p><p>Watch the underside window: at each stitch, the needle goes through the lower fabric over 1 to 2 mm. A row of tiny regular stitches is left there.</p>`,
+   todo:["The knot is hidden in the fold. The thread comes out right at the fold.","Go in just opposite the exit: first into the lower fabric, then into the fold.","In the lower fabric, take 1 to 2 mm and come out. In the fold, slide the needle 5 mm inside.","Pull the thread: only a tiny stitch remains between the fold and the fabric."],
+   m:["Advance: about 5 mm","The thread travels hidden in the fold","Underneath: a small stitch of 1 to 2 mm every 6 to 7 mm"],cam:[0,-.62,10.5,-.3,1],dur:26000},
+  {t:"The basting stitch",x:`<p>A temporary stitch, long and simple, in brightly coloured thread. It holds the layers in place before the real seam, then it is removed.</p>`,
+   todo:["The thread comes out in front, on the line.","Go in 8 mm further on, to the left.","Push the needle and come out 8 mm further on.","Pull the thread without tightening. Leave a tail of thread at each end."],
+   m:["Stitches of 6 to 10 mm","Thread in a contrasting colour","To remove once the seam is done"],cam:[0,-.62,12,-.3,1],dur:17000}],
+ build(s){const o={};this.o=o;const t=.05,D={sc:[],pull:V(-.62,.62,.48).normalize(),L0:4};o.D=D;o.cloth=null;
+   if(s===1){const base=panel(13,4,"lin","Lower fabric (for example the back silk)",{t,same:true});base.position.z=-t/2;root.add(base);
+     [[t/2,"Folded edge: lower layer"],[1.5*t,"Folded edge: upper layer (for example the frame)"]].forEach(([z,inf])=>{const m=panel(13,2,"E",inf,{t,same:true});m.position.set(0,1,z);root.add(m);});
+     const f=new THREE.Mesh(new THREE.CylinderGeometry(t,t,13,14),mat("E"));f.rotation.z=Math.PI/2;f.position.set(0,0,t);f.userData.info="The fold: the thread travels hidden inside";root.add(f);
+     D.a0=V(2.6,.0,t+.04);D.mat=threadO;D.th=t;D.fam="lin";
+     for(let i=0;i<8;i++){const inF=i%2===1,x=2.6-(i>>1)*.65-(inF?.15:0);D.sc.push(inF?{B:V(x,0,t+.04),A:V(x-.5,0,t+.04),hid:true,bump:0,h:-.04}:{B:V(x,-.04,0),A:V(x-.15,-.04,0),bump:.5,h:-.075});}
+     o.bump=new THREE.Mesh(new THREE.SphereGeometry(1,20,12),mat("lin"));o.bump.userData.info="The fabric lifts on the needle";root.add(o.bump);}
+   else{ // tissu déformable : deux épaisseurs + trait de craie, qui suivent le même relief
+     const mk=(fam,z,info,h,mt)=>{const g=new THREE.PlaneGeometry(13,h,156,h>1?44:1),uv=g.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*13,uv.getY(i)*h);
+       const m=new THREE.Mesh(g,mt||mat(fam));m.userData.info=info;m.userData.z0=z;m.userData.base=g.attributes.position.array.slice();root.add(m);return m;};
+     o.cloth=[mk("A",t,"Upper fabric",5.5),mk("B",-t,"Lower fabric",5.5),mk("A",t+.006,"Chalk line",.05,new THREE.MeshBasicMaterial({color:0xf7f5ea}))];
+     D.th=2*t;D.fam="A";
+     if(s===0){D.a0=V(2.6,.02,t);D.mat=threadM;for(let i=0;i<8;i++){const x=2.6-i*.4;D.sc.push({B:V(x+.15,-.03,t),A:V(x-.4,.02,t),bump:1,h:-.115});}}
+     else{D.a0=V(3.2,0,t);D.mat=threadB;D.L0=4.6;for(let i=0;i<4;i++){const x=3.2-i*1.6;D.sc.push({B:V(x-.8,0,t),A:V(x-1.6,0,t),bump:1,h:-.115});}}}
+   const off=V(0,0,.014);D.sc.forEach((c,i)=>{const last=i?D.sc[i-1].A:D.a0,g=new THREE.Group(),bk=new THREE.Group();
+     c.len=last.distanceTo(c.B)+D.th+c.B.distanceTo(c.A);c.mid=c.B.clone().add(c.A).multiplyScalar(.5);c.sig=c.B.distanceTo(c.A)*.66;
+     const fr=tube([last.clone().add(off),c.B.clone().add(off)],D.mat,.02);if(fr){fr.userData.info="Thread on the right side";g.add(fr);}
+     if(c.hid){const gh=tube([c.B.clone(),c.A.clone()],ghostM,.01);gh.renderOrder=15;gh.userData.info="Hidden path of the thread, in the fold or within the layer";bk.add(gh);}
+     else{const zb=V(0,0,-D.th-.014);[[c.B.clone().add(off),c.B.clone().add(zb)],[c.B.clone().add(zb),c.A.clone().add(zb)],[c.A.clone().add(zb),c.A.clone().add(off)]].forEach(p=>{const m=tube(p,D.mat);m.userData.info="Thread on the wrong side";bk.add(m);});}
+     root.add(g,bk);c.front=g;c.back=bk;});
+   o.live=new THREE.Group();root.add(o.live);view.px=null;o.nd=mkNeedle();root.add(o.nd);
+   o.hold=mkFinger(7,.62,"Left thumb: it keeps the fabric taut just ahead of the stitch");o.th=mkFinger(4.5,.58,"Right thumb: it holds the needle",skinT);o.ix=mkFinger(4.5,.5,"Right index finger",skinT);o.th.renderOrder=o.ix.renderOrder=12;o.un=mkFinger(7,.5,"Finger of the left hand slipped under the fabric: it makes it bulge",skinT);o.un.renderOrder=12;root.add(o.un);root.add(o.hold,o.th,o.ix);},
+ pose(s,p){const o=this.o,D=o.D,n=D.sc.length,done=p>=1,f=Math.min(p*n,n-1e-6),i=Math.floor(f),u=f-i,c=D.sc[i],off=V(0,0,.014);
+   const last0=i?D.sc[i-1].A:D.a0,B=c.B,A=c.A,sd=A.clone().sub(B).normalize(),H=V(0,0,c.h);
+   const endTip=k=>{const cc=D.sc[k];return cc.A.clone().addScaledVector(D.pull,D.L0-cc.len+NL);};
+   const tip0=i?endTip(i-1):D.a0.clone().addScaledVector(D.pull,D.L0*.85+NL),tip1=endTip(i);
+   const dEn=sd.clone().multiplyScalar(Math.cos(.28)).add(V(0,0,-Math.sin(.28)));
+   // relief du tissu : il bombe sur le doigt glissé dessous
+   const HR=o.cloth?.3*c.bump:0,bq=done?0:u<.1?0:u<.26?ease((u-.1)/.16):u<.55?1:u<.7?1-ease((u-.55)/.15):0;
+   const Rf=(x,y)=>{const d=Math.max(0,Math.abs(y)-1);return o.cloth?-.07*d*d+HR*bq*Math.exp(-(((x-c.mid.x)/c.sig)**4)-(y*y)/1.6):0;};
+   const lift=P=>V(P.x,P.y,P.z+Rf(P.x,P.y));
+   if(o.cloth)o.cloth.forEach(m=>{const pa=m.geometry.attributes.position,b=m.userData.base;for(let k=0;k<pa.count;k++)pa.setZ(k,m.userData.z0+Rf(b[3*k],b[3*k+1]));pa.needsUpdate=true;if(m.material.isMeshStandardMaterial)m.geometry.computeVertexNormals();});
+   const Bl=lift(B),Al=lift(A),out=A.clone().add(H).addScaledVector(D.pull,NL+.2);
+   let tip,dir,bump=0,ph,grip;const gR=NL-.55,gF=.85;
+   if(u<.26){const q=ease(u/.26);tip=tip0.clone().lerp(Bl,q);tip.z+=Math.sin(Math.PI*q)*.5;dir=slerpDir(D.pull,dEn,q);ph=u<.1?0:1;grip=lerp(gF,gR,ease(seg(u,0,.12)));}
+   else if(u<.4){const q=ease((u-.26)/.14);tip=Bl.clone().lerp(Al,q).addScaledVector(H,q);dir=slerpDir(dEn,sd,q);bump=q;ph=2;grip=gR;}
+   else if(u<.6){const q=ease((u-.4)/.2),sl=q*(NL+.2);dir=slerpDir(sd,D.pull,ease(seg(sl,.7,2.3)));tip=lift(A).add(H).addScaledVector(dir,sl);bump=1-seg(q,.75,1);ph=3;grip=lerp(gR,gF,ease(seg(u,.42,.5)));}
+   else if(u<.92){const q=ease((u-.6)/.32);tip=out.clone().lerp(tip1,q);dir=D.pull.clone();ph=3;grip=gF;}
+   else{tip=tip1.clone();dir=D.pull.clone();ph=0;grip=gF;}
+   const E=tip.clone().addScaledVector(dir,-NL),pB=u>=.4&&E.clone().sub(B).dot(sd)>0,pA=u>=.6||(u>=.4&&E.clone().sub(A).dot(sd)>0);
+   aim(o.nd,tip,dir);o.nd.visible=!done;
+   if(o.bump){o.bump.visible=!done&&c.bump>0&&bump>.01;if(o.bump.visible){o.bump.position.copy(c.mid);o.bump.rotation.z=Math.atan2(sd.y,sd.x);o.bump.scale.set(B.distanceTo(A)/2+.07,.2,.085*c.bump*bump);}}
+   D.sc.forEach((cc,k)=>{cc.front.visible=done||k<i;cc.back.visible=done||k<i||(k===i&&pA);const z=Rf(cc.mid.x+.25,0);cc.front.position.z=z;cc.back.position.z=z;});
+   // mains
+   const showH=view.hands&&!done;[o.hold,o.th,o.ix,o.un].forEach(g=>g.visible=showH);
+   if(showH){const hx=lerp(last0.x,A.x,ease(seg(u,0,.14)))-1.75,zs=(s===1?.1:.05)+Rf(hx,.3);
+     placeFinger(o.hold,V(hx,.32,zs+.5),V(1,.22,-.1),V(0,0,1));
+     view.px=view.px==null?c.mid.x:view.px+(c.mid.x-view.px)*.07;o.un.visible=showH&&!!o.cloth;if(o.un.visible)placeFinger(o.un,V(c.mid.x-.15,-.1,Rf(c.mid.x,0)-.05-.72),V(1,.1,0),V(0,0,-1));
+     const hop=Math.sin(Math.PI*seg(u,.42,.5))*.5+Math.sin(Math.PI*seg(u,0,.12))*.5;
+     const P=tip.clone().addScaledVector(dir,-grip),up=V(0,0,1).addScaledVector(dir,-dir.z).normalize();
+     placeFinger(o.th,P.clone().addScaledVector(up,.5+hop),V(-.92,.4,0),up);
+     const clear=P.z-1.05-(s===1?.1:.05);o.ix.visible=clear>0;if(o.ix.visible)placeFinger(o.ix,P.clone().addScaledVector(up,-.47-hop*.6),V(-.96,.22,.05),up.clone().negate());}
+   // fil vivant : boucle qui se résorbe à mesure qu'on tire
+   while(o.live.children.length){const m=o.live.children.pop();m.geometry.dispose();}
+   const add=pts=>{const m=tube(pts,D.mat);if(m){m.userData.info="Thread";o.live.add(m);}};
+   const last=lift(last0).add(off);
+   if(!done){const Bo=Bl.clone().add(off),Ao=Al.clone().add(off);
+     if(!pB)add(sag(last,E,Math.max(0,D.L0-last.distanceTo(E)),SAGDIR));
+     else if(!pA){add(loop(last,Bo,Math.max(0,D.L0-last.distanceTo(B)-B.distanceTo(E)),SAGDIR));
+       if(!c.hid){const zb=V(0,0,-D.th-.014),q=Math.min(1,Math.max(0,E.clone().sub(B).dot(sd)/B.distanceTo(A))),b0=Bl.clone().add(zb),m=tube([Bo,b0],D.mat),m2=q>.03?tube([b0,b0.clone().lerp(Al.clone().add(zb),q)],D.mat):null;[m,m2].forEach(x=>{if(x){x.userData.info="Thread on the wrong side";x.userData.bk=1;o.live.add(x);}});}}
+     else{add(loop(last,Bo,Math.max(0,D.L0-c.len-A.distanceTo(E)),SAGDIR));add([Ao,E]);}}
+   else{const e=D.sc[n-1].A.clone().add(off);add(sag(e,e.clone().add(V(-1.3,.5,0)),.25,V(0,-1,.2).normalize()));}
+   view.ph=[o.hold,o.th,o.ix,o.un,...(c.hid?[o.nd]:[]),...o.live.children.filter(m=>!m.userData.bk),...D.sc.filter(cc=>cc.hid).map(cc=>cc.back)];
+   if(!drag&&!camS.goal&&!done){const tx=A.x-.6;camS.tx+=(tx-camS.tx)*.04;}
+   setGatha(s===0?(done?n:ph===0&&u>.5||u>=.75?i+1:i):-1);
+   [...$("#todo").children].forEach((l,k)=>l.style.fontWeight=!done&&k===ph?"600":"");
+   if(!done)dirty=true;},
+ ann(s){const z=.12;
+   if(s===0){dim(root,[2.6,.5,z],[2.2,.5,z],"4 mm",[0,.9,0]);dim(root,[2.6,-.45,z],[2.75,-.45,z],"1.5 mm",[0,-.9,0]);}
+   if(s===1){dim(root,[2.45,-.45,z],[1.95,-.45,z],"5 mm",[0,-.9,0]);name(root,[-2.2,1.2,.2],"folded edge",1);name(root,[-2.2,-1.2,.1],"lower fabric",1);}
+   if(s===2)dim(root,[3.2,.5,z],[2.4,.5,z],"8 mm",[0,.9,0]);}
+};
+const GATHA=["Namu kie butsu","Namu kie hō","Namu kie sō"];
+function setGatha(n){const g=$("#gatha");if(mode===PIN)return;if(n<=0){g.hidden=true;return;}g.hidden=false;g.textContent=GATHA[(n-1)%3]+" · "+n;}
+
+// ---------- navigation ----------
+const MODES=[ENSEMBLE,COUPE,DIGUE,CINQ,CADRE,CARRES,BRET,PIN,POINTS];
+let mode=null,step=0,prog=1,lastT=0,dur=2800,paused=false;
+const cut=new THREE.Plane(V(-1,0,0),0);
+function setClip(on){root.scale.z=on?8:1;}
+function clearScene(){while(root.children.length)root.remove(root.children[0]);reg.length=0;clearAnn();$("#info").hidden=true;}
+function goCam(c,flip){camS.goal={th:c[0]+(flip?Math.PI:0),ph:c[1],r:c[2]*(cam.aspect<1.1?1.35:1),tx:c[3],ty:c[4]};}
+$("#tabs").innerHTML=MODES.map((m,i)=>`<button role="tab" data-i="${i}" aria-selected="false">${m.tab}</button>`).join("");
+$("#tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>setMode(+b.dataset.i));
+function setMode(i){mode=MODES[i];$("#tabs").querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-selected",k===i));
+  $("#src").hidden=true;$("#b-cut").hidden=!mode.cut;$("#l-hands").hidden=$("#l-under").hidden=mode!==POINTS;$("#l-exp").hidden=!mode.explode;goStep(0,true);}
+function build(){clearScene();mode.build(step);}
+function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(force||mode===POINTS)build();
+  const st=mode.steps[step];$("#num").textContent=`${mode.tab} · step ${step+1} of ${mode.steps.length}`;$("#title").textContent=st.t;$("#text").innerHTML=st.x;
+  $("#measure").hidden=!st.m;$("#measure").innerHTML=(st.m||[]).map(l=>`<span>${l}</span>`).join("");
+  const td=$("#todo");td.hidden=!st.todo;td.innerHTML=(st.todo||[]).map(h=>`<li>${h}</li>`).join("");
+  $("#tbl").hidden=!st.table;$("#tbl").innerHTML=st.table?TABLE:"";
+  $("#dots").innerHTML=mode.steps.map((s,k)=>`<button aria-label="Step ${k+1}: ${s.t}" ${k===step?'aria-current="true"':""} data-k="${k}">${k+1}</button>`).join("");
+  $("#dots").querySelectorAll("button").forEach(b=>b.onclick=()=>goStep(+b.dataset.k));
+  const last=step===mode.steps.length-1,mi=MODES.indexOf(mode);$("#prev").disabled=step===0&&mi===0;$("#next").disabled=last&&mi===MODES.length-1;
+  $("#next").textContent=last&&mi<MODES.length-1?"Next chapter":"Next";
+  view.cut=!!mode.cut&&step===mode.steps.length-1&&mode===DIGUE;$("#b-cut").setAttribute("aria-pressed",view.cut);setClip(view.cut);
+  view.back=false;$("#b-back").setAttribute("aria-pressed",false);
+  clearAnn();if(mode.ann)mode.ann(step);
+  goCam(st.cam);if(force){Object.assign(camS,camS.goal);camS.goal=null;}
+  $("#vprev").disabled=$("#prev").disabled;$("#vnext").disabled=$("#next").disabled;$("#vnext").textContent=$("#next").textContent+" ›";$("#vlab").textContent=`${step+1} / ${mode.steps.length} · ${st.t}`;
+  prog=reduce?1:0;dur=st.dur||(st.long?16000:6500);setPause(false);dirty=true;}
+$("#prev").onclick=()=>{if(step>0)goStep(step-1);else{const i=MODES.indexOf(mode);if(i>0){setMode(i-1);goStep(mode.steps.length-1);}}};
+$("#next").onclick=()=>{if(step<mode.steps.length-1)goStep(step+1);else{const i=MODES.indexOf(mode);if(i<MODES.length-1)setMode(i+1);}};
+$("#vprev").onclick=()=>$("#prev").click();$("#vnext").onclick=()=>$("#next").click();
+function setPause(v){paused=v;$("#b-pause").setAttribute("aria-pressed",v);$("#b-pause").textContent=v?"Resume":"Pause";}
+$("#b-pause").onclick=()=>setPause(!paused);
+$("#b-replay").onclick=()=>{prog=0;setPause(false);dirty=true;};
+$("#b-reset").onclick=()=>goCam(mode.steps[step].cam,view.back);
+$("#b-back").onclick=()=>{view.back=!view.back;$("#b-back").setAttribute("aria-pressed",view.back);goCam(mode.steps[step].cam,view.back);};
+$("#b-cut").onclick=()=>{view.cut=!view.cut;$("#b-cut").setAttribute("aria-pressed",view.cut);setClip(view.cut);goCam(view.cut?[1.2,.05,40,0,-.5]:mode.steps[step].cam);dirty=true;};
+{const el=$("#pip");let d=null;const put=()=>{const W=cv.clientWidth,H=cv.clientHeight;view.pr=Math.max(0,Math.min(W*.6,view.pr));view.pb=Math.max(0,Math.min(H*.6,view.pb));el.style.right=view.pr+"px";el.style.bottom=view.pb+"px";dirty=true;};
+  el.addEventListener("pointerdown",e=>{d={x:e.clientX,y:e.clientY,r:view.pr,b:view.pb};el.setPointerCapture(e.pointerId);e.stopPropagation();e.preventDefault();});
+  el.addEventListener("pointermove",e=>{if(!d)return;view.pr=d.r-(e.clientX-d.x);view.pb=d.b-(e.clientY-d.y);put();});
+  ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>d=null));addEventListener("resize",put);}
+$("#c-under").onchange=e=>{view.under=e.target.checked;dirty=true;};$("#c-hands").onchange=e=>{view.hands=e.target.checked;dirty=true;};$("#b-slow").onclick=()=>{view.slow=!view.slow;$("#b-slow").setAttribute("aria-pressed",view.slow);};
+$("#c-dims").onchange=e=>{view.dims=e.target.checked;dirty=true;};$("#c-names").onchange=e=>{view.names=e.target.checked;dirty=true;};
+$("#c-fam").onchange=e=>{famOn=e.target.checked;reg.forEach(paint);dirty=true;};
+$("#r-exp").oninput=e=>{view.exp=e.target.value/100;dirty=true;};
+document.addEventListener("keydown",e=>{if(e.target.closest("input,textarea"))return;if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click();});
+function frame(now){
+  const dt=Math.min(100,now-lastT);lastT=now;if(prog<1&&!paused){prog=Math.min(1,prog+dt/dur*(view.slow?.35:1));dirty=true;}
+  if(camS.goal){const g=camS.goal;let done=true;for(const k of["th","ph","r","tx","ty"]){const d=g[k]-camS[k];if(Math.abs(d)>.002*Math.max(1,Math.abs(g[k])*.05)){camS[k]+=d*.12;done=false;}else camS[k]=g[k];}if(done)camS.goal=null;dirty=true;}
+  if(dirty){try{mode.pose(step,prog);applyCam();layoutAnn();}catch(err){console.error(err);}const W=cv.clientWidth,Hh=cv.clientHeight,pip=mode===POINTS&&view.under;$("#pip").hidden=!pip;
+    R.setScissorTest(false);R.setViewport(0,0,W,Hh);R.setClearColor(0,0);R.render(scene,cam);
+    if(pip){const w=Math.round(W*.4),h=Math.round(Hh*.4),x=W-w-view.pr,y=view.pb,tx=view.px==null?camS.tx:view.px,vis=ann.map(o=>o.visible),hid=(view.ph||[]).filter(o=>o.visible);ann.forEach(o=>o.visible=false);hid.forEach(o=>o.visible=false);
+      cam2.aspect=w/h;cam2.updateProjectionMatrix();cam2.position.set(tx,-1.9,-3.6);cam2.up.set(0,1,0);cam2.lookAt(tx,0,0);
+      R.setScissorTest(true);R.setScissor(x,y,w,h);R.setViewport(x,y,w,h);R.setClearColor(0xd9dee6,1);R.render(scene,cam2);
+      R.setScissorTest(false);R.setViewport(0,0,W,Hh);R.setClearColor(0,0);ann.forEach((o,i)=>o.visible=vis[i]);hid.forEach(o=>o.visible=true);}
+    dirty=false;}
+  requestAnimationFrame(frame);}
+size();setMode(0);requestAnimationFrame(frame);
+})();
+</script>
+
+<footer class="sitefoot">
+  <span>© 2026 Thomas Léonard. All rights reserved. · Publisher: DharmaGates</span>
+  <a href="mailto:dharmagates.contact@gmail.com">Write to the editor</a>
+  <a href="../../hannya-shingyo/mentions.html">Legal notice and privacy</a>
+  <span>3D: three.js r128, MIT licence</span>
+</footer>
+</body>
+</html>

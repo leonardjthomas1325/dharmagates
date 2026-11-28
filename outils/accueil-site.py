@@ -66,7 +66,7 @@ EN = dict(
   cta='Learn to chant the Heart Sutra', tool='../hannya-shingyo/',
   g1='Practice', g1d="Body, gestures and voice: what we do in the dojo.",
   g2='Understanding Sōtō Zen', g2d="What the chanted texts mean, and where they come from.",
-  soon='Coming soon', ok='Available',
+  soon='Coming soon', ok='Available', rakusu_href='rakusu/',
   i_dojo=('The dojo', "Entering and bowing, zazen, kinhin, gasshō: the forms, simply explained."),
   i_roles=('Roles in the dojo', "Dōshi, kokyō, jisha, tenzo… who does what during zazen and the ceremony, and what varies from one dojo to another."),
   i_instr=('The instruments', "Mokugyo, keisu, inkin, han, taiko… their names, their role and their sound."),
