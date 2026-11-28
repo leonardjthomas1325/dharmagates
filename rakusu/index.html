@@ -103,7 +103,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <noscript><p>Cette page montre la couture du rakusu en 3D et a besoin de JavaScript.</p></noscript>
 <div class="wrap">
   <header style="display:grid;gap:6px">
-    <span class="eyebrow">Zen Sōtō · rakusu de la lignée Deshimaru · toutes les mesures en cm, à l’échelle</span>
+    <span class="eyebrow">Zen Sōtō · rakusu de la lignée Deshimaru · toutes les mesures en <span id="u-name">cm</span>, à l’échelle</span>
     <h1>Coudre le rakusu</h1>
     <p class="lead">Une vue d’ensemble et huit chapitres, de la coupe aux points de couture. Chaque pièce est modélisée à ses mesures réelles. Fais tourner la vue, zoome, touche une pièce pour l’identifier.</p>
   </header>
@@ -130,6 +130,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
         <button id="b-back" aria-pressed="false">Voir l’envers</button>
         <button id="b-cut" aria-pressed="false">Coupe</button>
         <button id="b-reset">Recentrer</button>
+        <button id="b-unit" aria-pressed="false">Pouces</button>
         <label class="chk"><input type="checkbox" id="c-dims" checked> Cotes</label>
         <label class="chk"><input type="checkbox" id="c-names" checked> Noms</label>
         <label class="chk"><input type="checkbox" id="c-fam" checked> Une couleur par pièce</label>
@@ -155,7 +156,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
     </section>
   </div>
 
-  <p class="warn">Mesures et méthode : rakusu façon lignée Deshimaru. Trois points restent à confirmer sur un rakusu réel : le débord des petits carrés sur le cadre (« à un tiers », soit environ 0,8 cm), le sens de l’aiguille de pin une fois le rakusu porté, et la hauteur exacte de sa pointe.</p>
+  <p class="warn" id="u-warn">Mesures et méthode : rakusu façon lignée Deshimaru. Trois points restent à confirmer sur un rakusu réel : le débord des petits carrés sur le cadre (« à un tiers », soit environ 0,8 cm), le sens de l’aiguille de pin une fois le rakusu porté, et la hauteur exacte de sa pointe.</p>
+  <p class="foot" id="u-note" hidden>En pouces, chaque mesure est convertie puis arrondie au 1/16 (au 1/32 pour les millimètres). Les additions peuvent donc tomber à 1/16 près. Les mesures de référence restent celles en cm.</p>
   <p class="foot">L’épaisseur du tissu est légèrement grossie pour que les couches se lisent. La couture d’un rakusu se fait normalement en atelier, avec un enseignant.</p>
 </div>
 
@@ -163,6 +165,19 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <script>
 (function(){
 const $=s=>document.querySelector(s);
+// ---------- unités : cm (référence) ou pouces, convertis à l'affichage ----------
+const UNIT={on:false,po:"po",nom:["cm","pouces"]};try{UNIT.on=localStorage.getItem("rakusu-unite")==="in";}catch(e){}
+function frac(v,den){let n=Math.round(v*den);const w=Math.floor(n/den);n-=w*den;if(!n)return String(w);let d=den;while(n%2===0){n/=2;d/=2;}return(w?w+" ":"")+n+"/"+d;}
+// Nombres qui ne sont pas des longueurs : numéros de bande, de chapitre, de passage, quantités.
+const KEEP=[/(?:bandes?|strips?|chapitres?|chapters?|passages?|pass(?:es)?)\s\d+(?:(?:, | et | and | sur | of )\d+)*/gi,/\d → \d (?:et|and) \d → \d (?:et|and) \d/g,/(?:Angles : |Corners: )3 ×/g,/2 × \(/g,/(?:affichée|shown) × 8/g,/4 devant, puis 4 au dos|4 in front, then 4 on the back/g,/^\d+, (?:devant|derrière|in front|behind)\./g,/\d+°/g,/\d\/\d/g];
+function uc(s){if(!UNIT.on||s==null)return s;s=String(s);const keep=[];KEEP.forEach(r=>{r.lastIndex=0;let m;while((m=r.exec(s)))keep.push([m.index,m.index+m[0].length]);});
+  const NUM=/(?<![A-Za-zÀ-ÿ\d.,\/])\d+(?:[.,]\d+)?(?![\dA-Za-zÀ-ÿ\/°])/g;
+  let out=s.replace(NUM,(m,i)=>{if(keep.some(([a,b])=>i>=a&&i<b))return m;const v=parseFloat(m.replace(",",".")),after=s.slice(i+m.length);
+    if(/^\s?(?:(?:à|ou|to|or|–|-)\s?\d+(?:[.,]\d+)?\s?)?mm(?![a-z])/.test(after))return frac(v/25.4,32);
+    if(/^\sm(?![a-zà-ÿ])/.test(after))return frac(v*100/2.54,16);
+    return frac(v/2.54,16);});
+  return out.replace(/(?<=[\d])\s?(?:cm|mm|m)(?![a-zà-ÿ])/g," "+UNIT.po);}
+function ucH(h){return UNIT.on?String(h).split(/(<[^>]+>)/).map(q=>q[0]==="<"?q:(/^\s*\d(?: \+ \d)?\s*$/.test(q)?q:uc(q))).join(""):h;}
 if(!window.THREE){$("#title").textContent="La 3D n’a pas pu se charger.";return;}
 const T=0.08, LV=3*T;
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -233,11 +248,11 @@ cv.addEventListener("wheel",e=>{e.preventDefault();camS.r=clampR(camS.r*(1+e.del
 const ray=new THREE.Raycaster();
 function pick(e){const r=cv.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
   const hit=ray.intersectObjects(root.children,true).find(h=>{let o=h.object;if(!o.userData.info||o.isSprite)return false;for(;o;o=o.parent)if(!o.visible)return false;return true;});
-  const box=$("#info");if(hit){box.textContent=hit.object.userData.info;box.hidden=false;}else box.hidden=true;}
+  const box=$("#info");if(hit){box.textContent=uc(hit.object.userData.info);box.hidden=false;}else box.hidden=true;}
 
 // ---------- cotes et noms ----------
 const ann=[],view={back:false,cut:false,dims:true,names:true,exp:0,hands:true,slow:false,under:true,pr:8,pb:8};
-function sprite(txt,fg,bg,size){const c=document.createElement("canvas"),x=c.getContext("2d"),f="600 40px Inter,system-ui,sans-serif";
+function sprite(txt,fg,bg,size){txt=uc(txt);const c=document.createElement("canvas"),x=c.getContext("2d"),f="600 40px Inter,system-ui,sans-serif";
   x.font=f;const w=Math.ceil(x.measureText(txt).width)+28;c.width=w;c.height=60;x.font=f;
   x.fillStyle=bg;x.beginPath();x.moveTo(12,2);x.arcTo(w-2,2,w-2,58,10);x.arcTo(w-2,58,2,58,10);x.arcTo(2,58,2,2,10);x.arcTo(2,2,w-2,2,10);x.fill();
   x.fillStyle=fg;x.textBaseline="middle";x.fillText(txt,14,32);
@@ -861,10 +876,10 @@ function setMode(i){mode=MODES[i];$("#tabs").querySelectorAll("button").forEach(
   $("#src").hidden=true;$("#b-cut").hidden=!mode.cut;$("#l-hands").hidden=$("#l-under").hidden=mode!==POINTS;$("#l-exp").hidden=!mode.explode;goStep(0,true);}
 function build(){clearScene();mode.build(step);}
 function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(force||mode===POINTS)build();
-  const st=mode.steps[step];$("#num").textContent=`${mode.tab} · étape ${step+1} sur ${mode.steps.length}`;$("#title").textContent=st.t;$("#text").innerHTML=st.x;
-  $("#measure").hidden=!st.m;$("#measure").innerHTML=(st.m||[]).map(l=>`<span>${l}</span>`).join("");
-  const td=$("#todo");td.hidden=!st.todo;td.innerHTML=(st.todo||[]).map(h=>`<li>${h}</li>`).join("");
-  $("#tbl").hidden=!st.table;$("#tbl").innerHTML=st.table?TABLE:"";
+  const st=mode.steps[step];$("#num").textContent=`${mode.tab} · étape ${step+1} sur ${mode.steps.length}`;$("#title").textContent=uc(st.t);$("#text").innerHTML=ucH(st.x);
+  $("#measure").hidden=!st.m;$("#measure").innerHTML=(st.m||[]).map(l=>`<span>${uc(l)}</span>`).join("");
+  const td=$("#todo");td.hidden=!st.todo;td.innerHTML=(st.todo||[]).map(h=>`<li>${ucH(h)}</li>`).join("");
+  $("#tbl").hidden=!st.table;$("#tbl").innerHTML=st.table?ucH(TABLE):"";
   $("#dots").innerHTML=mode.steps.map((s,k)=>`<button aria-label="Étape ${k+1} : ${s.t}" ${k===step?'aria-current="true"':""} data-k="${k}">${k+1}</button>`).join("");
   $("#dots").querySelectorAll("button").forEach(b=>b.onclick=()=>goStep(+b.dataset.k));
   const last=step===mode.steps.length-1,mi=MODES.indexOf(mode);$("#prev").disabled=step===0&&mi===0;$("#next").disabled=last&&mi===MODES.length-1;
@@ -873,7 +888,7 @@ function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(for
   view.back=false;$("#b-back").setAttribute("aria-pressed",false);
   clearAnn();if(mode.ann)mode.ann(step);
   goCam(st.cam);if(force){Object.assign(camS,camS.goal);camS.goal=null;}
-  $("#vprev").disabled=$("#prev").disabled;$("#vnext").disabled=$("#next").disabled;$("#vnext").textContent=$("#next").textContent+" ›";$("#vlab").textContent=`${step+1} / ${mode.steps.length} · ${st.t}`;
+  $("#vprev").disabled=$("#prev").disabled;$("#vnext").disabled=$("#next").disabled;$("#vnext").textContent=$("#next").textContent+" ›";$("#vlab").textContent=`${step+1} / ${mode.steps.length} · ${uc(st.t)}`;
   prog=reduce?1:0;dur=st.dur||(st.long?16000:6500);setPause(false);dirty=true;}
 $("#prev").onclick=()=>{if(step>0)goStep(step-1);else{const i=MODES.indexOf(mode);if(i>0){setMode(i-1);goStep(mode.steps.length-1);}}};
 $("#next").onclick=()=>{if(step<mode.steps.length-1)goStep(step+1);else{const i=MODES.indexOf(mode);if(i<MODES.length-1)setMode(i+1);}};
@@ -889,6 +904,11 @@ $("#b-cut").onclick=()=>{view.cut=!view.cut;$("#b-cut").setAttribute("aria-press
   el.addEventListener("pointermove",e=>{if(!d)return;view.pr=d.r-(e.clientX-d.x);view.pb=d.b-(e.clientY-d.y);put();});
   ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>d=null));addEventListener("resize",put);}
 $("#c-under").onchange=e=>{view.under=e.target.checked;dirty=true;};$("#c-hands").onchange=e=>{view.hands=e.target.checked;dirty=true;};$("#b-slow").onclick=()=>{view.slow=!view.slow;$("#b-slow").setAttribute("aria-pressed",view.slow);};
+const WARN0=$("#u-warn").innerHTML;
+function setUnit(v,redraw){UNIT.on=v;try{localStorage.setItem("rakusu-unite",v?"in":"cm");}catch(e){}
+  $("#b-unit").setAttribute("aria-pressed",v);$("#u-name").textContent=UNIT.nom[v?1:0];$("#u-note").hidden=!v;$("#u-warn").innerHTML=ucH(WARN0);
+  if(redraw){const k=step;setMode(MODES.indexOf(mode));goStep(k,true);}}
+$("#b-unit").onclick=()=>setUnit(!UNIT.on,true);
 $("#c-dims").onchange=e=>{view.dims=e.target.checked;dirty=true;};$("#c-names").onchange=e=>{view.names=e.target.checked;dirty=true;};
 $("#c-fam").onchange=e=>{famOn=e.target.checked;reg.forEach(paint);dirty=true;};
 $("#r-exp").oninput=e=>{view.exp=e.target.value/100;dirty=true;};
@@ -904,7 +924,7 @@ function frame(now){
       R.setScissorTest(false);R.setViewport(0,0,W,Hh);R.setClearColor(0,0);ann.forEach((o,i)=>o.visible=vis[i]);hid.forEach(o=>o.visible=true);}
     dirty=false;}
   requestAnimationFrame(frame);}
-size();setMode(0);requestAnimationFrame(frame);
+size();setUnit(UNIT.on,false);setMode(0);requestAnimationFrame(frame);
 })();
 </script>
 

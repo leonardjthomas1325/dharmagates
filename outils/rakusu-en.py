@@ -30,7 +30,7 @@ HTML = [
  ('<a class="back" href="../#pratiquer">← Pratiquer</a>', '<a class="back" href="../#pratiquer">← Practice</a>'),
  ('<a class="back" href="../en/rakusu/" hreflang="en" lang="en" aria-label="English version">EN</a>', '<a class="back" href="../../rakusu/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>'),
  ('<p>Cette page montre la couture du rakusu en 3D et a besoin de JavaScript.</p>', '<p>This page shows how to sew the rakusu in 3D and needs JavaScript.</p>'),
- ('Zen Sōtō · rakusu de la lignée Deshimaru · toutes les mesures en cm, à l’échelle', 'Sōtō Zen · rakusu in the Deshimaru lineage style · all measurements in cm, to scale'),
+ ('Zen Sōtō · rakusu de la lignée Deshimaru · toutes les mesures en <span id="u-name">cm</span>, à l’échelle', 'Sōtō Zen · rakusu in the Deshimaru lineage style · all measurements in <span id="u-name">cm</span>, to scale'),
  ('<h1>Coudre le rakusu</h1>', '<h1>Sewing the rakusu</h1>'),
  ('Une vue d’ensemble et huit chapitres, de la coupe aux points de couture. Chaque pièce est modélisée à ses mesures réelles. Fais tourner la vue, zoome, touche une pièce pour l’identifier.',
   'An overview and eight chapters, from cutting to the stitches. Each piece is modelled at its real size. Turn the view, zoom, touch a piece to identify it.'),
@@ -44,6 +44,8 @@ HTML = [
  ('>Voir l’envers</button>', '>Show the back</button>'),
  ('<button id="b-cut" aria-pressed="false">Coupe</button>', '<button id="b-cut" aria-pressed="false">Section</button>'),
  ('>Recentrer</button>', '>Recentre</button>'),
+ ('<button id="b-unit" aria-pressed="false">Pouces</button>', '<button id="b-unit" aria-pressed="false">Inches</button>'),
+ ('En pouces, chaque mesure est convertie puis arrondie au 1/16 (au 1/32 pour les millimètres). Les additions peuvent donc tomber à 1/16 près. Les mesures de référence restent celles en cm.', 'In inches, each measurement is converted and then rounded to 1/16 (1/32 for millimetres). Sums may therefore be off by 1/16. The reference measurements remain those in cm.'),
  ('checked> Cotes</label>', 'checked> Dimensions</label>'),
  ('checked> Noms</label>', 'checked> Names</label>'),
  ('checked> Une couleur par pièce</label>', 'checked> One colour per piece</label>'),
@@ -69,7 +71,7 @@ JS = [
 ]
 WORDS = {'"Reprendre"': '"Resume"', '"Suivant"': '"Next"', '"Précédent"': '"Previous"', '"bretelle"': '"strap"',
          '"1re"': '"1st"', '"2e"': '"2nd"', '"angle"': '"corner"', '"fin"': '"end"', '"ourlet"': '"hem"',
-         '"digue"': '"dike"', '"soie"': '"silk"', '"Fil"': '"Thread"'}
+         '"digue"': '"dike"', '"po"': '"in"', '"pouces"': '"inches"', '"soie"': '"silk"', '"Fil"': '"Thread"'}
 
 def literals(js):
     """Positions (début, fin) des littéraux de chaîne du script, commentaires // ignorés."""
