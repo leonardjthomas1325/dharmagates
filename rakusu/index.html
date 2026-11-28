@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coudre le rakusu en 3D, étape par étape · DharmaGates</title>
+<meta name="description" content="Coudre un rakusu de la lignée Deshimaru : la coupe, les digues, les cinq bandes, le cadre, les bretelles, l’aiguille de pin et les points, montrés en 3D à l’échelle, avec toutes les mesures en cm.">
+<link rel="canonical" href="https://dharmagates.eu/rakusu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DharmaGates">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://dharmagates.eu/rakusu/">
+<meta property="og:title" content="Coudre le rakusu en 3D, étape par étape · DharmaGates">
+<meta property="og:description" content="La coupe, les plis, les coutures et les points du rakusu, en 3D et à l’échelle.">
+<meta property="og:image" content="https://dharmagates.eu/hannya-shingyo/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../hannya-shingyo/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../hannya-shingyo/hannya.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Mise en page : chapitres en onglets, visionneuse 3D + carte d'étape (empilées sur téléphone, côte à côte au-delà de 980px). */
+:root{
+  --bg:#eef0f2; --paper:#f8f9fa; --ink:#1d2430; --muted:#5b6575; --line:#cfd5dd;
+  --accent:#2f5d8a; --chip:#e3e8ef; --stage1:#f6f7f9; --stage2:#d9dfe7;
+  --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141922; --paper:#1b212c; --ink:#e4e8ee; --muted:#9aa4b3; --line:#2e3644;
+  --accent:#7fb0e0; --chip:#252d3a; --stage1:#2a3341; --stage2:#171c25; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141922; --paper:#1b212c; --ink:#e4e8ee; --muted:#9aa4b3; --line:#2e3644;
+  --accent:#7fb0e0; --chip:#252d3a; --stage1:#2a3341; --stage2:#171c25; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:18px 60px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;gap:14px}
+h1,h2{font-family:var(--display);text-wrap:balance;line-height:1.25;margin:0}
+h1{font-size:1.8rem}h2{font-size:1.3rem}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:75ch}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:inherit;font-size:.86rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.main{display:grid;gap:14px}
+@media (min-width:980px){.main{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start}}
+.stage{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.view{position:relative;background:radial-gradient(ellipse at 50% 35%,var(--stage1),var(--stage2))}
+#cv{display:block;width:100%;aspect-ratio:4/3;touch-action:none;cursor:grab}
+@media (max-width:600px){#cv{aspect-ratio:1/1}}
+.stepnav{display:flex;align-items:center;gap:8px;padding:8px 10px;border-top:1px solid var(--line)}
+.stepnav span{flex:1;min-width:0;text-align:center;font-size:.82rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stepnav button{font:inherit;font-size:.9rem;font-weight:600;padding:9px 14px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
+.stepnav button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stepnav button:disabled{opacity:.4;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;border-top:1px solid var(--line)}
+.tools button,.tools .chk{font:inherit;font-size:.8rem;padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.tools button{cursor:pointer}
+.tools .chk{display:inline-flex;gap:6px;align-items:center}
+.tools .chk input[type=range]{width:90px}
+.tools button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.info{position:absolute;top:10px;left:10px;max-width:min(340px,80%);font-size:.82rem;padding:8px 10px;border-radius:6px;background:color-mix(in srgb,var(--paper) 94%,transparent);border:1px solid var(--line)}
+.gatha{position:absolute;top:10px;right:10px;font-family:var(--display);font-size:1rem;padding:6px 10px;border-radius:6px;background:color-mix(in srgb,var(--paper) 90%,transparent);border:1px solid var(--line)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:12px}
+.stepnum{font-family:var(--mono);font-size:.8rem;color:var(--accent)}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.nav button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.nav button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.nav button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dots button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--muted);font:500 .72rem var(--mono);cursor:pointer;padding:0}
+.dots button[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.measure{font-family:var(--mono);font-size:.8rem;background:var(--chip);border-radius:6px;padding:8px 10px;display:grid;gap:2px}
+.src{font-size:.8rem;color:var(--muted)}
+.todo{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:.93rem}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.8rem;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;white-space:nowrap}
+th{font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.foot{font-size:.82rem;color:var(--muted);max-width:90ch}
+[hidden]{display:none!important}
+.pip{position:absolute;right:8px;bottom:8px;width:40%;height:40%;border:2px solid var(--ink);border-radius:6px;cursor:move;touch-action:none}
+.pip span{position:absolute;left:0;top:0;font:600 .72rem var(--mono);background:var(--ink);color:var(--bg);padding:2px 6px;border-bottom-right-radius:4px}
+.warn{font-size:.85rem;border-left:3px solid var(--accent);padding:2px 0 2px 10px;color:var(--muted)}
+
+.site{max-width:1240px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.9rem}
+.site a{color:var(--ink);text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.05rem}
+.site a.back{font-family:var(--body);font-weight:500;font-size:.86rem;color:var(--muted)}
+.site a:hover{text-decoration:underline}
+.sitefoot{max-width:1240px;margin:26px auto 0;padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.sitefoot a{color:inherit}
+</style>
+</head>
+<body>
+<header class="site"><a href="../" aria-label="DharmaGates, accueil">DharmaGates</a><a class="back" href="../#pratiquer">← Pratiquer</a></header>
+<noscript><p>Cette page montre la couture du rakusu en 3D et a besoin de JavaScript.</p></noscript>
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <span class="eyebrow">Zen Sōtō · rakusu de la lignée Deshimaru · toutes les mesures en cm, à l’échelle</span>
+    <h1>Coudre le rakusu</h1>
+    <p class="lead">Une vue d’ensemble et huit chapitres, de la coupe aux points de couture. Chaque pièce est modélisée à ses mesures réelles. Fais tourner la vue, zoome, touche une pièce pour l’identifier.</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Chapitres" id="tabs"></div>
+
+  <div class="main">
+    <div class="stage">
+      <div class="view">
+        <canvas id="cv" aria-label="Vue 3D de l’étape"></canvas>
+        <div class="info" id="info" hidden></div>
+        <div class="gatha" id="gatha" hidden></div>
+        <div class="pip" id="pip" hidden><span>Dessous, vu par derrière · à déplacer</span></div>
+      </div>
+      <div class="stepnav">
+        <button id="vprev">‹ Précédent</button>
+        <span id="vlab" aria-hidden="true"></span>
+        <button id="vnext" class="primary">Suivant ›</button>
+      </div>
+      <div class="tools">
+        <button id="b-replay">Rejouer</button>
+        <button id="b-pause" aria-pressed="false">Pause</button>
+        <button id="b-slow" aria-pressed="false">Ralenti</button>
+        <button id="b-back" aria-pressed="false">Voir l’envers</button>
+        <button id="b-cut" aria-pressed="false">Coupe</button>
+        <button id="b-reset">Recentrer</button>
+        <label class="chk"><input type="checkbox" id="c-dims" checked> Cotes</label>
+        <label class="chk"><input type="checkbox" id="c-names" checked> Noms</label>
+        <label class="chk"><input type="checkbox" id="c-fam" checked> Une couleur par pièce</label>
+        <label class="chk" id="l-hands"><input type="checkbox" id="c-hands" checked> Mains</label>
+        <label class="chk" id="l-under"><input type="checkbox" id="c-under" checked> Dessous</label>
+        <label class="chk" id="l-exp" for="r-exp">Éclaté <input type="range" id="r-exp" min="0" max="100" value="0"></label>
+      </div>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <span class="stepnum" id="num"></span>
+      <h2 id="title"></h2>
+      <div id="text" style="display:grid;gap:8px"></div>
+      <ol class="todo" id="todo" hidden></ol>
+      <div class="measure" id="measure" hidden></div>
+      <div class="tbl" id="tbl" hidden></div>
+      <div class="dots" id="dots"></div>
+      <div class="nav">
+        <button id="prev">Précédent</button>
+        <button id="next" class="primary">Suivant</button>
+      </div>
+      <p class="src" id="src"></p>
+    </section>
+  </div>
+
+  <p class="warn">Mesures et méthode : rakusu façon lignée Deshimaru. Trois points restent à confirmer sur un rakusu réel : le débord des petits carrés sur le cadre (« à un tiers », soit environ 0,8 cm), le sens de l’aiguille de pin une fois le rakusu porté, et la hauteur exacte de sa pointe.</p>
+  <p class="foot">L’épaisseur du tissu est légèrement grossie pour que les couches se lisent. La couture d’un rakusu se fait normalement en atelier, avec un enseignant.</p>
+</div>
+
+<script src="three.min.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+if(!window.THREE){$("#title").textContent="La 3D n’a pas pu se charger.";return;}
+const T=0.08, LV=3*T;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ease=p=>p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2, lerp=(a,b,p)=>a+(b-a)*p, seg=(p,a,b)=>Math.min(1,Math.max(0,(p-a)/(b-a)));
+const V=(x,y,z)=>new THREE.Vector3(x,y,z||0);
+
+// ---------- matières ----------
+const FAM={A:0x3f5f96,B:0x2c7479,C:0x6470ad,D:0x3d8a6c,E:0x2a3550,F:0x8a5f8f,S:0x33415f,K:0x3b4a6b,silk:0xf2eee2,cot:0xdcd8cc,lin:0xb9c2cf};
+const UNI=0x2b3550;
+let famOn=true;const reg=[];
+const tex=(()=>{const c=document.createElement("canvas");c.width=c.height=64;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,64,64);
+  for(let i=0;i<64;i+=8){x.fillStyle="rgba(0,0,0,.10)";x.fillRect(i,0,1,64);x.fillRect(0,i,64,1);x.fillStyle="rgba(0,0,0,.05)";x.fillRect(i+4,0,1,64);x.fillRect(0,i+4,64,1);}
+  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=4;return t;})();
+function shade(hex,f){const c=new THREE.Color(hex);return c.multiplyScalar(f);}
+function envers(hex){return new THREE.Color(hex).lerp(new THREE.Color(0xd3d9e2),.55);}
+function mat(fam,o={}){const m=new THREE.MeshStandardMaterial({map:(fam==="silk"||fam==="cot")?null:tex,roughness:1,metalness:0,side:THREE.DoubleSide});
+  reg.push({m,fam,dark:o.dark||1,back:!!o.back});paint(reg[reg.length-1]);return m;}
+function paint(r){const fixed=r.fam==="silk"||r.fam==="cot"||r.fam==="lin";const base=(famOn||fixed)?FAM[r.fam]:UNI;
+  r.m.color.copy(r.back&&!fixed?envers(base):shade(base,r.dark));}
+const plain=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.7,side:THREE.DoubleSide,...o});
+
+function panel(w,h,fam,info,o={}){const g=new THREE.BoxGeometry(w,h,o.t||T),uv=g.attributes.uv;
+  for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*w,uv.getY(i)*h);
+  const f=mat(fam,{dark:o.dark}),b=mat(fam,{back:!o.same,dark:o.dark});
+  const e=mat(fam,{dark:(o.dark||1)*.62});const m=new THREE.Mesh(g,[e,e,e,e,f,b]);m.userData.info=info;return m;}
+function rect(x0,x1,y0,y1,z,fam,info,o){const m=panel(x1-x0,y1-y0,fam,info,o);m.position.set((x0+x1)/2,(y0+y1)/2,z);return m;}
+function poly(pts,z,fam,info,o={}){const sh=new THREE.Shape();pts.forEach((p,i)=>i?sh.lineTo(p[0],p[1]):sh.moveTo(p[0],p[1]));
+  const g=new THREE.ExtrudeGeometry(sh,{depth:T,bevelEnabled:false});
+  const m=new THREE.Mesh(g,[mat(fam,{dark:o.dark}),mat(fam,{dark:.6})]);m.position.z=z-T/2;m.userData.info=info;return m;}
+function chalk(parent,x1,y1,x2,y2,z,o={}){const g=new THREE.Group(),L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1);
+  const m=new THREE.MeshBasicMaterial({color:o.color||0xf7f5ea,transparent:true,opacity:1});
+  [1,-1].forEach(s=>{if(o.one&&s<0)return;const l=new THREE.Mesh(new THREE.BoxGeometry(L,.05,.006),m);l.position.set((x1+x2)/2,(y1+y2)/2,z+s*(T/2+.004));l.rotation.z=a;l.userData.info=o.info||"Trait de craie";g.add(l);});
+  g.userData.m=m;parent.add(g);return g;}
+const showLine=(g,o)=>{g.userData.m.opacity=o;g.visible=o>.01;};
+const threadM=plain(0xefe6cc,{roughness:.5}),threadB=plain(0xc8463c,{roughness:.5}),pineM=plain(0x6f9a4a,{roughness:.5});
+const dummy=new THREE.Object3D();
+function seam(parent,x1,y1,x2,y2,z,o={}){const L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1),gap0=o.gap||.4,n=Math.max(1,Math.round(L/gap0)),gap=L/n;
+  const im=new THREE.InstancedMesh(new THREE.BoxGeometry(o.len||.2,.05,.03),o.mat||threadM,n);
+  for(let i=0;i<n;i++){const d=(i+.5)*gap;dummy.position.set(x1+Math.cos(a)*d,y1+Math.sin(a)*d,z);dummy.rotation.set(0,0,a+(o.straight?0:-.6));dummy.updateMatrix();im.setMatrixAt(i,dummy.matrix);}
+  im.userData.n=n;im.userData.info=o.info||"Couture au point de rakusu : un point tous les 4 mm";parent.add(im);return im;}
+const reveal=(im,p)=>{im.count=Math.round(im.userData.n*Math.min(1,Math.max(0,p)));im.visible=im.count>0;};
+
+// ---------- rendu, caméra ----------
+const cv=$("#cv"),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.localClippingEnabled=true;
+const scene=new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff,0x66707e,1.0));
+const d1=new THREE.DirectionalLight(0xffffff,.5);d1.position.set(20,30,40);scene.add(d1);
+const d2=new THREE.DirectionalLight(0xffffff,.3);d2.position.set(-20,-10,-30);scene.add(d2);
+const cam2=new THREE.PerspectiveCamera(30,1,.3,80),cam=new THREE.PerspectiveCamera(30,1,.05,2000),root=new THREE.Group();scene.add(root);
+const camS={th:0,ph:0,r:40,tx:0,ty:0,goal:null};
+function applyCam(){const c=Math.cos(camS.ph);cam.position.set(camS.tx+camS.r*c*Math.sin(camS.th),camS.ty+camS.r*Math.sin(camS.ph),camS.r*c*Math.cos(camS.th));cam.lookAt(camS.tx,camS.ty,0);cam.near=camS.r*.14;cam.far=camS.r*12;cam.updateProjectionMatrix();}
+let dirty=true;function size(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dirty=true;}
+addEventListener("resize",size);
+let drag=null,pinch=null,moved=0;const ptrs=new Map();
+cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;
+  if(ptrs.size===1)drag={x:e.clientX,y:e.clientY,th:camS.th,ph:camS.ph,tx:camS.tx,ty:camS.ty,pan:e.shiftKey||e.button===2};
+  if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),r:camS.r};drag=null;}camS.goal=null;});
+cv.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pinch&&ptrs.size===2){const [a,b]=[...ptrs.values()];camS.r=clampR(pinch.r*pinch.d/Math.max(20,Math.hypot(a.x-b.x,a.y-b.y)));dirty=true;return;}
+  if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+    if(drag.pan){const k=camS.r*.0012;camS.tx=drag.tx-dx*k*Math.cos(camS.th);camS.ty=drag.ty+dy*k;}
+    else{camS.th=drag.th-dx*.008;camS.ph=Math.max(-1.5,Math.min(1.5,drag.ph+dy*.008));}dirty=true;}});
+function up(e){const was=ptrs.size===1&&drag&&moved<6;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size){drag=null;if(was)pick(e);}}
+cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);cv.addEventListener("contextmenu",e=>e.preventDefault());
+const clampR=r=>Math.max(1.5,Math.min(400,r));
+cv.addEventListener("wheel",e=>{e.preventDefault();camS.r=clampR(camS.r*(1+e.deltaY*.001));camS.goal=null;dirty=true;},{passive:false});
+const ray=new THREE.Raycaster();
+function pick(e){const r=cv.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
+  const hit=ray.intersectObjects(root.children,true).find(h=>{let o=h.object;if(!o.userData.info||o.isSprite)return false;for(;o;o=o.parent)if(!o.visible)return false;return true;});
+  const box=$("#info");if(hit){box.textContent=hit.object.userData.info;box.hidden=false;}else box.hidden=true;}
+
+// ---------- cotes et noms ----------
+const ann=[],view={back:false,cut:false,dims:true,names:true,exp:0,hands:true,slow:false,under:true,pr:8,pb:8};
+function sprite(txt,fg,bg,size){const c=document.createElement("canvas"),x=c.getContext("2d"),f="600 40px Inter,system-ui,sans-serif";
+  x.font=f;const w=Math.ceil(x.measureText(txt).width)+28;c.width=w;c.height=60;x.font=f;
+  x.fillStyle=bg;x.beginPath();x.moveTo(12,2);x.arcTo(w-2,2,w-2,58,10);x.arcTo(w-2,58,2,58,10);x.arcTo(2,58,2,2,10);x.arcTo(2,2,w-2,2,10);x.fill();
+  x.fillStyle=fg;x.textBaseline="middle";x.fillText(txt,14,32);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),depthTest:false,transparent:true}));
+  sp.userData.asp=w/60;sp.userData.size=size;sp.renderOrder=20;return sp;}
+const dimM=new THREE.MeshBasicMaterial({color:0xd08a12,depthTest:false});
+function dim(parent,a,b,txt,off){const g=new THREE.Group();g.userData.ann="dims";const A=V(...a),B=V(...b);
+  const cy=(p,q)=>{const l=new THREE.Mesh(new THREE.BoxGeometry(1,1,1),dimM);l.position.copy(p).add(q).multiplyScalar(.5);l.userData.dl=[p.clone(),q.clone()];l.renderOrder=19;g.add(l);};
+  cy(A,B);const d=B.clone().sub(A).normalize(),n=Math.abs(d.x)>Math.abs(d.y)?V(0,1,0):V(1,0,0);g.userData.ticks=[A,B,n];
+  [A,B].forEach(P=>{const l=new THREE.Mesh(new THREE.BoxGeometry(1,1,1),dimM);l.userData.tick=[P.clone(),n];l.renderOrder=19;g.add(l);});
+  const sp=sprite(txt,"#7a4700","rgba(255,255,255,.95)",.8);sp.userData.at=A.clone().add(B).multiplyScalar(.5);sp.userData.off=V(...(off||[0,0,0]));g.add(sp);
+  parent.add(g);ann.push(g);return g;}
+function note(parent,a,txt){const sp=sprite(txt,"#7a4700","rgba(255,255,255,.95)",.8);sp.position.set(...a);sp.userData.ann="dims";parent.add(sp);ann.push(sp);return sp;}
+function name(parent,a,txt,small){const sp=sprite(txt,"#fff","rgba(24,30,42,.88)",small?.75:1);sp.position.set(...a);sp.userData.ann="names";parent.add(sp);ann.push(sp);return sp;}
+function clearAnn(){ann.forEach(o=>o.parent&&o.parent.remove(o));ann.length=0;}
+function layoutAnn(){const u=camS.r*.028*(mode.annK||1),up=mode===POINTS||mode===PIN||prog>=.97;
+  ann.forEach(o=>{o.visible=up&&(o.userData.ann==="dims"?view.dims:view.names)&&(!o.userData.face||(o.userData.face>0)!==view.back);if(!o.visible)return;
+    const fit=sp=>sp.scale.set(u*sp.userData.size*sp.userData.asp,u*sp.userData.size,1);
+    if(o.isSprite){fit(o);return;}
+    o.children.forEach(c=>{if(c.isSprite){fit(c);c.position.copy(c.userData.at).addScaledVector(c.userData.off,u);}
+      else if(c.userData.dl){const [p,q]=c.userData.dl,L=p.distanceTo(q);c.scale.set(u*.07,L,u*.07);c.quaternion.setFromUnitVectors(V(0,1,0),q.clone().sub(p).normalize());}
+      else if(c.userData.tick){const [p,n]=c.userData.tick;c.position.copy(p);c.scale.set(u*.07,u*.6,u*.07);c.quaternion.setFromUnitVectors(V(0,1,0),n);}});});}
+
+// ---------- géométrie du rakusu (cm, origine au centre du champ) ----------
+// colonnes : champ 3,5 | digue 2,5 | 3,5 | 2,5 | 3,5 | 2,5 | 3,5 | 2,5 | 3,5 = 27,5 ; hauteur 4,5 + 2,5 + 9,5 = 16,5
+const BANDS=[
+ {id:1,lvl:0,top:"C1",bot:"D1",short:true ,cols:[[-14.75,-10.25,0],[-10.25,-7.75,2],[-7.75,-6.75,2]],x:-12},
+ {id:2,lvl:1,top:"B2",bot:"A2",short:false,cols:[[-10.25,-7.75,1],[-7.75,-4.25,0],[-4.25,-1.75,2],[-1.75,-.75,2]],x:-6},
+ {id:3,lvl:2,top:"A1",bot:"B1",short:true ,cols:[[-4.25,-1.75,1],[-1.75,1.75,0],[1.75,4.25,1]],x:0},
+ {id:4,lvl:1,top:"B3",bot:"A3",short:false,cols:[[.75,1.75,2],[1.75,4.25,2],[4.25,7.75,0],[7.75,10.25,1]],x:6},
+ {id:5,lvl:0,top:"C2",bot:"D2",short:true ,cols:[[6.75,7.75,2],[7.75,10.25,2],[10.25,14.75,0]],x:12}];
+function buildBand(b){const g=new THREE.Group(),z=b.lvl*LV;
+  const rows=b.short?[[3.75,9.25,"top",0],[1.25,3.75,"top",1],[-9.25,1.25,"bot",0]]:[[-1.25,9.25,"top",0],[-3.75,-1.25,"top",1],[-9.25,-3.75,"bot",0]];
+  const mc=b.cols.find(c=>c[2]===2&&Math.abs(c[1]-c[0]-1)<1e-6);
+  rows.forEach(([y0,y1,who,dk])=>b.cols.forEach(([x0,x1,kind])=>{if(mc&&x0===mc[0])return;const nm=b[who],fam=nm[0];
+    const info=dk?`Digue horizontale de la bande ${b.id} : 2,5 cm du tissu de ${b.top}, qui recouvre ${b.bot}`
+      :kind===1?`Digue verticale : 2,5 cm de la bande ${b.id} (${nm}) qui recouvrent la bande voisine`
+      :kind===2?`${nm} · partie cachée sous la bande voisine (2,5 cm + 1 cm de marge)`
+      :`${nm} · ${nm[0]==="A"||nm[0]==="C"?"pièce courte":"pièce longue"} de la bande ${b.id}`;
+    const pm=rect(x0-b.x,x1-b.x,y0,y1,z+(dk?T:0),fam,info,{dark:(dk||kind===1)?.78:1});g.add(pm);if(dk)g.add(rect(x0-b.x,x1-b.x,y0,y1,z,fam,info,{dark:.78}));if(kind===1&&!dk){pm.userData.sd=Math.sign((x0+x1)/2-b.x);pm.userData.vd=[mat(fam,{}),pm.material[4]];(g.userData.vds=g.userData.vds||[]).push(pm);}}));
+  // ourlets latéraux de 1 cm repliés dessous, du côté qui recouvre
+  const vis=b.cols.filter(c=>c[2]!==2),xl=vis[0][0],xr=vis[vis.length-1][1];
+  if(b.lvl>0){[[xl,1],[xr,-1]].forEach(([x,s])=>{if(b.lvl===1&&((b.id===2&&s<0)||(b.id===4&&s>0)))return;
+    const H=new THREE.Group();rows.forEach(([y0,y1,who,dk])=>{const h=panel(1,y1-y0,b[who][0],dk?"Ourlet de 1 cm : la digue horizontale va jusqu’au bord":"Ourlet de 1 cm : à plat d’abord, puis replié sous le bord de la digue verticale",{dark:dk?.78:1});h.position.set(-s*.5,(y0+y1)/2,T/2+(dk?T:0));H.add(h);});
+    const yh=b.short?[3.7,1.4]:[-1.3,-3.6];H.userData.sm=yh.map(y=>seam(H,0,y,-s,y,T*2.1,{gap:.4}));
+    H.position.set(x-b.x,0,z-T/2);H.userData.s=s;H.rotation.y=-s*Math.PI;g.add(H);(g.userData.hems=g.userData.hems||[]).push(H);});}
+  if(mc){const dir=b.x<0?1:-1,ax=dir>0?mc[0]:mc[1],M=new THREE.Group();rows.forEach(([y0,y1,who,dk])=>{const h=panel(1,y1-y0,b[who][0],"Marge de 1 cm : au-delà de la première couture, elle reste couchée sous la digue verticale",{dark:dk?.78:1});h.position.set(dir*.5,(y0+y1)/2,-T/2);M.add(h);});
+    M.userData.sm=(b.short?[3.7,1.4]:[-1.3,-3.6]).map(y=>seam(M,0,y,dir,y,T*.1));M.position.set(ax-b.x,0,z+T/2);M.userData.dir=dir;M.rotation.y=-dir*Math.PI;g.add(M);g.userData.marg=M;}
+  // coutures de la digue horizontale
+  const yd=b.short?[3.75,1.25]:[-1.25,-3.75];const cs=b.cols.filter(c=>c!==mc),X0=cs[0][0],X1=cs[cs.length-1][1];g.userData.seams=[seam(g,X1-b.x,yd[0]-.05,X0-b.x,yd[0]-.05,z+T*1.6),seam(g,X1-b.x,yd[1]+.15,X0-b.x,yd[1]+.15,z+T*1.6),...(g.userData.hems||[]).flatMap(H=>H.userData.sm),...(g.userData.marg?g.userData.marg.userData.sm:[])];
+  g.userData.b=b;g.userData.side=[];
+  // coutures des digues verticales (ajoutées à la bande qui recouvre)
+  b.cols.filter(c=>c[2]===1).forEach(([x0,x1])=>{const outer=(x0+x1)/2<b.x?x0:x1,inner=outer===x0?x1:x0,s=outer<inner?1:-1;
+    g.userData.side.push(seam(g,inner-b.x-s*.05,9.25,inner-b.x-s*.05,-9.25,z+T*1.6),seam(g,outer-b.x+s*.15,9.25,outer-b.x+s*.15,-9.25,z+T*1.6));});
+  g.position.set(b.x,0,0);return g;}
+const FZ=7.5*T; // niveau du cadre avant
+function buildFrame(front){const g=new THREE.Group(),o=17.75,i=13.75,O=12.25,I=8.25,s=front?1:-1,z=s*(front?FZ:5*T),hi=s*T*.6;
+  const inf=n=>`Cadre E, ${front?"face avant":"face arrière"} : ${n}, 4 cm de large`;
+  const zt=front?z+hi:z,zl=front?z:z+hi; // devant : haut et bas par-dessus ; derrière : les côtés par-dessus
+  const top=poly([[-o,O],[o,O],[i,I],[-i,I]],zt,"E",inf("côté du haut")),bot=poly([[-o,-O],[-i,-I],[i,-I],[o,-O]],zt,"E",inf("côté du bas"));
+  const lf=poly([[-o,O],[-i,I],[-i,-I],[-o,-O]],zl,"E",inf("côté gauche"),{dark:.9}),rt=poly([[o,O],[o,-O],[i,-I],[i,I]],zl,"E",inf("côté droit"),{dark:.9});
+  g.add(top,rt,bot,lf);g.userData.sides=[top,rt,bot,lf];const zs=z+s*(T*1.4),S={};
+  S.inner=[seam(g,i,I-.15+.3,-i,I+.15,zs),seam(g,i+.15,-I,i+.15,I,zs),seam(g,-i,-I-.15,i,-I-.15,zs),seam(g,-i-.15,I,-i-.15,-I,zs)];
+  S.diag=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([a,b])=>seam(g,a*o,b*O,a*i,b*I,zs,{info:"Couture de l’angle, à 45°"}));
+  S.mid=[seam(g,15.75,10.25,-15.75,10.25,zs),seam(g,15.75,-10.25,15.75,10.25,zs),seam(g,-15.75,-10.25,15.75,-10.25,zs),seam(g,-15.75,10.25,-15.75,-10.25,zs)];
+  S.out=[seam(g,17.5,12,-17.5,12,zs),seam(g,17.5,-12,17.5,12,zs),seam(g,-17.5,-12,17.5,-12,zs),seam(g,-17.5,12,-17.5,-12,zs)];
+  g.userData.S=S;return g;}
+function ribbon(pts,w,z,fam,info){const c=new THREE.CatmullRomCurve3(pts.map(p=>V(p[0],p[1],0))),N=60,pos=[],idx=[],uv=[];
+  for(let k=0;k<=N;k++){const p=c.getPoint(k/N),t=c.getTangent(k/N),n=V(-t.y,t.x,0);pos.push(p.x+n.x*w/2,p.y+n.y*w/2,z,p.x-n.x*w/2,p.y-n.y*w/2,z);uv.push(0,k*1.5,w,k*1.5);
+    if(k<N){const a=k*2;idx.push(a,a+1,a+2,a+1,a+3,a+2);}}
+  const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setAttribute("uv",new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();
+  const m=new THREE.Mesh(g,mat(fam));m.userData.info=info;return m;}
+const PINE={N:[2.5,2.3],U:[2.95,1.3],D:[2.95,3.3],L:[1.5,2.3],R:[8,2.3],P:[6,.95],E:[7.75,3.3]};
+const PINEORD=[["N","U",1],["U","N",0],["N","D",1],["D","N",0],["N","L",1],["L","N",0],["N","R",1],["R","N",0],["N","P",1],["P","E",0],["E","P",1],["P","N",0]];
+function buildRakusu(){const o={g:new THREE.Group()};root.add(o.g);
+  o.bands=BANDS.map(b=>{const g=buildBand(b);o.g.add(g);return g;});
+  o.fF=buildFrame(true);o.fB=buildFrame(false);o.g.add(o.fF,o.fB);
+  o.cot=rect(-15,15,-10,10,-2.2*T,"cot","Coton blanc, 20 × 30 cm, glissé sous la soie pour que l’encre ne traverse pas",{same:true});
+  o.silk=rect(-15,15,-10,10,-3.4*T,"silk","Soie blanche, 20 × 30 cm : l’enseignant y calligraphie le nom, la date, le lieu et pose les sceaux",{same:true});o.g.add(o.cot,o.silk);
+  o.sq=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([a,b],k)=>{const g=new THREE.Group(),m=panel(2.5,2.5,"F",`Petit carré F${k+1} : 2,5 × 2,5 cm (coupé 4 × 4), à cheval sur l’angle intérieur du cadre`);g.add(m);
+    g.position.set(a*13.3,b*7.8,FZ+2.4*T);g.userData.s=[seam(g,1.1,1.1,-1.1,1.1,T*.8),seam(g,-1.1,1.1,-1.1,-1.1,T*.8),seam(g,-1.1,-1.1,1.1,-1.1,T*.8),seam(g,1.1,-1.1,1.1,1.1,T*.8)];
+    g.userData.s.forEach(s=>s.userData.info="Couture du carré : visible aussi au dos, où elle dessine un carré régulier");
+    g.userData.sb=[[1.1,1.1,-1.1,1.1],[-1.1,1.1,-1.1,-1.1],[-1.1,-1.1,1.1,-1.1],[1.1,-1.1,1.1,1.1]].map(q=>seam(g,...q,-(FZ+2.4*T)-6.2*T,{straight:true,len:.25}));o.g.add(g);return g;});
+  // bretelles (95 × 4) et pièce du cou
+  o.straps=new THREE.Group();o.g.add(o.straps);const zS=FZ+3*T;
+  const path=(x,s,top)=>[[s*x,8.25],[s*x,15],[s*(x-2.2),27],[s*(x>14?9.5:8.2),38],[s*4.75,top],[0,top]];
+  [[15.75,"extérieure",45.6,0],[11.75,"intérieure",45.9,T]].forEach(([x,nm,top,dz])=>[-1,1].forEach(s=>o.straps.add(ribbon(path(x,s,top),4,zS+dz,"S",`Bretelle ${nm} : 95 × 4 cm finie (coupée 97 × 10). Elle recouvre le cadre sur 4 cm.`))));
+  o.strapSeam=[-1,1].map(s=>seam(o.straps,s*17.6,12,s*9.9,12,zS+2*T,{info:"Couture des bretelles : le long du bord du haut du rakusu, à 4 cm du bout de la bretelle"}));
+  o.neck=new THREE.Group();o.neck.position.set(-4.75,43.6,zS+2.5*T);o.neck.scale.y=-1; // à plat, la pièce pointe vers l'extérieur de la boucle
+  o.straps.add(o.neck);
+  const nk=panel(9.5,10,"K","Pièce du cou (« pièce Soto ») : 9,5 × 10 cm finie (coupée 21 × 22). Les deux bretelles passent dedans.",{same:true});nk.position.set(4.75,-5,0);o.neck.add(nk);
+  o.pine=pine(o.neck,T);
+  const lkM=new THREE.MeshBasicMaterial({color:0x2a3142,transparent:true,opacity:.75});o.links=[];
+  const lk=(x,y,a,b,need,info)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(.15,.15,1),lkM);m.userData.info=info;m.userData.lk={x,y,a,b,need};o.g.add(m);o.links.push(m);};
+  const zSq=E=>FZ+2.4*T+E*3,zFF=E=>FZ+E*2.2,zFB=E=>-5*T-E*2.6,zSt=E=>FZ+3*T+E*3.8,zSi=E=>-3.4*T-E*1.8;
+  [[-1,1],[1,1],[1,-1],[-1,-1]].forEach(([a,b])=>{lk(a*13.3,b*7.8,zSq,zFB,["sq","fB"],"Le petit carré se coud à cheval sur l’angle intérieur du cadre, à travers toutes les épaisseurs");
+    lk(a*17.75,b*12.25,zFF,zFB,["fF","fB"],"Le cadre est une seule bande pliée : sa face avant et sa face arrière se rejoignent sur le bord extérieur");
+    lk(a*15,b*10,zSi,zFB,["silk","fB"],"La soie se glisse sous la face arrière du cadre, qui la recouvre de 1,25 cm sur les côtés et de 1,75 cm en haut et en bas");});
+  [-15.75,-11.75,11.75,15.75].forEach(x=>lk(x,10.25,zSt,zFF,["straps","fF"],"La bretelle se pose sur le côté du haut du cadre et le recouvre sur ses 4 cm"));
+  return o;}
+function pine(parent,z){const g=new THREE.Group();parent.add(g);const segs=[];
+  PINEORD.forEach(([a,b,front],k)=>{const A=PINE[a],B=PINE[b],L=Math.hypot(B[0]-A[0],B[1]-A[1]);
+    const m=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.03),pineM);m.position.set((A[0]+B[0])/2,-(A[1]+B[1])/2,front?z:-z);m.rotation.z=-Math.atan2(B[1]-A[1],B[0]-A[0]);
+    m.userData.info=`Aiguille de pin, passage ${k+1} sur 12 (${front?"devant":"derrière"})`;g.add(m);segs.push(m);});
+  g.userData.segs=segs;return g;}
+function poseRakusu(o,f,ex){const E=(ex===undefined?view.exp:ex)*6;
+  o.bands.forEach(g=>{g.visible=f.bands!==0;g.position.set(g.userData.b.x,0,g.userData.b.lvl*E*.5);});
+  o.fF.visible=!!f.fF;o.fF.position.z=E*2.2;o.fB.visible=!!f.fB;o.fB.position.z=-E*2.6;
+  o.cot.visible=o.silk.visible=!!f.silk;o.cot.position.z=-2.2*T-E*1.0;o.silk.position.z=-3.4*T-E*1.8;
+  o.sq.forEach(g=>{g.visible=!!f.sq;g.position.z=FZ+2.4*T+E*3;});
+  o.straps.visible=!!f.straps;o.straps.position.z=E*3.8;
+  o.links.forEach(m=>{const k=m.userData.lk,a=k.a(E),b=k.b(E);m.visible=E>.25&&k.need.every(n=>!!f[n]);m.position.set(k.x,k.y,(a+b)/2);m.scale.z=Math.max(.01,Math.abs(a-b));});}
+const sAll=(arr,p)=>arr.forEach((s,i)=>reveal(s,p*arr.length-i));
+
+// =================== CHAPITRES ===================
+const k_=(s,p)=>i=>s>i?1:s<i?0:ease(p);
+const TABLE=`<table><thead><tr><th>Pièce</th><th>Nb</th><th>Coupe</th><th>Visible une fois cousue</th></tr></thead><tbody>
+<tr><td>A (A1, A2, A3)</td><td>3</td><td>9 × 10,5</td><td>4,5 de haut (+ 2,5 de digue ou cachés)</td></tr>
+<tr><td>B (B1, B2, B3)</td><td>3</td><td>14 × 10,5</td><td>9,5 de haut (+ 2,5)</td></tr>
+<tr><td>C (C1, C2)</td><td>2</td><td>9 × 8</td><td>4,5 de haut (+ 2,5 de digue)</td></tr>
+<tr><td>D (D1, D2)</td><td>2</td><td>14 × 8</td><td>9,5 de haut (+ 2,5 cachés)</td></tr>
+<tr><td>Cadre E</td><td>1</td><td>125 × 10</td><td>4 de large, sur les deux faces</td></tr>
+<tr><td>Bretelles</td><td>2</td><td>97 × 10</td><td>95 × 4</td></tr>
+<tr><td>Pièce du cou</td><td>1</td><td>21 × 22</td><td>environ 9,5 × 10</td></tr>
+<tr><td>Petits carrés F</td><td>4</td><td>4 × 4</td><td>2,5 × 2,5</td></tr>
+<tr><td>Soie du dos</td><td>1</td><td>20 × 30</td><td>dans le cadre arrière</td></tr>
+<tr><td>Pochette + soie</td><td>1 + 1</td><td>30 × 30</td><td></td></tr></tbody></table>`;
+
+const ENSEMBLE={tab:"Vue d’ensemble",src:"",explode:true,
+ steps:[
+  {t:"Le rakusu terminé",x:`<p>Un rectangle de <strong>35,5 × 24,5 cm</strong> : un centre fait de neuf pièces, entouré d’un cadre de 4 cm. Quatre petits carrés marquent les angles. Deux bretelles partent des coins du haut et passent dans la pièce du cou, brodée de l’aiguille de pin.</p><p>Les couches s’écartent puis se referment. Pousse le curseur « Éclaté » pour les garder séparées, et fais tourner la vue. Des traits fins relient alors chaque pièce à l’endroit où elle se coud.</p>`,dur:6500,
+   m:["Rakusu : 35,5 × 24,5","Centre : 27,5 × 16,5","Cadre : 4 de large","Bretelles : 95 × 4, posées sur les 4 cm du cadre"],cam:[.55,.2,150,0,21]},
+  {t:"Le centre : cinq bandes, neuf pièces",x:`<p>Cinq bandes verticales. Chacune a une pièce courte (4,5 cm visibles) et une pièce longue (9,5 cm visibles), séparées par une digue de 2,5 cm.</p><p>Au centre et sur les côtés, la pièce courte est en haut (A1, C1, C2). Sur les bandes 2 et 4, la longue est en haut (B2, B3). La bande du centre recouvre ses voisines, qui recouvrent les bandes extérieures.</p>`,
+   m:["Largeur : 3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 = 27,5","Hauteur : 4,5 + 2,5 + 9,5 = 16,5","Marge de 1 cm tout autour, cachée sous le cadre"],cam:[0,.05,58,0,0]},
+  {t:"Le dos",x:`<p>Au dos, une soie blanche de 20 × 30 cm, tenue par la face arrière du cadre. L’enseignant y écrit le nom reçu, la date et le lieu, une phrase d’un maître ancien, et y pose les sceaux.</p><p>Les deux faces ne sont pas cousues l’une à l’autre au centre : ce sont les coutures du cadre et les petits carrés qui les tiennent ensemble.</p>`,
+   m:["Soie : 20 × 30","Coton blanc dessous, même taille"],cam:[Math.PI,.05,70,0,0]},
+  {t:"Où chaque pièce se rattache",x:`<p>Les cotes orange donnent la place de chaque pièce par rapport au bord intérieur du cadre et aux coins du rakusu.</p><p><strong>Petits carrés</strong> : ils dépassent d’environ 0,8 cm sur le cadre (un tiers du carré, à confirmer) et de 1,7 cm sur le centre, dans les deux sens. <strong>Bretelles</strong> : côte à côte, 4 cm chacune, la première au ras du bord extérieur. Elles recouvrent le côté du haut du cadre sur ses 4 cm. <strong>Centre</strong> : il passe de 1 cm sous le cadre, tout autour.</p><p>Pousse le curseur « Éclaté » : un trait fin relie chaque pièce à l’endroit où elle se coud.</p>`,
+   m:["Carré : environ 0,8 sur le cadre + 1,7 sur le centre","Bretelles : 0 à 4 et 4 à 8 cm du coin","Recouvrement des bretelles : 4 cm de haut","Centre : 1 cm caché sous le cadre","Soie sous le cadre arrière : 1,25 sur les côtés, 1,75 en haut et en bas"],cam:[0,.05,66,0,2]}],
+ build(){this.o=buildRakusu();},
+ pose(s,p){const o=this.o;poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:1},s===0?Math.max(view.exp,Math.sin(Math.PI*seg(p,.15,1))*.75):view.exp);
+   [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...Object.values(o.fB.userData.S).flat(),...o.sq.flatMap(g=>[...g.userData.s,...g.userData.sb]),...o.strapSeam].forEach(m=>reveal(m,1));
+   o.fB.userData.S.inner.forEach(m=>m.visible=false);},
+ ann(s){const o=this.o.g,z=FZ+5*T;
+   if(s===0){name(o,[0,0,z],"centre");name(o,[0,-10.25,z],"cadre E");name(o,[-13.3,7.8,z],"F1",1);name(o,[13.3,7.8,z],"F2",1);name(o,[13.3,-7.8,z],"F3",1);name(o,[-13.3,-7.8,z],"F4",1);
+     name(o,[-16.5,26,z],"bretelle extérieure",1);name(o,[11,22,z],"bretelle intérieure",1);name(o,[0,50,z],"pièce du cou",1);
+     dim(o,[-17.75,-13.4,z],[17.75,-13.4,z],"35,5",[0,-.9,0]);dim(o,[19.2,-12.25,z],[19.2,12.25,z],"24,5",[1.3,0,0]);dim(o,[-17.75,-11,z],[-13.75,-11,z],"4",[0,.9,0]);
+     dim(o,[-4.75,54.6,z],[4.75,54.6,z],"9,5",[0,.9,0]);dim(o,[6.2,43.6,z],[6.2,53.6,z],"10",[1.1,0,0]);dim(o,[-19.3,8.25,z],[-19.3,12.25,z],"4",[-1,0,0]);}
+   if(s===1){BANDS.forEach(b=>{const cx=b.cols.find(c=>c[2]===0);const x=(cx[0]+cx[1])/2;name(o,[Math.max(-12,Math.min(12,x)),b.short?6:3.5,z],b.top);name(o,[Math.max(-12,Math.min(12,x)),b.short?-3.5:-6,z],b.bot);});
+     const xs=[-13.75,-10.25,-7.75,-4.25,-1.75,1.75,4.25,7.75,10.25,13.75];xs.slice(0,-1).forEach((x,i)=>dim(o,[x,-9.6,z],[xs[i+1],-9.6,z],i%2?"2,5":"3,5",[0,-.9,0]));
+     dim(o,[-15,8.25,z],[-15,3.75,z],"4,5",[-1.1,0,0]);dim(o,[-15,3.75,z],[-15,1.25,z],"2,5",[-1.1,0,0]);dim(o,[-15,1.25,z],[-15,-8.25,z],"9,5",[-1.1,0,0]);
+     dim(o,[-13.75,9.8,z],[13.75,9.8,z],"27,5",[0,.9,0]);dim(o,[15.2,-8.25,z],[15.2,8.25,z],"16,5",[1.2,0,0]);}
+   if(s===3){const q=FZ+6*T;
+     dim(o,[-14.55,6,q],[-13.75,6,q],"0,8",[-1.3,-.9,0]);dim(o,[-13.75,6,q],[-12.05,6,q],"1,7",[.4,-.9,0]);
+     dim(o,[-11.5,8.25,q],[-11.5,9.05,q],"0,8",[1.3,.5,0]);dim(o,[-11.5,6.55,q],[-11.5,8.25,q],"1,7",[1.1,0,0]);
+     dim(o,[13.75,13,q],[17.75,13,q],"4",[0,.9,0]);dim(o,[9.75,13,q],[13.75,13,q],"4",[0,.9,0]);dim(o,[19,8.25,q],[19,12.25,q],"4",[1.1,0,0]);
+     dim(o,[-17.75,-13.2,q],[-13.75,-13.2,q],"4",[0,-.9,0]);dim(o,[-13.75,-13.2,q],[13.75,-13.2,q],"27,5",[0,-.9,0]);dim(o,[13.75,-13.2,q],[17.75,-13.2,q],"4",[0,-.9,0]);
+     dim(o,[-19,-12.25,q],[-19,-8.25,q],"4",[-1.1,0,0]);dim(o,[-19,-8.25,q],[-19,8.25,q],"16,5",[-1.4,0,0]);
+     note(o,[0,-7.2,q],"le centre passe de 1 cm sous le cadre");note(o,[13.3,5,q],"carré : même débord");
+     name(o,[15.75,17,q],"bretelle ext.",1);name(o,[10.6,20,q],"bretelle int.",1);name(o,[-13.3,10.7,q],"F1",1);}
+   if(s===2){const zb=-9*T;name(o,[0,0,zb],"soie (calligraphie)");name(o,[0,-10.25,zb],"cadre, face arrière",1);dim(o,[-15,-11.2,zb],[15,-11.2,zb],"30",[0,-.9,0]);dim(o,[-16.2,-10,zb],[-16.2,10,zb],"20",[1.2,0,0]);}}
+};
+
+const COUPE={tab:"1. Coupe",src:"",
+ steps:[
+  {t:"Le plan de coupe",x:`<p>Prévois au moins <strong>160 × 50 cm</strong> de tissu, plus de la soie blanche. Les pièces du rakusu tiennent dans 48,5 cm de large sur 125 cm de long, la longueur du cadre. Le reste de la longueur sert à la pochette (30 × 30).</p><p>Le dessin montre un tissu de 90 cm de large. À droite du pointillé, il reste 41,5 cm : assez pour la pochette, pas pour un second rakusu. Pour deux rakusu, prends 1 m de large.</p><p>Coupe toujours dans le <strong>droit-fil</strong> et écris à la craie le nom de chaque pièce dans sa marge.</p>`,
+   todo:["Repasse le tissu.","Trace toutes les pièces à la craie avant de couper.","Coupe net, à angle droit.","Marque chaque pièce : A1, A2, A3, B1…"],
+   m:["Tissu dessiné : 90 × 125","Colonnes : 10,5 + 8 + 10 + 10 + 10 = 48,5","Reste à droite : 41,5"],table:true,cam:[0,.05,290,45,60]}],
+ annK:.75,build(){const g=new THREE.Group();root.add(g);this.g=g;this.lab=[];const ly=[18,34,50];
+   const P=(x,y,w,h,fam,nm,info)=>{const m=rect(x+.12,x+w-.12,125-y-h+.12,125-y-.12,T,fam,info);g.add(m);this.lab.push([x+w/2,h>60?125-y-ly.shift():125-y-h/2,nm,w<9]);};
+   g.add(rect(0,90,0,125,-T,"lin","Tissu : 90 cm de large. Le rakusu en prend 48,5 ; le reste donne la pochette (30 × 30).",{same:true}));
+   ["A1","A2","A3"].forEach((n,i)=>P(0,i*9,10.5,9,"A",n,`${n} : 9 × 10,5 cm`));["B1","B2","B3"].forEach((n,i)=>P(0,27+i*14,10.5,14,"B",n,`${n} : 14 × 10,5 cm`));
+   ["C1","C2"].forEach((n,i)=>P(10.5,i*9,8,9,"C",n,`${n} : 9 × 8 cm`));["D1","D2"].forEach((n,i)=>P(10.5,18+i*14,8,14,"D",n,`${n} : 14 × 8 cm`));
+   [[0,0],[4,0],[0,4],[4,4]].forEach(([a,b],i)=>P(10.5+a,46+b,4,4,"F","F",`Petit carré F${i+1} : 4 × 4 cm`));
+   P(18.5,0,10,97,"S","bretelle","Bretelle : 97 × 10 cm");P(28.5,0,10,97,"S","bretelle","Bretelle : 97 × 10 cm");P(38.5,0,10,125,"E","cadre E","Cadre E : 125 × 10 cm");
+   P(16.5,98,22,21,"K","pièce du cou","Pièce du cou : 21 × 22 cm");
+   chalk(g,48.5,0,48.5,125,T,{one:true,color:0x7d8794});},
+ pose(){},
+ ann(){const g=this.g,z=3*T;this.lab.forEach(([x,y,n,sm])=>name(g,[x,y,z],n,sm));
+   dim(g,[0,-3,z],[90,-3,z],"90",[0,-.9,0]);dim(g,[28.5,126.2,z],[38.5,126.2,z],"10",[0,.8,0]);dim(g,[48.5,121,z],[90,121,z],"41,5",[0,-.8,0]);dim(g,[-3,0,z],[-3,125,z],"125",[-1.2,0,0]);
+   dim(g,[0,126.2,z],[10.5,126.2,z],"10,5",[0,.8,0]);dim(g,[10.5,126.2,z],[18.5,126.2,z],"8",[0,.8,0]);dim(g,[18.5,126.2,z],[28.5,126.2,z],"10",[0,.8,0]);dim(g,[38.5,126.2,z],[48.5,126.2,z],"10",[0,.8,0]);
+   dim(g,[-1.2,116,z],[-1.2,125,z],"9",[-1,0,0]);dim(g,[-1.2,84,z],[-1.2,98,z],"14",[-1,0,0]);dim(g,[17.3,28,z],[17.3,125,z],"97",[-1.1,0,0]);
+   dim(g,[16.5,5,z],[38.5,5,z],"22",[0,-.8,0]);dim(g,[40,6,z],[40,27,z],"21",[1,0,0]);note(g,[69,62,z],"reste : pochette 30 × 30");}
+};
+
+const DIGUE={tab:"2. Une digue",src:"",cut:true,explode:true,
+ steps:[
+  {t:"Les deux pièces de la bande du centre",x:`<p><strong>A1</strong>, la pièce courte, et <strong>B1</strong>, la pièce longue, endroit vers toi. A1 ira en haut et recouvrira B1.</p>`,
+   m:["A1 : 9 × 10,5","B1 : 14 × 10,5"],cam:[0,.1,50,0,0]},
+  {t:"Tracer deux lignes sur chaque pièce",x:`<p>Sur A1 : une ligne à 1 cm du bas, une autre 2,5 cm plus haut. Il reste 5,5 cm au-dessus.</p><p>Sur B1 : une ligne à 1 cm du haut, une autre 2,5 cm plus bas. Il reste 10,5 cm en dessous.</p>`,
+   m:["A1, depuis le bas : 1 · 2,5 · 5,5 = 9","B1, depuis le haut : 1 · 2,5 · 10,5 = 14"],cam:[0,.1,50,0,0]},
+  {t:"Rentrer 1 cm au bas de A1",x:`<p>Replie le centimètre du bas de A1 vers l’envers, sur la première ligne, et marque le pli au fer.</p>`,
+   m:["Ourlet : 1 cm, vers l’envers"],cam:[.6,.3,42,-4,0]},
+  {t:"Poser A1 sur B1, envers contre envers",x:`<p>Retourne B1 et tourne-le tête en bas. Pose A1 dessus, endroit vers toi. Les deux envers se touchent.</p><p>La <strong>deuxième ligne de A1</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de B1</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p>`,
+   m:["B1 dépasse de 1 cm sous la ligne","B1 monte de 13 cm au-dessus de la ligne"],cam:[.5,.4,50,0,3]},
+  {t:"Première couture, sur la ligne",x:`<p>Couds sur la ligne au point de rakusu, à travers les deux tissus. Un droitier coud de droite à gauche.</p>`,
+   m:["Un point tous les 4 mm environ","Couds d’un bord à l’autre, marges comprises"],cam:[0,.45,26,0,0]},
+  {t:"Rabattre B1 vers le bas",x:`<p>Tire B1 par-derrière et rabats-le vers le bas : il prolonge A1, et son endroit redevient visible. Repasse devant et derrière.</p><p>La marge de 1 cm de B1 reste couchée vers le bas, enfermée entre la digue et B1.</p>`,
+   m:["Sous la couture : 2,5 cm de A1 + son ourlet","Derrière : marge de B1, puis B1"],cam:[.75,.25,50,0,-2]},
+  {t:"Deuxième couture, près du pli",x:`<p>Couds le bord plié de A1 sur B1, à 1 ou 2 mm du pli. La digue est faite : 2,5 cm du tissu de A1, tenus par deux lignes de points.</p><p>B1 a perdu 2,5 cm sous la digue : il en reste 9,5 visibles.</p>`,
+   m:["La digue cousue passe en plus foncé","A1 visible : 4,5 · digue : 2,5 · B1 visible : 9,5","Total : 16,5 (+ 1 de marge en haut et en bas)"],cam:[0,.1,46,0,-2]},
+  {t:"En coupe",x:`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : A1, l’ourlet de A1, la marge de B1, puis B1. Tous les bords coupés sont enfermés.</p><p>Pour les bandes 2 et 4, c’est l’inverse : la pièce longue (B2, B3) est en haut, porte l’ourlet et forme la digue sur A2 ou A3.</p>`,
+   m:["Épaisseur affichée × 8"],cam:[1.2,.05,40,0,-.5]}],
+ build(){const W=10.5,o={};this.o=o;
+   o.A=new THREE.Group();root.add(o.A);let m;
+   m=panel(W,5.5,"A","A1 · 4,5 cm visibles + 1 cm de marge en haut");m.position.y=2.75;o.A.add(m);
+   m=panel(W,2.5,"A","A1 · ces 2,5 cm deviennent la digue",{dark:.8});m.position.y=-1.25;o.A.add(m);m.userData.vd=[mat("A",{}),m.material[4]];o.dk=m;
+   o.hem=new THREE.Group();o.hem.position.set(0,-2.5,-T/2);o.A.add(o.hem);m=panel(W,1,"A","A1 · ourlet de 1 cm replié vers l’envers");m.position.set(0,-.5,T/2);o.hem.add(m);
+   o.cA=[chalk(o.A,-W/2,-2.5,W/2,-2.5,0),chalk(o.A,-W/2,0,W/2,0,0)];
+   o.B=new THREE.Group();root.add(o.B);
+   m=panel(W,2.5,"B","B1 · 2,5 cm qui resteront cachés sous la digue");m.position.y=-1.25;o.B.add(m);
+   m=panel(W,10.5,"B","B1 · 9,5 cm visibles + 1 cm de marge en bas");m.position.y=-7.75;o.B.add(m);
+   o.al=new THREE.Group();o.al.position.set(0,0,T/2);o.B.add(o.al);m=panel(W,1,"B","B1 · marge de 1 cm, enfermée sous la digue");m.position.set(0,.5,-T/2);o.al.add(m);
+   o.cB=[chalk(o.B,-W/2,0,W/2,0,0),chalk(o.B,-W/2,-2.5,W/2,-2.5,0)];
+   o.s1=seam(root,5.2,-.02,-5.2,-.02,0);o.s2=seam(root,5.2,-2.36,-5.2,-2.36,0);o.nd=mkNeedle();root.add(o.nd);},
+ pose(s,p){const o=this.o,k=k_(s,p),E=view.exp*3;
+   [...o.cA,...o.cB].forEach(g=>showLine(g,k(1)*(view.cut?0:1)));o.nd.visible=false;o.dk.material[4]=o.dk.userData.vd[s>6||(s===6&&p>.97)?1:0];
+   o.hem.rotation.x=Math.PI*k(2);o.hem.position.z=-T/2-E*.4;
+   const m=k(3),lift=Math.sin(Math.PI*m),op=k(5);
+   o.A.position.set(lerp(-6.5,0,m),lerp(1.5,0,m),lift*6+E);
+   o.B.position.set(lerp(6.5,0,m),lerp(6,0,m),(s<5?lerp(0,-T,m)+lift*2:lerp(-T,-2*T,op))-E);
+   o.B.rotation.x=s<5?Math.PI*m:Math.PI*(1-op);o.al.rotation.x=Math.PI*seg(op,.5,1);o.al.position.z=T/2+E*.4;
+   const z=o.A.position.z+T/2+.02;o.s1.position.z=z;o.s2.position.z=z;
+   reveal(o.s1,view.cut?0:s<4?0:s>4?1:p);reveal(o.s2,view.cut?0:s<6?0:s>6?1:p);
+   const sm=s===4?o.s1:s===6?o.s2:null;if(sm&&p>0&&p<1&&!view.cut){o.nd.visible=true;const u=(p*sm.userData.n)%1;aim(o.nd,V(5.05-sm.count*.4-.1,(s===4?-.02:-2.36)+.03,z+.03+Math.sin(Math.PI*u)*.12),V(-1,.05,.12-.3*Math.abs(u-.5)).normalize());}
+   setGatha(s===4&&p<1?o.s1.count:-1);},
+ ann(s){const o=this.o,L=-6.3,Rr=6.3,z=T;
+   name(o.A,[0,2.9,z],"A1");name(o.B,[0,-7.5,z],"B1");
+   if(s===0){dim(o.A,[-5.25,6.4,0],[5.25,6.4,0],"10,5",[0,.9,0]);dim(o.A,[L,-3.5,0],[L,5.5,0],"9",[-1.1,0,0]);dim(o.B,[Rr,-13,0],[Rr,1,0],"14",[1.1,0,0]);dim(o.B,[-5.25,-13.9,0],[5.25,-13.9,0],"10,5",[0,-.9,0]);}
+   if(s===1){dim(o.A,[L,-3.5,0],[L,-2.5,0],"1",[-1,0,0]);dim(o.A,[L,-2.5,0],[L,0,0],"2,5",[-1.1,0,0]);dim(o.A,[L,0,0],[L,5.5,0],"5,5",[-1.1,0,0]);
+     dim(o.B,[Rr,1,0],[Rr,0,0],"1",[1,0,0]);dim(o.B,[Rr,0,0],[Rr,-2.5,0],"2,5",[1.1,0,0]);dim(o.B,[Rr,-2.5,0],[Rr,-13,0],"10,5",[1.2,0,0]);}
+   if(s===2){name(o.hem,[3,-.5,-z],"ourlet",1);dim(o.A,[L,-2.5,0],[L,-1.5,0],"1 replié",[-1.6,0,0]);}
+   if(s===3||s===4){dim(root,[L,-2.5,z],[L,0,z],"2,5",[-1.1,0,0]);dim(root,[Rr,-1,z],[Rr,0,z],"1",[1,0,0]);dim(root,[Rr,0,z],[Rr,13,z],"13",[1.1,0,0]);}
+   if(s===4)dim(root,[4.1,.9,z],[3.7,.9,z],"4 mm",[0,.9,0]);
+   if(s>=5&&s<7){name(root,[-3,-1.25,z*2],"digue",1);}
+   if(s===5)dim(root,[L,-2.5,z],[L,0,z],"2,5",[-1.1,0,0]);
+   if(s===6){dim(root,[L,0,z],[L,4.5,z],"4,5",[-1.1,0,0]);dim(root,[L,-2.5,z],[L,0,z],"2,5",[-1.1,0,0]);dim(root,[L,-12,z],[L,-2.5,z],"9,5",[-1.1,0,0]);
+     dim(root,[Rr,4.5,z],[Rr,5.5,z],"marge 1",[1.6,0,0]);dim(root,[Rr,-13,z],[Rr,-12,z],"marge 1",[1.6,0,0]);note(root,[8.6,-2.36,z],"à 1–2 mm du pli");}
+   if(s===7){name(o.hem,[5.6,-.5,0],"ourlet de A1 · 1 cm",1);name(o.al,[5.6,.5,0],"marge de B1 · 1 cm",1);name(o.A,[5.6,-1.25,.02],"digue (A1) · 2,5 cm",1);}}
+};
+
+const CINQ={tab:"3. Cinq bandes",src:"",explode:true,
+ steps:[
+  {t:"Cinq bandes, digues horizontales faites",x:`<p>Avant ce chapitre, chaque bande a reçu sa digue horizontale, avec les plis et les deux coutures du chapitre 2 : C1 sur D1, B2 sur A2, A1 sur B1, B3 sur A3, C2 sur D2. La pièce du haut recouvre toujours celle du bas.</p><p>Les côtés, eux, sont encore <strong>à plat</strong> : aucun pli vertical n’est fait. C’est le travail de ce chapitre.</p><p>Les bandes n’ont pas la même largeur de coupe : 10,5 cm pour les trois du milieu, 8 cm pour les deux extérieures.</p>`,
+   m:["Plus foncé = digue déjà cousue (ici, les digues horizontales)","Bandes 2, 3, 4 : 10,5 de large","Bandes 1 et 5 : 8 de large","Toutes : 18,5 de haut (16,5 + 2 de marges)"],cam:[0,.08,92,0,0]},
+  {t:"Tracer les côtés",x:`<p>De chaque côté de la bande du centre (A1-B1) : une ligne à 1 cm du bord, une autre 2,5 cm plus loin. Entre les deux côtés, il reste 3,5 cm.</p><p>Sur les bandes 2 et 4, trace les mêmes lignes (1 puis 2,5) du côté qui touche le centre : il reste 7 cm.</p><p>On peut aussi tracer le second côté du centre plus tard, après la première couture, à 3,5 cm d’elle. Le résultat est le même.</p>`,
+   m:["Centre : 1 · 2,5 · 3,5 · 2,5 · 1 = 10,5","Bandes 2 et 4 : 1 · 2,5 · 7 = 10,5"],cam:[0,.08,92,0,0]},
+  {t:"Plier 1 cm sur le côté gauche du centre",x:`<p>Replie le premier centimètre de la bande du centre vers l’envers, sur la première ligne, et marque le pli au fer. Le pli emporte le bout de la digue horizontale.</p>`,
+   m:["Ourlet : 1 cm, vers l’envers","Il reste, depuis le pli : 2,5 · 3,5 · 2,5 · 1"],cam:[.5,.4,52,-3,0]},
+  {t:"Glisser la bande 2 sous le centre, envers contre envers",x:`<p>Retourne la bande 2 et glisse-la sous le centre : les deux envers se touchent.</p><p>La <strong>deuxième ligne du centre</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de la bande 2</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p><p>Vérifie la hauteur : 2,5 cm entre le bas de la digue du centre et le haut de celle de la bande 2.</p>`,
+   m:["La bande 2 dépasse de 1 cm au-delà de la ligne","Ligne sur ligne, épingles à travers les deux"],cam:[.5,.4,56,-2,0]},
+  {t:"Première couture : sur la ligne",x:`<p>Couds exactement <strong>sur la ligne commune</strong>, au point de rakusu, à travers les deux tissus, d’un bout à l’autre de la bande.</p><p>C’est la couture qui sera au bord de la digue, côté centre.</p>`,
+   m:["Où : sur la 2e ligne du centre, à 3,5 cm de son bord","Un point tous les 4 mm environ","Couds d’un bout à l’autre, marges comprises"],cam:[0,.4,44,-2,0]},
+  {t:"Rabattre la bande 2 vers la gauche",x:`<p>Tire la bande 2 par-derrière et rabats-la vers la gauche : elle prolonge le centre et son endroit redevient visible. Repasse.</p><p>Sa marge de 1 cm reste couchée vers la gauche, enfermée sous la digue. « Voir l’envers » la montre.</p><p>Pendant ces étapes, les trois autres bandes sont écartées hors du champ.</p>`,
+   m:["Sur la bande 2 : 2,5 cm du centre + son ourlet","Dessous : la marge de 1 cm de la bande 2"],cam:[.55,.35,58,-4,0]},
+  {t:"Deuxième couture : au ras du pli",x:`<p>Couds le bord plié du centre sur la bande 2, <strong>à 1 ou 2 mm du pli</strong>. La digue verticale est faite : 2,5 cm de large, entre deux lignes de points.</p>`,
+   m:["Où : à 1 ou 2 mm du bord plié du centre","La digue cousue passe en plus foncé","Écart entre les deux coutures : environ 2,4 cm"],cam:[0,.2,62,-4,-1.5]},
+  {t:"Même chose à droite, avec la bande 4",x:`<p>Les cinq mêmes gestes de l’autre côté du centre : plier 1 cm, glisser la bande 4 dessous envers contre envers, première couture sur la ligne, rabattre, deuxième couture au ras du pli.</p><p>La bande 2 reste cousue à gauche pendant ce temps.</p>`,
+   m:["Recouvrement : 2,5 de chaque côté du centre","Écart vertical entre digues : 2,5"],cam:[-.35,.4,62,2,0],dur:26000},
+  {t:"Les bandes 2 et 4 sur les bandes extérieures",x:`<p>Trace le bord libre des bandes 2 et 4 (1 cm puis 2,5), plie 1 cm, puis glisse dessous C1-D1 à gauche et C2-D2 à droite. Mêmes gestes : première couture sur la ligne, on rabat, deuxième couture au ras du pli.</p>`,
+   m:["Ordre de recouvrement : 3 → 2 et 4 → 1 et 5","Chaque digue verticale : 2,5 cm, deux coutures"],cam:[.3,.45,76,0,0],dur:26000},
+  {t:"Vérifier et tracer la place du cadre",x:`<p>Le centre doit mesurer <strong>27,5 × 16,5 cm</strong>. Trace ce rectangle à la craie : il reste 1 cm de marge tout autour, soit 29,5 × 18,5 cm en tout. Le cadre viendra se poser sur ce trait.</p><p>« Voir l’envers » montre les parties cachées de chaque bande.</p>`,
+   m:["3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 + 2,5 + 3,5 = 27,5","4,5 + 2,5 + 9,5 = 16,5","Avec les marges : 29,5 × 18,5"],cam:[0,.08,58,0,0]}],
+ build(){const o={};this.o=o;o.bands=BANDS.map(b=>{const g=buildBand(b);root.add(g);return g;});
+   o.lines=[];const L=(g,x,i)=>o.lines.push([chalk(g,x,-9.25,x,9.25,g.userData.b.lvl*LV+T*.6,{one:true}),i]);
+   [-4.25,-1.75,1.75,4.25].forEach(x=>L(o.bands[2],x,1));L(o.bands[1],-1.75+6,1);L(o.bands[1],-4.25+6,1);L(o.bands[3],1.75-6,1);L(o.bands[3],4.25-6,1);
+   L(o.bands[1],-10.25+6,3);L(o.bands[1],-7.75+6,3);L(o.bands[3],10.25-6,3);L(o.bands[3],7.75-6,3);L(o.bands[0],-7.75+12,3);L(o.bands[4],7.75-12,3);
+   o.box=[[-13.75,8.25,13.75,8.25],[13.75,8.25,13.75,-8.25],[13.75,-8.25,-13.75,-8.25],[-13.75,-8.25,-13.75,8.25]].map(q=>chalk(root,...q,2*LV+2.2*T,{one:true,info:"Trait du cadre : 27,5 × 16,5 cm"}));
+   // les quatre assemblages : A recouvre B ; ax = ligne de couture ; hs = côté de l'ourlet de A ; si = rang des coutures de A
+   o.joints=[{A:2,B:1,ax:-1.75,hs:1,si:0,sh:-5.5},{A:2,B:3,ax:1.75,hs:-1,si:2,sh:5.5},{A:1,B:0,ax:-7.75,hs:1,si:0,sh:-5.5},{A:3,B:4,ax:7.75,hs:-1,si:0,sh:5.5}];},
+ pose(S,P){const o=this.o,k=k_(S,P),E=view.exp*6;
+   const all=q=>({hem:seg(q,0,.14),in:ease(seg(q,.14,.4)),s1:seg(q,.42,.56),out:ease(seg(q,.58,.82)),s2:seg(q,.84,1)});
+   const Q=[{hem:k(2),in:k(3),s1:S>4?1:S<4?0:P,out:k(5),s2:S>6?1:S<6?0:P},all(S>7?1:S<7?0:P),all(S>8?1:S<8?0:P),all(S>8?1:S<8?0:P)];
+   o.bands.forEach(g=>{const b=g.userData.b;g.rotation.y=0;g.position.set(b.x,0,b.lvl*E*.5);g.userData.seams.forEach(m=>reveal(m,1));});
+   // les bandes qui ne sont pas concernées s'écartent hors du champ
+   const away=t=>16*k(2)*(S>t?0:S===t?1-ease(seg(P,0,.14)):1),far=[0,away(7),away(8),away(8)];
+   o.joints.forEach((j,n)=>{const q=Q[n],A=o.bands[j.A],B=o.bands[j.B],bb=B.userData.b,d=bb.x-j.ax,sg=Math.sign(d),zfl=A.userData.b.lvl*LV+bb.lvl*LV-T;
+     A.userData.hems.filter(H=>H.userData.s===j.hs).forEach(H=>H.rotation.y=-H.userData.s*Math.PI*q.hem);
+     const th=sg*Math.PI*(q.out>0?1-q.out:q.in),axx=j.ax+j.sh*(1-q.in)*(n>1?2:1)*(q.out>0?0:1)+Math.sign(j.sh)*far[n];
+     const dip=q.out>0?0:Math.sin(Math.PI*q.in)*2.5;
+     B.rotation.y=th;B.position.set(axx+d*Math.cos(th),0,-d*Math.sin(th)+(q.out>0?lerp(zfl,0,q.out):lerp(0,zfl,q.in))-dip+bb.lvl*E*.5);
+     const mg=B.userData.marg;if(mg)mg.rotation.y=-mg.userData.dir*Math.PI*q.out;
+     reveal(A.userData.side[j.si],q.s1);reveal(A.userData.side[j.si+1],q.s2);
+     (A.userData.vds||[]).filter(m=>A.userData.b.lvl<2||m.userData.sd===-j.hs).forEach(m=>{m.material[4]=m.userData.vd[q.s2>.97?1:0];});});
+   // avant son tour, la bande 4 reste à l'écart ; les bandes 1 et 5 aussi
+   const ln=i=>i===1?(S<1?0:S===1?k(1):S<8?1:S===8?1-seg(P,0,.4):0):(S<7?0:S===7?k(7):S===8?1-seg(P,.5,.9):0);
+   o.lines.forEach(([g,i])=>showLine(g,ln(i)));
+   o.box.forEach(g=>showLine(g,k(9)));setGatha(-1);},
+ ann(S){const o=this.o,z=2*LV+3*T;
+   o.bands.forEach((g,n)=>{if(n===1&&(S===3||S===4))return;const b=g.userData.b,cx=b.cols.find(c=>c[2]===0),x=(cx[0]+cx[1])/2-b.x;name(g,[x,b.short?6:3.5,z],b.top);name(g,[x,b.short?-3.5:-6,z],b.bot);});
+   if(S===0){o.bands.forEach(g=>{const b=g.userData.b,x0=b.cols[0][0]-b.x-(b.lvl===2||b.id===2?1:0),x1=b.cols[b.cols.length-1][1]-b.x+(b.lvl===2||b.id===4?1:0);
+       dim(g,[x0,10.4,z],[x1,10.4,z],b.lvl===0?"8":"10,5",[0,.9,0]);});dim(o.bands[0],[-3.6,-9.25,z],[-3.6,9.25,z],"18,5",[-1.3,0,0]);}
+   if(S===1||S===2){const g=o.bands[2];[[-5.25,-4.25,"1"],[-4.25,-1.75,"2,5"],[-1.75,1.75,"3,5"],[1.75,4.25,"2,5"],[4.25,5.25,"1"]].slice(S===2?1:0).forEach(([a,b,t])=>dim(g,[a,-10.2,z],[b,-10.2,z],t,[0,-.9,0]));}
+   if(S===1){const h=o.bands[1];[[-1.75,-.75,"1"],[-4.25,-1.75,"2,5"],[-11.25,-4.25,"7"]].forEach(([a,b,t])=>dim(h,[a+6,10.4,z],[b+6,10.4,z],t,[0,.9,0]));}
+   if(S===2)note(root,[-4.75,11,z],"ourlet : 1 cm replié dessous");
+   if(S===3){note(root,[-1.75,11,z],"ligne sur ligne");}
+   if(S===4)note(root,[-1.75,11,z],"1re couture : sur la ligne");
+   if(S===5)note(root,[-3,11,z],"la marge de 1 cm reste sous la digue");
+   if(S===6)dim(root,[-6.6,1.25,z],[-6.6,-1.25,z],"2,5",[-1.2,0,0]);
+   if(S===6||S===7){note(root,[-.4,11,z],"1re couture");note(root,[-5.8,12.5,z],"2e, au ras du pli");
+     dim(root,[-4.25,-10.2,z],[-1.75,-10.2,z],"2,5",[0,-.9,0]);dim(root,[-4.25,-12,z],[-3.25,-12,z],"ourlet 1, dessous",[-2.6,-.9,0]);dim(root,[-2.75,-12,z],[-1.75,-12,z],"marge 1, dessous",[1.2,-2.2,0]);}
+   if(S===7){note(root,[1.2,12.5,z],"1re");note(root,[4.7,11,z],"2e");dim(root,[1.75,-10.2,z],[4.25,-10.2,z],"2,5",[0,-.9,0]);dim(root,[5.2,1.25,z],[5.2,-1.25,z],"2,5",[1.2,0,0]);}
+   if(S===8){note(root,[-7.75,11.2,z],"1re couture");note(root,[-10.6,12.6,z],"2e, au ras du pli");note(root,[7.75,11.2,z],"1re couture");note(root,[10.6,12.6,z],"2e, au ras du pli");
+     dim(root,[-10.25,-10.2,z],[-7.75,-10.2,z],"2,5",[0,-.9,0]);dim(root,[7.75,-10.2,z],[10.25,-10.2,z],"2,5",[0,-.9,0]);}
+   if(S===9){dim(root,[-13.75,10.6,z],[13.75,10.6,z],"27,5",[0,.9,0]);dim(root,[-16.2,-8.25,z],[-16.2,8.25,z],"16,5",[-1.3,0,0]);
+     dim(root,[16,8.25,z],[16,3.75,z],"4,5",[1.1,0,0]);dim(root,[16,3.75,z],[16,1.25,z],"2,5",[1.1,0,0]);dim(root,[16,1.25,z],[16,-8.25,z],"9,5",[1.1,0,0]);
+     const xs=[-13.75,-10.25,-7.75,-4.25,-1.75,1.75,4.25,7.75,10.25,13.75];xs.slice(0,-1).forEach((x,i)=>dim(root,[x,-10.4,z],[xs[i+1],-10.4,z],i%2?"2,5":"3,5",[0,-.9,0]));
+     dim(root,[13.75,-11.8,z],[14.75,-11.8,z],"marge 1",[1.4,-.6,0]);}}
+};
+
+const CADRE={tab:"4. Cadre",src:"",explode:true,
+ steps:[
+  {t:"La bande du cadre",x:`<p>Une bande de <strong>125 × 10 cm</strong>. Plie-la en deux dans la longueur et repasse : le cadre est double, il entoure le centre devant et derrière.</p><p>Trace une ligne à 4 cm du pli sur chaque face : il reste 1 cm jusqu’au bord, que tu rentres au fer vers l’intérieur.</p>`,
+   m:["Coupe : 125 × 10","1 (rentré) · 4 · 4 · 1 (rentré)","Cadre fini : 4 de large, double"],cam:[.45,.55,52,-52,0]},
+  {t:"Marquer les repères sur la bande",x:`<p>Voici la bande pliée en deux, à plat, sur toute sa longueur. Marque à la craie, sur le bord rentré, les repères ci-dessous, de gauche à droite.</p><p>Chaque <strong>côté</strong> du centre prend sa longueur : 27,5 cm pour le haut et le bas, 16,5 cm pour les deux côtés. Chaque <strong>angle</strong> prend 8 cm, soit deux fois la largeur du cadre : ces 8 cm disparaissent dans le pli de l’angle.</p><p>Le départ et la fin gardent chacun <strong>5 cm</strong> : 4 cm pour le dernier angle, qui se ferme avec les deux bouts, et 1 cm rentré. Il reste 3 cm de réserve, à recouper à la fin.</p>`,
+   m:["5 + 27,5 + 8 + 16,5 + 8 + 27,5 + 8 + 16,5 + 5 = 122","Côtés : 27,5 + 16,5 + 27,5 + 16,5 = 88","Angles : 3 × 8 = 24 · départ et fin : 5 + 5","Coupe 125 : 3 cm de réserve"],cam:[0,.08,215,0,-3]},
+  {t:"Poser le cadre sur le trait",x:`<p>Le cadre est <strong>une seule bande</strong>, pliée en deux : une moitié passe devant le centre, l’autre derrière. Pars du coin en haut à gauche. Pose le bord rentré de devant sur le trait du haut, tracé à 1 cm du bord du centre. Ne fixe que la face avant.</p><p>À chaque coin, la bande tourne à l’équerre. Les <strong>8 cm</strong> d’angle disparaissent dans le pli : 4 cm filent jusqu’au bord extérieur, 4 cm reviennent, et un triangle se replie dessous, à 45°. Le repère suivant retombe ainsi sur le coin du trait.</p><p>Ordre : haut, droite, bas, gauche. Le dernier angle, en haut à gauche, se ferme avec les deux bouts de la bande.</p>`,
+   m:["Ordre : haut → droite → bas → gauche","Bord intérieur du cadre = le trait : 27,5 × 16,5","À chaque angle : 8 = 4 + 4","Bord extérieur : 35,5 × 24,5"],cam:[0,.08,90,2,-1],dur:22000},
+  {t:"Le sens des angles",x:`<p>Devant, la longueur se plie <strong>sur</strong> la hauteur : les côtés du haut et du bas passent par-dessus les côtés gauche et droit. Derrière, c’est l’inverse : la hauteur sur la longueur. L’épaisseur est ainsi mieux répartie.</p><p>Dernier angle, en haut à gauche : il se fait avec les deux bouts de la bande. Chaque bout donne 4 cm ; rentre le dernier centimètre de chacun à l’intérieur. Appuie sur « Voir l’envers » pour voir les angles du dos.</p>`,
+   m:["Devant : haut et bas par-dessus","Derrière : gauche et droite par-dessus","Angles à 45°"],cam:[-.35,.4,30,-13,8]},
+  {t:"Coudre la face avant et les angles",x:`<p>Couds le bord intérieur du cadre sur le centre à petits points de rakusu. Couds aussi les quatre angles de devant, le long du pli à 45°. L’aiguille ne traverse pas jusqu’au dos.</p><p>Retourne l’ouvrage et couds les quatre angles du dos. Les points imitent l’envers du point de rakusu. Chaque angle se coud d’un trait, sans s’arrêter.</p>`,
+   m:["Bord intérieur : 2 × (27,5 + 16,5) = 88 cm de couture","Angles : 4 devant, puis 4 au dos"],cam:[0,.08,70,0,0]},
+  {t:"La soie au dos",x:`<p>Retourne l’ouvrage. Pose une ou deux épaisseurs de coton blanc, puis la soie de 20 × 30 cm. Couds le bord intérieur du cadre arrière sur la soie et le coton au <strong>point invisible</strong> : une fois sous le bord du cadre, une fois dans la soie.</p><p>Le fil ne doit pas ressortir devant.</p>`,
+   m:["Soie : 20 × 30","Coton : 20 × 30, une ou deux épaisseurs"],cam:[Math.PI,.08,70,0,0]},
+  {t:"Les coutures qui traversent",x:`<p>Deux lignes tiennent maintenant les deux faces ensemble : le tour extérieur du cadre, puis une ligne au milieu du cadre, sur les quatre côtés. Elles traversent toutes les épaisseurs.</p>`,
+   m:["Tour extérieur : près du bord","Ligne du milieu : à 2 cm du bord"],cam:[0,.08,70,0,0]}],
+ build(){const o=buildRakusu();this.o=o;o.strip=new THREE.Group();root.add(o.strip);const L=125,h=n=>{const g=new THREE.Group();o.strip.add(g);return g;};
+   // bande dépliée : deux moitiés articulées sur le pli central, ourlets articulés
+   o.h1=h();o.h2=h();[[o.h1,1],[o.h2,-1]].forEach(([g,s])=>{const m=panel(L,4,"E","Cadre E : face de 4 cm");m.position.set(0,s*2,0);g.add(m);
+     const hm=new THREE.Group();hm.position.set(0,s*4,-T/2);g.add(hm);const e=panel(L,1,"E","Cadre E : 1 cm rentré vers l’intérieur");e.position.set(0,s*.5,T/2);hm.add(e);g.userData.hem=hm;g.userData.s=s;});
+   // règle des repères : la bande pliée, à plat
+   o.rule=new THREE.Group();root.add(o.rule);const rb=panel(L,4,"E","Cadre E plié en deux : 125 × 4 cm. Les repères se marquent sur le bord rentré.");o.rule.add(rb);
+   o.marks=[[5,"départ"],[27.5,"côté du haut"],[8,"angle"],[16.5,"côté droit"],[8,"angle"],[27.5,"côté du bas"],[8,"angle"],[16.5,"côté gauche"],[5,"fin"],[3,"à recouper"]];
+   let xx=-L/2;o.marks.forEach(m=>{m.x0=xx;xx+=m[0];m.x1=xx;if(xx<L/2-.01)chalk(o.rule,xx,-2,xx,2,T/2+.01,{one:true,info:"Repère à la craie"});});
+   // la pose : une seule bande, quatre tronçons articulés sur les coins extérieurs ; le tronçon du dessus replie un triangle à 45°
+   const Ls=[35.5,24.5,35.5,24.5],nmS=["côté du haut","côté droit","côté du bas","côté gauche"];
+   o.wrap=new THREE.Group();o.g.add(o.wrap);o.wseg=[];o.wfl=[[],[],[],[]];o.wface=[[],[]];let par=o.wrap;
+   Ls.forEach((Lk,k)=>{const G=new THREE.Group();G.position.set(k?Ls[k-1]:0,0,0);par.add(G);par=G;o.wseg.push(G);
+     [1,-1].forEach((s,fi)=>{const F=new THREE.Group();G.add(F);o.wface[fi].push(F);const z=s*(s>0?FZ:5*T),hi=s*T*.6,over=(k%2===0)===(s>0),info=`Cadre E, ${s>0?"face avant":"face arrière"} : ${nmS[k]}, 4 cm de large`;
+       if(!over){F.add(poly([[0,0],[Lk,0],[Lk,-4],[0,-4]],z,"E",info,{dark:.9}));return;}
+       F.add(poly([[0,0],[Lk,0],[Lk-4,-4],[4,-4]],z+hi,"E",info));
+       [[0,k,-Math.PI/4,-1],[Lk,(k+1)%4,-3*Math.PI/4,1]].forEach(([x,c,a,sy])=>{const H=new THREE.Group();H.position.set(x,0,z+hi);H.rotation.z=a;F.add(H);const Rg=new THREE.Group();H.add(Rg);
+         Rg.add(poly([[0,0],[5.657,0],[2.828,sy*2.828]],0,"E","Angle du cadre : ce triangle se replie dessous, à 45°"));Rg.userData={s,sy,H,z0:z+hi};o.wfl[c].push(Rg);});});});},
+ pose(N,P){const o=this.o,s=N>1?N-1:N,p=P,k=k_(s,p);o.rule.visible=N===1;
+   if(N===1){o.strip.visible=false;o.g.visible=false;setGatha(-1);return;}
+   poseRakusu(o,{fF:s>=2,fB:s>=2,silk:s>=4,sq:0,straps:0});o.strip.visible=s===0;o.g.visible=s>=1;
+   if(s===0){const f=seg(ease(p),.35,1);[o.h1,o.h2].forEach(g=>{g.userData.hem.rotation.x=-g.userData.s*Math.PI*seg(ease(p),0,.35);g.rotation.x=-g.userData.s*(Math.PI/2-.5)*f;});}
+   // pose : la bande arrive par le haut, puis tourne à chaque coin ; le triangle de l'angle se replie dessous
+   o.wrap.visible=s===1;
+   if(s===1){const E=view.exp*6,W=[[.17,.37],[.41,.61],[.65,.85]];o.wface[0].forEach(F=>F.position.z=E*2.2);o.wface[1].forEach(F=>F.position.z=-E*2.6);
+     o.wrap.position.set(-17.75,12.25+(1-ease(seg(p,0,.13)))*9,0);
+     o.wseg.forEach((G,k)=>{if(k)G.rotation.z=-Math.PI/2*ease(seg(p,W[k-1][0],W[k-1][1]));});
+     o.wfl.forEach((arr,c)=>{const f=c?ease(seg(p,W[c-1][0]+.09,W[c-1][1]+.03)):ease(seg(p,.88,1));arr.forEach(Rg=>{const u=Rg.userData;const c=Math.cos(Math.PI*f);Rg.scale.y=Math.abs(c)<.02?.02:c;u.H.position.z=u.z0-u.s*T*.35*f;});});}
+   const S=o.fF.userData.S,B=o.fB.userData.S;
+   sAll(S.inner,s>3?1:s===3?seg(p,0,.45):0);sAll(S.diag,s>3?1:s===3?seg(p,.45,.72):0);
+   sAll(B.inner,0);sAll(B.diag,s>3?1:s===3?seg(p,.74,1):0);
+   [S,B].forEach(X=>{sAll(X.out,s>5?1:s===5?seg(p,0,.5):0);sAll(X.mid,s>5?1:s===5?seg(p,.5,1):0);});
+   o.bands.forEach(g=>[...g.userData.seams,...g.userData.side].forEach(m=>reveal(m,1)));
+   if(s===4){const q=k(4);o.cot.position.z-=(1-seg(q,0,.5))*8;o.silk.position.z-=(1-seg(q,.4,1))*8;}
+   setGatha(-1);},
+ ann(S){const o=this.o,z=FZ+4*T,s=S>1?S-1:S===1?-1:0;
+   if(S===1){o.marks.forEach((m,i)=>{const ang=m[0]===8,lab=String(m[0]).replace(".",",");dim(o.rule,[m.x0,3.2,.1],[m.x1,3.2,.1],lab,[0,i===0||i===9?2.3:.9,0]);
+       name(o.rule,[(m.x0+m.x1)/2,i===9?-13.5:ang||m[0]===5?-9.5:-5.5,.1],m[1],1);});
+     note(o.rule,[-34,-15,.1],"départ et fin : 4 d’angle + 1 rentré");
+     note(o.rule,[0,17,.1],"bande du cadre, pliée en deux : 125 cm");dim(o.rule,[-64.5,-2,.1],[-64.5,2,.1],"4",[-1.2,0,0]);}
+   if(s===0){dim(o.h1,[-59,0,.2],[-59,4,.2],"4",[-1,0,0]);dim(o.h2,[-59,0,.2],[-59,-4,.2],"4",[-1,0,0]);note(o.h1,[-52,4.6,.2],"1 cm rentré, sur chaque face");note(o.strip,[-46,0,-3.2],"pli au milieu · 125 cm de long");name(o.h1,[-41,2,.3],"cadre E");}
+   if(s===1){dim(o.g,[-17.75,13.6,z],[17.75,13.6,z],"35,5",[0,.9,0]);dim(o.g,[19.3,-12.25,z],[19.3,12.25,z],"24,5",[1.3,0,0]);dim(o.g,[-17.75,-10.25,z],[-13.75,-10.25,z],"4",[0,.9,0]);
+     dim(o.g,[-13.75,7.2,z],[13.75,7.2,z],"27,5",[0,-.9,0]);dim(o.g,[12.6,-8.25,z],[12.6,8.25,z],"16,5",[-1.4,0,0]);
+     dim(o.g,[13.75,10.25,z],[17.75,10.25,z],"4",[0,.9,0]);dim(o.g,[15.75,8.25,z],[15.75,12.25,z],"4",[1.1,-.6,0]);note(o.g,[11.5,15.2,z],"angle : 8 = 4 + 4");
+     note(o.g,[-12.5,15.2,z],"départ et fin : 4 + 4");name(o.g,[0,10.25,z],"côté du haut",1);name(o.g,[15.75,0,z],"côté droit",1);name(o.g,[0,-10.25,z],"côté du bas",1);name(o.g,[-15.75,0,z],"côté gauche",1);}
+   if(s===2){const zb=-8*T;[[name(o.g,[-10,10.25,z],"le haut passe dessus",1),name(o.g,[-15.75,2,z],"le côté passe dessous",1),note(o.g,[-15.75,10.25,z],"45°")],
+       [name(o.g,[-10,10.25,zb],"dos : le haut passe dessous",1),name(o.g,[-15.75,2,zb],"dos : le côté passe dessus",1),note(o.g,[-15.75,10.25,zb],"45°")]].forEach((a,i)=>a.forEach(sp=>sp.userData.face=i?-1:1));}
+   if(s===3){dim(o.g,[-13.75,7,z],[13.75,7,z],"27,5",[0,-.9,0]);dim(o.g,[-12.4,-8.25,z],[-12.4,8.25,z],"16,5",[1.3,0,0]);}
+   if(s===4){const zb=-9*T;name(o.g,[0,0,zb],"soie");dim(o.g,[-15,-11.3,zb],[15,-11.3,zb],"30",[0,-.9,0]);dim(o.g,[-16.2,-10,zb],[-16.2,10,zb],"20",[1.2,0,0]);}
+   if(s===5){dim(o.g,[13.75,-10.25,z],[15.75,-10.25,z],"2",[0,-.9,0]);dim(o.g,[15.75,-10.25,z],[17.75,-10.25,z],"2",[0,-.9,0]);}}
+};
+
+const CARRES={tab:"5. Carrés",src:"",explode:true,
+ steps:[
+  {t:"Préparer un petit carré",x:`<p>Dans un carré de 4 × 4 cm, rentre 0,75 cm sur les quatre côtés et repasse : il reste un carré de <strong>2,5 × 2,5 cm</strong>, bien d’équerre.</p><p>Il en faut quatre. Ces carrés sont le signe du zen Sōtō ; ils terminent le centre du rakusu.</p>`,
+   m:["Coupe : 4 × 4","Rentré : 0,75 de chaque côté","Fini : 2,5 × 2,5"],cam:[.4,.5,13,0,0]},
+  {t:"Les poser aux quatre angles",x:`<p>Place un carré à chaque angle du centre, à cheval sur l’angle intérieur du cadre : un tiers du carré sur le cadre, deux tiers sur le centre. Couds-le tout autour au point de rakusu, en traversant toutes les épaisseurs.</p><p>Fais chaque point en deux temps : pique à la verticale, tire le fil, puis repique depuis le dos. Au dos, les points doivent dessiner un carré régulier.</p>`,
+   m:["Débord sur le cadre : un tiers, environ 0,8 (à confirmer)","Sur le centre : environ 1,7","Couture : sur les quatre côtés, visible au dos"],cam:[0,.08,70,0,0]}],
+ build(){const o=buildRakusu();this.o=o;o.one=new THREE.Group();root.add(o.one);
+   const c=panel(2.5,2.5,"F","Petit carré : 2,5 × 2,5 cm fini");o.one.add(c);o.fl=[[0,1],[1,0],[0,-1],[-1,0]].map(([a,b])=>{const g=new THREE.Group();g.position.set(a*1.25,b*1.25,-T/2);o.one.add(g);
+     const m=panel(a?.75:2.5,a?2.5:.75,"F","0,75 cm rentré vers l’envers");m.position.set(a*.375,b*.375,T/2);g.add(m);g.userData.ax=[a,b];return g;});},
+ pose(s,p){const o=this.o,k=k_(s,p);o.one.visible=s===0;o.g.visible=s===1;
+   o.fl.forEach(g=>{const [a,b]=g.userData.ax,q=s===0?ease(p):1;g.rotation.set(-b*Math.PI*q*.97,a*Math.PI*q*.97,0);});
+   poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:0});
+   [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...o.fB.userData.S.out,...o.fB.userData.S.mid,...o.fB.userData.S.diag].forEach(m=>reveal(m,1));
+   o.fB.userData.S.inner.forEach(m=>m.visible=false);
+   o.sq.forEach((g,i)=>{const q=s===1?ease(seg(p,i*.1,i*.1+.4)):1;g.position.z+=(1-q)*8;sAll(g.userData.s,s===1?seg(p,.5,1):1);sAll(g.userData.sb,s===1?seg(p,.5,1):1);});setGatha(-1);},
+ ann(s){const o=this.o,z=FZ+5*T;
+   if(s===0){dim(o.one,[-1.25,1.7,.2],[1.25,1.7,.2],"2,5",[0,.9,0]);dim(o.one,[1.7,-1.25,.2],[1.7,1.25,.2],"2,5",[1.2,0,0]);name(o.one,[0,0,.3],"F");}
+   if(s===1){[["F1",-13.3,7.8],["F2",13.3,7.8],["F3",13.3,-7.8],["F4",-13.3,-7.8]].forEach(([n,x,y])=>name(o.g,[x,y,z],n,1));
+     dim(o.g,[-14.55,5.3,z],[-12.05,5.3,z],"2,5",[0,-.9,0]);dim(o.g,[-14.55,10,z],[-13.75,10,z],"0,8",[0,.9,0]);}}
+};
+
+const BRET={tab:"6. Bretelles et cou",src:"",explode:true,
+ steps:[
+  {t:"Une bretelle",x:`<p>Bande de <strong>97 × 10 cm</strong>. Plie-la en deux dans la longueur, endroit contre endroit. Trace une ligne à 4 cm du pli et couds sur toute la longueur, au point arrière ou à la machine, ainsi qu’un des petits côtés.</p><p>Retourne-la avec une baguette. Rentre 1 cm à l’autre bout et ferme au point invisible. Repasse en décalant la couture de 0,5 cm, pour qu’elle reste à l’intérieur.</p>`,
+   m:["Coupe : 97 × 10 (plus long pour une grande personne)","Couture à 4 du pli","Finie : 95 × 4 · il en faut deux, de même longueur"],cam:[.5,.55,40,-37,0]},
+  {t:"La pièce du cou",x:`<p>Pièce de <strong>21 × 22 cm</strong>. Plie-la en deux par le côté de 21, trace une ligne à 1 cm du bord et couds. Retourne-la : la couture se retrouve à l’intérieur, au milieu d’une face. Repasse à plat.</p><p>Tu obtiens une bande double de 9,5 cm de large sur 22 de long. Trace une ligne à 1 cm de chaque extrémité.</p>`,
+   m:["Coupe : 21 × 22","Pliée et cousue à 1 : 9,5 × 22","Lignes à 1 de chaque bout"],cam:[.4,.5,52,0,0]},
+  {t:"Prendre les bretelles dans la pièce du cou",x:`<p>Marque le milieu de chaque bretelle (47,5 cm) et le milieu de la pièce du cou. Ouvre la pièce du cou. Pose chaque bretelle en travers, à 1 cm d’une extrémité, milieu sur milieu, et rabats ce centimètre sur la bretelle.</p><p>Couds chaque bretelle au point droit, avec un fil de la couleur du tissu.</p>`,
+   m:["Milieu d’une bretelle : 47,5","Bretelle posée à 1 du bout","Entre les deux bretelles : 12"],cam:[0,.35,66,0,0]},
+  {t:"Fermer la pièce du cou",x:`<p>Replie la pièce du cou en deux : les deux bretelles se retrouvent l’une sur l’autre, à l’intérieur. Ferme les deux côtés au point invisible.</p><p>La pièce finie mesure environ 9,5 × 10 cm. Les bretelles occupent les 4 cm du haut.</p>`,
+   m:["Pièce finie : environ 9,5 × 10","Bretelles superposées dans le haut"],cam:[.35,.5,40,0,5]},
+  {t:"Fixer les bretelles au rakusu",x:`<p>Pose les bretelles sur le haut du rakusu : celle du dessus dans la pièce du cou va à l’<strong>intérieur</strong>, celle du dessous à l’<strong>extérieur</strong>, côte à côte dans chaque angle. Elles recouvrent le cadre sur 4 cm et s’arrêtent à son bord intérieur.</p><p>Couds à <strong>4 cm du bout des bretelles</strong>, c’est-à-dire le long du bord du haut du rakusu, à petits points de rakusu. Renforce les extrémités. La ligne de points est en haut, et le bout des bretelles ne montre pas de points.</p><p>À plat, la pièce du cou pointe vers l’extérieur de la boucle. Portée, elle descend dans le dos, sous la nuque.</p>`,
+   m:["Recouvrement : 4","Couture : le long du bord du haut, à 4 du bout des bretelles","Deux bretelles côte à côte : 8 de large par angle"],cam:[0,.05,142,0,21]}],
+ build(){const o=buildRakusu();this.o=o;const A=n=>{const g=new THREE.Group();root.add(g);o[n]=g;return g;};
+   // 0 : bretelle à plat, pliée dans la longueur
+   A("s0");o.sh=[1,-1].map(s=>{const g=new THREE.Group();o.s0.add(g);const m=panel(97,5,"S","Bretelle : moitié de 5 cm (4 + 1 de marge)");m.position.y=s*2.5;g.add(m);g.userData.s=s;return g;});
+   o.sl=chalk(o.sh[0],-48.5,4,48.5,4,0);o.fin=panel(95,4,"S","Bretelle finie : 95 × 4 cm",{t:2*T});o.s0.add(o.fin);
+   // 1 : pièce du cou 21 × 22 → 9,5 × 22
+   A("s1");o.kh=[1,-1].map(s=>{const g=new THREE.Group();o.s1.add(g);const m=panel(10.5,22,"K","Pièce du cou : moitié de 10,5 cm");m.position.x=s*5.25;g.add(m);g.userData.s=s;return g;});
+   o.kfin=panel(9.5,22,"K","Pièce du cou pliée et cousue : 9,5 × 22 cm, couture au milieu d’une face",{t:2*T});o.s1.add(o.kfin);
+   o.kl=[chalk(o.kfin,-4.75,10,4.75,10,T/2),chalk(o.kfin,-4.75,-10,4.75,-10,T/2)];
+   // 2-3 : bretelles en travers de la pièce du cou ouverte (22 de long, axe Y), puis pliage
+   A("s2");o.half=[1,-1].map(s=>{const g=new THREE.Group();o.s2.add(g);const k=panel(9.5,10,"K","Pièce du cou : moitié de 10 cm",{t:2*T});k.position.y=s*5;k.rotation.y=Math.PI;g.add(k);
+     const st=panel(95,4,"S",`Bretelle ${s>0?"du dessus (ira à l’intérieur)":"du dessous (ira à l’extérieur)"} : 95 × 4 cm`,{t:2*T,same:true});st.position.set(0,s*8,3*T);g.add(st);
+     const fl=new THREE.Group();fl.position.set(0,s*10,T);g.add(fl);const f=panel(9.5,1,"K","1 cm de la pièce du cou rabattu sur la bretelle",{dark:.85,same:true});f.position.set(0,s*.5,0);fl.add(f);g.userData.fl=fl;g.userData.s=s;
+     g.userData.seam=seam(g,4.7,s*9.5,-4.7,s*9.5,5.2*T,{info:"Couture au point droit, fil de la couleur du tissu",straight:true});return g;});},
+ pose(s,p){const o=this.o,k=k_(s,p),e=ease(p);
+   o.s0.visible=s===0;o.s1.visible=s===1;o.s2.visible=s===2||s===3;o.g.visible=s===4;
+   if(s===0){const f=seg(e,0,.5);o.sh.forEach(g=>{g.rotation.x=g.userData.s*(Math.PI/2)*f*.985;g.visible=e<.72;});showLine(o.sl,seg(e,.45,.6));o.fin.visible=e>=.72;}
+   if(s===1){const f=seg(e,0,.5);o.kh.forEach(g=>{g.rotation.y=-g.userData.s*(Math.PI/2)*f*.985;g.visible=e<.7;});o.kfin.visible=e>=.7;o.kl.forEach(l=>showLine(l,seg(e,.85,1)));}
+   if(s===2||s===3){const a=s===2?e:1,c=s===3?e:0;
+     o.half.forEach(g=>{const sg=g.userData.s;g.children[1].position.z=3*T+(1-seg(a,0,.4))*8;g.userData.fl.rotation.x=sg*Math.PI*seg(a,.45,.8)*.97;g.userData.fl.position.z=T+seg(a,.45,.8)*4*T;
+       reveal(g.userData.seam,s===3?1:seg(a,.82,1));g.rotation.x=sg<0?-Math.PI*c:0;g.position.z=sg<0?10*T*c+view.exp*2*c:0;});}
+   poseRakusu(o,{fF:1,fB:1,silk:1,sq:1,straps:s===4});
+   if(s===4){o.straps.position.z+=(1-e)*10;o.strapSeam.forEach(m=>reveal(m,seg(p,.6,1)));
+     [...o.bands.flatMap(g=>[...g.userData.seams,...g.userData.side]),...Object.values(o.fF.userData.S).flat(),...o.sq.flatMap(g=>[...g.userData.s,...g.userData.sb]),...o.fB.userData.S.out,...o.fB.userData.S.mid,...o.fB.userData.S.diag].forEach(m=>reveal(m,1));
+     o.fB.userData.S.inner.forEach(m=>m.visible=false);}
+   setGatha(-1);},
+ ann(s){const o=this.o,z=FZ+6*T;
+   if(s===0){dim(o.s0,[-43,-2,.4],[-43,2,.4],"4",[-1,0,0]);note(o.s0,[-36,0,2.5],"95 cm de long une fois finie");name(o.s0,[-28,0,.4],"bretelle");}
+   if(s===1){dim(o.s1,[-4.75,12,.3],[4.75,12,.3],"9,5",[0,.9,0]);dim(o.s1,[6,-11,.3],[6,11,.3],"22",[1.2,0,0]);dim(o.s1,[-6,10,.3],[-6,11,.3],"1",[-1,0,0]);dim(o.s1,[-6,-11,.3],[-6,-10,.3],"1",[-1,0,0]);name(o.s1,[0,0,.4],"pièce du cou");}
+   if(s===2){const g=o.s2,zz=.8;name(g,[0,0,zz],"pièce du cou (ouverte)",1);name(g,[13,8,zz],"bretelle du dessus",1);name(g,[13,-8,zz],"bretelle du dessous",1);
+     dim(g,[6,6,zz],[6,10,zz],"4",[1,0,0]);dim(g,[6,10,zz],[6,11,zz],"1",[1,0,0]);dim(g,[-6,-6,zz],[-6,6,zz],"12",[-1.2,0,0]);dim(g,[-4.75,12.4,zz],[4.75,12.4,zz],"9,5",[0,.9,0]);
+     note(g,[-12.5,12.6,zz],"milieu : à 47,5 du bout");}
+   if(s===3){note(o.s2,[0,-3,1],"environ 9,5 × 10, bretelles dans les 4 cm du haut");}
+   if(s===4){name(o.g,[-16.5,26,z],"bretelle extérieure",1);name(o.g,[11,22,z],"bretelle intérieure",1);name(o.g,[0,50,z],"pièce du cou",1);
+     dim(o.g,[-19.3,8.25,z],[-19.3,12.25,z],"4",[-1,0,0]);dim(o.g,[-17.75,14,z],[-13.75,14,z],"4",[0,.9,0]);dim(o.g,[-13.75,14,z],[-9.75,14,z],"4",[0,.9,0]);note(o.g,[8,15.2,z],"couture le long du bord du haut");}}
+};
+
+const PINNAME={N:"N",U:"H",D:"B",L:"G",R:"D",P:"P",E:"F"};
+const PINSTEP=[["du nœud N vers H, la petite branche du haut","de H, reviens à N par-derrière"],["de N vers B, la petite branche du bas","de B, reviens à N par-derrière"],["de N vers G, le bout gauche de la ligne","de G, reviens à N par-derrière"],["de N vers D, toute la ligne vers la droite","de D, reviens à N par-derrière"],["de N vers P, la pointe","de P, descends par-derrière jusqu’à F, le bas de la grande branche"],["de F, remonte vers P par-devant","de P, reviens à N par-derrière et noue à l’intérieur"]];
+const PIN={tab:"7. Aiguille de pin",src:"",
+ steps:[
+  {t:"Le tracé",x:`<p>L’aiguille de pin se brode sur la pièce du cou, à travers les bretelles. Trace-la à la craie d’après les cotes : une ligne horizontale à 2,3 cm du haut, deux petites branches de 1 cm, et une grande branche qui monte en pointe et redescend en coupant la ligne.</p><p>Le fil est plus clair que le tissu : vert, brun clair ou gris.</p>`,
+   m:["Pièce : 9,5 × 9,5 sur le dessin","Ligne : à 2,3 du haut, de 1,5 à 8 du bord gauche","Du nœud au croisement : 4,5","Petites branches : 1 de haut"],cam:[0,.05,24,4.75,-4.5]},
+  {t:"Les sept points du dessin",x:`<p>Ce n’est pas un point de couture répété : ce sont de longs traits de fil, tendus d’un point du tracé à un autre. Tout part du nœud N et tout y revient.</p><p>Chaque trait de devant est suivi d’un trait derrière. L’aiguille sort devant, pique au bout du trait, passe derrière, puis ressort.</p>`,
+   m:["N : le nœud, départ et arrivée","H et B : bouts des petites branches","G et D : bouts de la ligne","P : la pointe · F : le bas de la grande branche"],cam:[0,.05,20,4.75,-2.6]},
+  ...PINSTEP.map((q,k)=>({t:`Passages ${2*k+1} et ${2*k+2}`,x:`<p><b>${2*k+1}, devant.</b> L’aiguille sort ${k===5?"en F":"en N"} : ${q[0]}. Pique au bout du trait et tire le fil jusqu’à ce qu’il soit tendu à plat.</p><p><b>${2*k+2}, derrière.</b> Sous le tissu, ${q[1]}. Ce trait est dessiné en pointillé : il ne se voit que sur l’envers.</p>`,
+   m:["Trait plein : fil devant","Pointillé : fil derrière, vu par transparence"],cam:[0,.3,17,4.75,-2.4],dur:11000})),
+  {t:"Le résultat, devant et derrière",x:`<p>Devant, six traits. Derrière, six traits aussi : le dessin doit être aussi net au dos, en miroir. Appuie sur « Voir l’envers » pour comparer.</p>`,
+   todo:["Vérifie que chaque trait est tendu sans froncer le tissu.","Le nœud de fin se cache à l’intérieur, en N."],cam:[0,.05,20,4.75,-2.6]}],
+ build(){const g=new THREE.Group();root.add(g);this.g=g;const m=panel(9.5,9.5,"K","Pièce du cou, avec les deux bretelles à l’intérieur",{t:4*T,same:true});m.position.set(4.75,-4.75,0);g.add(m);
+   [-1,1].forEach(s=>{const st=panel(14,4,"S","Bretelles (les deux, superposées dans la pièce du cou)",{t:2.5*T,same:true});st.position.set(4.75+s*11.7,-2,0);g.add(st);});
+   this.lines=["NU","ND","LR","NP","PE"].map(q=>{const A=PINE[q[0]],B=PINE[q[1]];return chalk(g,A[0],-A[1],B[0],-B[1],0,{one:false});});this.lines.forEach(l=>l.children.forEach(c=>c.position.z=Math.sign(c.position.z)*(2*T+.004)));
+   const z=2*T+.03;this.z=z;this.segs=[];this.dash=[];const gm=new THREE.MeshBasicMaterial({color:0xdff3a8});
+   PINEORD.forEach(([a,b,front],k)=>{const A=PINE[a],B=PINE[b],L=Math.hypot(B[0]-A[0],B[1]-A[1]),P=new THREE.Group();P.position.set(A[0],-A[1],front?z:-z);P.rotation.z=-Math.atan2(B[1]-A[1],B[0]-A[0]);
+     const mm=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.03),pineM);mm.position.x=L/2;mm.userData.info=`Aiguille de pin, passage ${k+1} sur 12 (${front?"devant":"derrière"})`;P.add(mm);g.add(P);this.segs.push(P);
+     if(!front){const D=new THREE.Group();D.position.set(A[0],-A[1],z);D.rotation.z=P.rotation.z;const n=Math.max(2,Math.round(L/.32));for(let i=0;i<n;i++){const d=new THREE.Mesh(new THREE.BoxGeometry(L/n*.5,.07,.02),gm);d.position.set((i+.5)*L/n,-.14,0);d.userData.info="Fil qui passe derrière le tissu (passage "+(k+1)+")";D.add(d);}g.add(D);this.dash[k]=D;}});
+   this.nd=mkNeedle();this.nd.scale.set(2.2,1,2.2);g.add(this.nd);this.live=new THREE.Mesh(new THREE.BoxGeometry(1,.05,.05),pineM);g.add(this.live);
+   const rg=(c)=>{const r=new THREE.Mesh(new THREE.TorusGeometry(.22,.035,8,28),new THREE.MeshBasicMaterial({color:c}));g.add(r);return r;};this.rOut=rg(0x39b36b);this.rIn=rg(0xe0503a);},
+ pose(s,p){const z=this.z,PT=q=>V(PINE[q][0],-PINE[q][1],z);
+   this.lines.forEach(l=>showLine(l,s===0?ease(p):1));
+   const set=(k,q)=>{const P=this.segs[k];P.visible=q>0;P.scale.x=Math.max(.001,q);const D=this.dash[k];if(D)D.children.forEach((d,i)=>d.visible=view.back?false:q*D.children.length>i+.5);};
+   const K=s-2;for(let k=0;k<12;k++)set(k,K>=6||k<2*K?1:0);
+   const g=$("#gatha");this.nd.visible=this.live.visible=this.rOut.visible=this.rIn.visible=false;g.hidden=true;
+   if(K<0||K>5)return;
+   const [a,b]=PINEORD[2*K],c=PINEORD[2*K+1][1],A=PT(a),B=PT(b),C=PT(c),L=A.distanceTo(B),u=B.clone().sub(A).normalize(),up=V(0,0,1);
+   const e1=ease(seg(p,.03,.2)),e2=ease(seg(p,.2,.5)),e3=ease(seg(p,.5,.7)),e4=seg(p,.74,1);
+   this.rOut.position.copy(A);this.rIn.position.copy(B);this.rOut.visible=!view.back&&p<.72;this.rIn.visible=!view.back&&p>.18&&p<.72;if(p>=.74&&!view.back){this.rOut.position.copy(C);this.rOut.visible=K<5;}
+   let tip,dir;
+   if(p<.2){dir=up.clone();tip=A.clone().addScaledVector(up,-.3+3.4*e1);}
+   else if(p<.5){dir=slerpDir(up,u.clone().multiplyScalar(.75).add(V(0,0,-.66)).normalize(),e2);tip=A.clone().addScaledVector(up,3.1).lerp(B.clone().addScaledVector(up,.12),e2);}
+   else{dir=u.clone().multiplyScalar(.75).add(V(0,0,-.66)).normalize();tip=B.clone().addScaledVector(up,.12).addScaledVector(dir,3.6*e3);}
+   aim(this.nd,tip,dir);this.nd.visible=!view.back&&p>.03&&p<.7;
+   const eye=tip.clone().addScaledVector(dir,-NL),tight=seg(p,.62,.72);
+   if(p<.72){set(2*K,tight>=1?1:0);if(p>.03&&tight<1&&eye.z>=z-.01){const d=eye.clone().sub(A),len=Math.max(.01,d.length());this.live.visible=!view.back;this.live.position.copy(A).addScaledVector(d,.5);this.live.quaternion.setFromUnitVectors(V(1,0,0),d.normalize());this.live.scale.set(len,1,1);}
+     else if(p>=.5&&tight<1){const P=this.segs[2*K];P.visible=true;P.scale.x=1;}}
+   else set(2*K,1);
+   set(2*K+1,e4);
+   g.hidden=false;g.textContent=p<.74?`Passage ${2*K+1} sur 12 · devant · de ${PINNAME[a]} à ${PINNAME[b]}`:`Passage ${2*K+2} sur 12 · derrière · de ${PINNAME[b]} à ${PINNAME[c]}`;},
+ ann(s){const g=this.g,z=.4,Y=y=>-y;
+   if(s===0){dim(g,[0,.9,z],[9.5,.9,z],"9,5",[0,.9,0]);dim(g,[10.4,0,z],[10.4,Y(2.3),z],"2,3",[1.1,0,0]);dim(g,[0,Y(4.2),z],[1.5,Y(4.2),z],"1,5",[0,-.9,0]);dim(g,[1.5,Y(4.2),z],[2.5,Y(4.2),z],"1",[0,-.9,0]);
+     dim(g,[2.5,Y(5.4),z],[7,Y(5.4),z],"4,5",[0,-.9,0]);dim(g,[7,Y(4.2),z],[8,Y(4.2),z],"1",[0,-.9,0]);dim(g,[8,Y(4.2),z],[9.5,Y(4.2),z],"1,5",[0,-.9,0]);
+     dim(g,[3.7,Y(1.3),z],[3.7,Y(2.3),z],"1",[.9,0,0]);dim(g,[3.7,Y(2.3),z],[3.7,Y(3.3),z],"1",[.9,0,0]);dim(g,[6,Y(.3),z],[7,Y(.3),z],"1",[0,.9,0]);}
+   else{[["N",2.15,2.85],["H",3.2,.85],["B",3.2,3.8],["G",1.05,2.3],["D",8.5,2.3],["P",6,.45],["F",8.05,3.75]].forEach(([t,x,y])=>name(g,[x,Y(y),z],t,true));
+     if(s>=2&&s<=7){const q=PINEORD[2*(s-2)];note(g,[4.75,Y(5.6),z],"anneau vert : l’aiguille sort · anneau rouge : elle pique");}}}
+};
+
+// ---------- les points : mains, aiguille, fil qui se tend, tissu plié sur le doigt ----------
+const NL=3, needleM=plain(0xe6eaef,{metalness:.35,roughness:.3});
+function mkNeedle(){const g=new THREE.Group();
+  const tip=new THREE.Mesh(new THREE.ConeGeometry(.03,.45,12),needleM);tip.rotation.x=Math.PI;tip.position.y=.225;
+  const sh=new THREE.Mesh(new THREE.CylinderGeometry(.03,.03,NL-.7,12),needleM);sh.position.y=.45+(NL-.7)/2;
+  const eye=new THREE.Mesh(new THREE.BoxGeometry(.07,.25,.03),needleM);eye.position.y=NL-.125;
+  const hole=new THREE.Mesh(new THREE.BoxGeometry(.022,.13,.034),plain(0x30363f));hole.position.y=NL-.12;
+  g.add(tip,sh,eye,hole);g.children.forEach(c=>c.userData.info="Aiguille de 3 cm. Le fil passe dans le chas.");return g;}
+function aim(nd,tip,dir){nd.position.copy(tip);nd.quaternion.setFromUnitVectors(V(0,-1,0),dir);}
+const skinM=plain(0xb07a5e,{roughness:1}),nailM=plain(0xd2ab98,{roughness:.6});
+const skinT=plain(0xb07a5e,{roughness:1,transparent:true,opacity:.5,depthWrite:false});
+function mkFinger(len,r,info,m){m=m||skinM;const g=new THREE.Group();
+  const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r*1.1,len,18,1,true),m);c.position.y=-len/2;
+  const s=new THREE.Mesh(new THREE.SphereGeometry(r,18,12),m);const e=new THREE.Mesh(new THREE.SphereGeometry(r*1.1,18,12),m);e.position.y=-len;g.add(e);
+  const n=new THREE.Mesh(new THREE.SphereGeometry(1,14,10),nailM);n.scale.set(r*.6,r*.75,r*.2);n.position.set(0,-r*.35,r*.86);
+  g.add(c,s,n);g.children.forEach(m=>m.userData.info=info);return g;}
+function placeFinger(g,tip,d,up){const Y=d.clone().normalize(),Z=up.clone().addScaledVector(Y,-up.dot(Y)).normalize(),X=Y.clone().cross(Z);
+  g.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X,Y,Z));g.position.copy(tip);}
+function tube(pts,m,r){const q=[pts[0]];for(let i=1;i<pts.length;i++)if(pts[i].distanceTo(q[q.length-1])>1e-3)q.push(pts[i]);
+  if(q.length<2)return null;const c=new THREE.CatmullRomCurve3(q,false,"catmullrom",0);
+  return new THREE.Mesh(new THREE.TubeGeometry(c,Math.max(6,q.length*3),r||.015,6,false),m);}
+function sag(P,Q,e,dir){const c=P.distanceTo(Q),h=Math.sqrt(Math.max(0,.375*c*e)),M=P.clone().add(Q).multiplyScalar(.5),C=M.clone().addScaledVector(dir,2*h),out=[];
+  for(let k=0;k<=18;k++){const t=k/18;out.push(P.clone().multiplyScalar((1-t)*(1-t)).addScaledVector(C,2*t*(1-t)).addScaledVector(Q,t*t));}return out;}
+function loop(P,Q,e,dir){if(e<.03)return[P.clone(),Q.clone()];const M=P.clone().add(Q).multiplyScalar(.5),sd=Q.clone().sub(P).normalize(),w=e*.15;
+  const c=new THREE.CatmullRomCurve3([P,M.clone().addScaledVector(sd,-w).addScaledVector(dir,e*.24),M.clone().addScaledVector(dir,e*.46),M.clone().addScaledVector(sd,w).addScaledVector(dir,e*.24),Q],false,"centripetal");
+  return c.getPoints(22);}
+const slerpDir=(a,b,q)=>{const qa=new THREE.Quaternion().setFromUnitVectors(V(0,-1,0),a),qb=new THREE.Quaternion().setFromUnitVectors(V(0,-1,0),b);return V(0,-1,0).applyQuaternion(qa.slerp(qb,q));};
+const SAGDIR=V(.15,-.9,.4).normalize(), ghostM=new THREE.MeshBasicMaterial({color:0xffd27a,transparent:true,opacity:.75,depthTest:false});
+const threadO=plain(0xe9862f,{roughness:.5});
+
+const POINTS={tab:"8. Les points",src:"",
+ steps:[
+  {t:"Le point de rakusu",x:`<p>Le point de presque toutes les coutures visibles. C’est un petit point arrière, un pas en arrière puis deux en avant : devant, de courts points séparés ; derrière, des traits plus longs qui se chevauchent. À chaque point, une récitation.</p><p>La main gauche tend le tissu, le pouce posé juste devant le point. Un doigt glissé dessous fait bomber le tissu : l’aiguille, presque à plat, entre et ressort d’un seul geste.</p><p>La petite fenêtre montre <strong>le dessous</strong> en même temps : l’aiguille y passe sous les deux épaisseurs, puis le fil s’y couche.</p>`,
+   todo:["Le fil sort devant, sur la ligne. Le pouce gauche avance et tend le tissu.","Pique 1,5 mm en arrière du fil (à droite), aiguille presque couchée, pointe vers la gauche.","Pousse : l’aiguille passe sous les deux tissus et la pointe ressort 4 mm après la sortie précédente, devant le pouce.","Reprends l’aiguille par la pointe, tire-la, puis tire le fil jusqu’à ce que la boucle disparaisse, sans froncer."],
+   m:["Point visible : 1,5 mm · un point tous les 4 mm","Dessous : traits de 5,5 mm qui se chevauchent","L’aiguille entre et sort en un seul geste","Droitier : de droite à gauche","Aiguille de 3 cm, à l’échelle"],cam:[0,-.62,11,-.3,1],dur:30000},
+  {t:"Le point invisible",x:`<p>Pour fixer un bord plié sans que le fil se voie : le cadre arrière sur la soie, les côtés de la pièce du cou, le bout des bretelles.</p><p>Ici le fil est orange pour qu’on le suive, et son trajet caché est dessiné en clair. En vrai, il est de la couleur du tissu.</p><p>Regarde la fenêtre du dessous : à chaque point, l’aiguille traverse le tissu du dessous sur 1 à 2 mm. Il y reste une rangée de tout petits points réguliers.</p>`,
+   todo:["Le nœud est caché dans le pli. Le fil sort au ras du pli.","Pique juste en face de la sortie : d’abord dans le tissu du dessous, puis dans le pli.","Dans le tissu du dessous, prends 1 à 2 mm et ressors. Dans le pli, glisse l’aiguille sur 5 mm à l’intérieur.","Tire le fil : il ne reste qu’un minuscule point entre le pli et le tissu."],
+   m:["Avance : environ 5 mm","Le fil voyage à l’abri dans le pli","Dessous : un petit point de 1 à 2 mm tous les 6 à 7 mm"],cam:[0,-.62,10.5,-.3,1],dur:26000},
+  {t:"Le point de bâti",x:`<p>Un point provisoire, long et simple, en fil de couleur vive. Il tient les couches en place avant la vraie couture, puis on le retire.</p>`,
+   todo:["Le fil sort devant, sur la ligne.","Pique 8 mm plus loin, vers la gauche.","Pousse l’aiguille et ressors 8 mm plus loin.","Tire le fil sans serrer. Laisse une queue de fil à chaque bout."],
+   m:["Points de 6 à 10 mm","Fil de couleur contrastée","À retirer une fois la couture faite"],cam:[0,-.62,12,-.3,1],dur:17000}],
+ build(s){const o={};this.o=o;const t=.05,D={sc:[],pull:V(-.62,.62,.48).normalize(),L0:4};o.D=D;o.cloth=null;
+   if(s===1){const base=panel(13,4,"lin","Tissu du dessous (par exemple la soie du dos)",{t,same:true});base.position.z=-t/2;root.add(base);
+     [[t/2,"Bord plié : épaisseur du dessous"],[1.5*t,"Bord plié : épaisseur du dessus (par exemple le cadre)"]].forEach(([z,inf])=>{const m=panel(13,2,"E",inf,{t,same:true});m.position.set(0,1,z);root.add(m);});
+     const f=new THREE.Mesh(new THREE.CylinderGeometry(t,t,13,14),mat("E"));f.rotation.z=Math.PI/2;f.position.set(0,0,t);f.userData.info="Le pli : le fil y voyage à l’abri";root.add(f);
+     D.a0=V(2.6,.0,t+.04);D.mat=threadO;D.th=t;D.fam="lin";
+     for(let i=0;i<8;i++){const inF=i%2===1,x=2.6-(i>>1)*.65-(inF?.15:0);D.sc.push(inF?{B:V(x,0,t+.04),A:V(x-.5,0,t+.04),hid:true,bump:0,h:-.04}:{B:V(x,-.04,0),A:V(x-.15,-.04,0),bump:.5,h:-.075});}
+     o.bump=new THREE.Mesh(new THREE.SphereGeometry(1,20,12),mat("lin"));o.bump.userData.info="Le tissu se soulève sur l’aiguille";root.add(o.bump);}
+   else{ // tissu déformable : deux épaisseurs + trait de craie, qui suivent le même relief
+     const mk=(fam,z,info,h,mt)=>{const g=new THREE.PlaneGeometry(13,h,156,h>1?44:1),uv=g.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*13,uv.getY(i)*h);
+       const m=new THREE.Mesh(g,mt||mat(fam));m.userData.info=info;m.userData.z0=z;m.userData.base=g.attributes.position.array.slice();root.add(m);return m;};
+     o.cloth=[mk("A",t,"Tissu du dessus",5.5),mk("B",-t,"Tissu du dessous",5.5),mk("A",t+.006,"Trait de craie",.05,new THREE.MeshBasicMaterial({color:0xf7f5ea}))];
+     D.th=2*t;D.fam="A";
+     if(s===0){D.a0=V(2.6,.02,t);D.mat=threadM;for(let i=0;i<8;i++){const x=2.6-i*.4;D.sc.push({B:V(x+.15,-.03,t),A:V(x-.4,.02,t),bump:1,h:-.115});}}
+     else{D.a0=V(3.2,0,t);D.mat=threadB;D.L0=4.6;for(let i=0;i<4;i++){const x=3.2-i*1.6;D.sc.push({B:V(x-.8,0,t),A:V(x-1.6,0,t),bump:1,h:-.115});}}}
+   const off=V(0,0,.014);D.sc.forEach((c,i)=>{const last=i?D.sc[i-1].A:D.a0,g=new THREE.Group(),bk=new THREE.Group();
+     c.len=last.distanceTo(c.B)+D.th+c.B.distanceTo(c.A);c.mid=c.B.clone().add(c.A).multiplyScalar(.5);c.sig=c.B.distanceTo(c.A)*.66;
+     const fr=tube([last.clone().add(off),c.B.clone().add(off)],D.mat,.02);if(fr){fr.userData.info="Fil à l’endroit";g.add(fr);}
+     if(c.hid){const gh=tube([c.B.clone(),c.A.clone()],ghostM,.01);gh.renderOrder=15;gh.userData.info="Trajet caché du fil, dans le pli ou dans l’épaisseur";bk.add(gh);}
+     else{const zb=V(0,0,-D.th-.014);[[c.B.clone().add(off),c.B.clone().add(zb)],[c.B.clone().add(zb),c.A.clone().add(zb)],[c.A.clone().add(zb),c.A.clone().add(off)]].forEach(p=>{const m=tube(p,D.mat);m.userData.info="Fil à l’envers";bk.add(m);});}
+     root.add(g,bk);c.front=g;c.back=bk;});
+   o.live=new THREE.Group();root.add(o.live);view.px=null;o.nd=mkNeedle();root.add(o.nd);
+   o.hold=mkFinger(7,.62,"Pouce gauche : il tend le tissu juste devant le point");o.th=mkFinger(4.5,.58,"Pouce droit : il tient l’aiguille",skinT);o.ix=mkFinger(4.5,.5,"Index droit",skinT);o.th.renderOrder=o.ix.renderOrder=12;o.un=mkFinger(7,.5,"Doigt de la main gauche glissé sous le tissu : il le fait bomber",skinT);o.un.renderOrder=12;root.add(o.un);root.add(o.hold,o.th,o.ix);},
+ pose(s,p){const o=this.o,D=o.D,n=D.sc.length,done=p>=1,f=Math.min(p*n,n-1e-6),i=Math.floor(f),u=f-i,c=D.sc[i],off=V(0,0,.014);
+   const last0=i?D.sc[i-1].A:D.a0,B=c.B,A=c.A,sd=A.clone().sub(B).normalize(),H=V(0,0,c.h);
+   const endTip=k=>{const cc=D.sc[k];return cc.A.clone().addScaledVector(D.pull,D.L0-cc.len+NL);};
+   const tip0=i?endTip(i-1):D.a0.clone().addScaledVector(D.pull,D.L0*.85+NL),tip1=endTip(i);
+   const dEn=sd.clone().multiplyScalar(Math.cos(.28)).add(V(0,0,-Math.sin(.28)));
+   // relief du tissu : il bombe sur le doigt glissé dessous
+   const HR=o.cloth?.3*c.bump:0,bq=done?0:u<.1?0:u<.26?ease((u-.1)/.16):u<.55?1:u<.7?1-ease((u-.55)/.15):0;
+   const Rf=(x,y)=>{const d=Math.max(0,Math.abs(y)-1);return o.cloth?-.07*d*d+HR*bq*Math.exp(-(((x-c.mid.x)/c.sig)**4)-(y*y)/1.6):0;};
+   const lift=P=>V(P.x,P.y,P.z+Rf(P.x,P.y));
+   if(o.cloth)o.cloth.forEach(m=>{const pa=m.geometry.attributes.position,b=m.userData.base;for(let k=0;k<pa.count;k++)pa.setZ(k,m.userData.z0+Rf(b[3*k],b[3*k+1]));pa.needsUpdate=true;if(m.material.isMeshStandardMaterial)m.geometry.computeVertexNormals();});
+   const Bl=lift(B),Al=lift(A),out=A.clone().add(H).addScaledVector(D.pull,NL+.2);
+   let tip,dir,bump=0,ph,grip;const gR=NL-.55,gF=.85;
+   if(u<.26){const q=ease(u/.26);tip=tip0.clone().lerp(Bl,q);tip.z+=Math.sin(Math.PI*q)*.5;dir=slerpDir(D.pull,dEn,q);ph=u<.1?0:1;grip=lerp(gF,gR,ease(seg(u,0,.12)));}
+   else if(u<.4){const q=ease((u-.26)/.14);tip=Bl.clone().lerp(Al,q).addScaledVector(H,q);dir=slerpDir(dEn,sd,q);bump=q;ph=2;grip=gR;}
+   else if(u<.6){const q=ease((u-.4)/.2),sl=q*(NL+.2);dir=slerpDir(sd,D.pull,ease(seg(sl,.7,2.3)));tip=lift(A).add(H).addScaledVector(dir,sl);bump=1-seg(q,.75,1);ph=3;grip=lerp(gR,gF,ease(seg(u,.42,.5)));}
+   else if(u<.92){const q=ease((u-.6)/.32);tip=out.clone().lerp(tip1,q);dir=D.pull.clone();ph=3;grip=gF;}
+   else{tip=tip1.clone();dir=D.pull.clone();ph=0;grip=gF;}
+   const E=tip.clone().addScaledVector(dir,-NL),pB=u>=.4&&E.clone().sub(B).dot(sd)>0,pA=u>=.6||(u>=.4&&E.clone().sub(A).dot(sd)>0);
+   aim(o.nd,tip,dir);o.nd.visible=!done;
+   if(o.bump){o.bump.visible=!done&&c.bump>0&&bump>.01;if(o.bump.visible){o.bump.position.copy(c.mid);o.bump.rotation.z=Math.atan2(sd.y,sd.x);o.bump.scale.set(B.distanceTo(A)/2+.07,.2,.085*c.bump*bump);}}
+   D.sc.forEach((cc,k)=>{cc.front.visible=done||k<i;cc.back.visible=done||k<i||(k===i&&pA);const z=Rf(cc.mid.x+.25,0);cc.front.position.z=z;cc.back.position.z=z;});
+   // mains
+   const showH=view.hands&&!done;[o.hold,o.th,o.ix,o.un].forEach(g=>g.visible=showH);
+   if(showH){const hx=lerp(last0.x,A.x,ease(seg(u,0,.14)))-1.75,zs=(s===1?.1:.05)+Rf(hx,.3);
+     placeFinger(o.hold,V(hx,.32,zs+.5),V(1,.22,-.1),V(0,0,1));
+     view.px=view.px==null?c.mid.x:view.px+(c.mid.x-view.px)*.07;o.un.visible=showH&&!!o.cloth;if(o.un.visible)placeFinger(o.un,V(c.mid.x-.15,-.1,Rf(c.mid.x,0)-.05-.72),V(1,.1,0),V(0,0,-1));
+     const hop=Math.sin(Math.PI*seg(u,.42,.5))*.5+Math.sin(Math.PI*seg(u,0,.12))*.5;
+     const P=tip.clone().addScaledVector(dir,-grip),up=V(0,0,1).addScaledVector(dir,-dir.z).normalize();
+     placeFinger(o.th,P.clone().addScaledVector(up,.5+hop),V(-.92,.4,0),up);
+     const clear=P.z-1.05-(s===1?.1:.05);o.ix.visible=clear>0;if(o.ix.visible)placeFinger(o.ix,P.clone().addScaledVector(up,-.47-hop*.6),V(-.96,.22,.05),up.clone().negate());}
+   // fil vivant : boucle qui se résorbe à mesure qu'on tire
+   while(o.live.children.length){const m=o.live.children.pop();m.geometry.dispose();}
+   const add=pts=>{const m=tube(pts,D.mat);if(m){m.userData.info="Fil";o.live.add(m);}};
+   const last=lift(last0).add(off);
+   if(!done){const Bo=Bl.clone().add(off),Ao=Al.clone().add(off);
+     if(!pB)add(sag(last,E,Math.max(0,D.L0-last.distanceTo(E)),SAGDIR));
+     else if(!pA){add(loop(last,Bo,Math.max(0,D.L0-last.distanceTo(B)-B.distanceTo(E)),SAGDIR));
+       if(!c.hid){const zb=V(0,0,-D.th-.014),q=Math.min(1,Math.max(0,E.clone().sub(B).dot(sd)/B.distanceTo(A))),b0=Bl.clone().add(zb),m=tube([Bo,b0],D.mat),m2=q>.03?tube([b0,b0.clone().lerp(Al.clone().add(zb),q)],D.mat):null;[m,m2].forEach(x=>{if(x){x.userData.info="Fil à l’envers";x.userData.bk=1;o.live.add(x);}});}}
+     else{add(loop(last,Bo,Math.max(0,D.L0-c.len-A.distanceTo(E)),SAGDIR));add([Ao,E]);}}
+   else{const e=D.sc[n-1].A.clone().add(off);add(sag(e,e.clone().add(V(-1.3,.5,0)),.25,V(0,-1,.2).normalize()));}
+   view.ph=[o.hold,o.th,o.ix,o.un,...(c.hid?[o.nd]:[]),...o.live.children.filter(m=>!m.userData.bk),...D.sc.filter(cc=>cc.hid).map(cc=>cc.back)];
+   if(!drag&&!camS.goal&&!done){const tx=A.x-.6;camS.tx+=(tx-camS.tx)*.04;}
+   setGatha(s===0?(done?n:ph===0&&u>.5||u>=.75?i+1:i):-1);
+   [...$("#todo").children].forEach((l,k)=>l.style.fontWeight=!done&&k===ph?"600":"");
+   if(!done)dirty=true;},
+ ann(s){const z=.12;
+   if(s===0){dim(root,[2.6,.5,z],[2.2,.5,z],"4 mm",[0,.9,0]);dim(root,[2.6,-.45,z],[2.75,-.45,z],"1,5 mm",[0,-.9,0]);}
+   if(s===1){dim(root,[2.45,-.45,z],[1.95,-.45,z],"5 mm",[0,-.9,0]);name(root,[-2.2,1.2,.2],"bord plié",1);name(root,[-2.2,-1.2,.1],"tissu du dessous",1);}
+   if(s===2)dim(root,[3.2,.5,z],[2.4,.5,z],"8 mm",[0,.9,0]);}
+};
+const GATHA=["Namu kie butsu","Namu kie hō","Namu kie sō"];
+function setGatha(n){const g=$("#gatha");if(mode===PIN)return;if(n<=0){g.hidden=true;return;}g.hidden=false;g.textContent=GATHA[(n-1)%3]+" · "+n;}
+
+// ---------- navigation ----------
+const MODES=[ENSEMBLE,COUPE,DIGUE,CINQ,CADRE,CARRES,BRET,PIN,POINTS];
+let mode=null,step=0,prog=1,lastT=0,dur=2800,paused=false;
+const cut=new THREE.Plane(V(-1,0,0),0);
+function setClip(on){root.scale.z=on?8:1;}
+function clearScene(){while(root.children.length)root.remove(root.children[0]);reg.length=0;clearAnn();$("#info").hidden=true;}
+function goCam(c,flip){camS.goal={th:c[0]+(flip?Math.PI:0),ph:c[1],r:c[2]*(cam.aspect<1.1?1.35:1),tx:c[3],ty:c[4]};}
+$("#tabs").innerHTML=MODES.map((m,i)=>`<button role="tab" data-i="${i}" aria-selected="false">${m.tab}</button>`).join("");
+$("#tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>setMode(+b.dataset.i));
+function setMode(i){mode=MODES[i];$("#tabs").querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-selected",k===i));
+  $("#src").hidden=true;$("#b-cut").hidden=!mode.cut;$("#l-hands").hidden=$("#l-under").hidden=mode!==POINTS;$("#l-exp").hidden=!mode.explode;goStep(0,true);}
+function build(){clearScene();mode.build(step);}
+function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(force||mode===POINTS)build();
+  const st=mode.steps[step];$("#num").textContent=`${mode.tab} · étape ${step+1} sur ${mode.steps.length}`;$("#title").textContent=st.t;$("#text").innerHTML=st.x;
+  $("#measure").hidden=!st.m;$("#measure").innerHTML=(st.m||[]).map(l=>`<span>${l}</span>`).join("");
+  const td=$("#todo");td.hidden=!st.todo;td.innerHTML=(st.todo||[]).map(h=>`<li>${h}</li>`).join("");
+  $("#tbl").hidden=!st.table;$("#tbl").innerHTML=st.table?TABLE:"";
+  $("#dots").innerHTML=mode.steps.map((s,k)=>`<button aria-label="Étape ${k+1} : ${s.t}" ${k===step?'aria-current="true"':""} data-k="${k}">${k+1}</button>`).join("");
+  $("#dots").querySelectorAll("button").forEach(b=>b.onclick=()=>goStep(+b.dataset.k));
+  const last=step===mode.steps.length-1,mi=MODES.indexOf(mode);$("#prev").disabled=step===0&&mi===0;$("#next").disabled=last&&mi===MODES.length-1;
+  $("#next").textContent=last&&mi<MODES.length-1?"Chapitre suivant":"Suivant";
+  view.cut=!!mode.cut&&step===mode.steps.length-1&&mode===DIGUE;$("#b-cut").setAttribute("aria-pressed",view.cut);setClip(view.cut);
+  view.back=false;$("#b-back").setAttribute("aria-pressed",false);
+  clearAnn();if(mode.ann)mode.ann(step);
+  goCam(st.cam);if(force){Object.assign(camS,camS.goal);camS.goal=null;}
+  $("#vprev").disabled=$("#prev").disabled;$("#vnext").disabled=$("#next").disabled;$("#vnext").textContent=$("#next").textContent+" ›";$("#vlab").textContent=`${step+1} / ${mode.steps.length} · ${st.t}`;
+  prog=reduce?1:0;dur=st.dur||(st.long?16000:6500);setPause(false);dirty=true;}
+$("#prev").onclick=()=>{if(step>0)goStep(step-1);else{const i=MODES.indexOf(mode);if(i>0){setMode(i-1);goStep(mode.steps.length-1);}}};
+$("#next").onclick=()=>{if(step<mode.steps.length-1)goStep(step+1);else{const i=MODES.indexOf(mode);if(i<MODES.length-1)setMode(i+1);}};
+$("#vprev").onclick=()=>$("#prev").click();$("#vnext").onclick=()=>$("#next").click();
+function setPause(v){paused=v;$("#b-pause").setAttribute("aria-pressed",v);$("#b-pause").textContent=v?"Reprendre":"Pause";}
+$("#b-pause").onclick=()=>setPause(!paused);
+$("#b-replay").onclick=()=>{prog=0;setPause(false);dirty=true;};
+$("#b-reset").onclick=()=>goCam(mode.steps[step].cam,view.back);
+$("#b-back").onclick=()=>{view.back=!view.back;$("#b-back").setAttribute("aria-pressed",view.back);goCam(mode.steps[step].cam,view.back);};
+$("#b-cut").onclick=()=>{view.cut=!view.cut;$("#b-cut").setAttribute("aria-pressed",view.cut);setClip(view.cut);goCam(view.cut?[1.2,.05,40,0,-.5]:mode.steps[step].cam);dirty=true;};
+{const el=$("#pip");let d=null;const put=()=>{const W=cv.clientWidth,H=cv.clientHeight;view.pr=Math.max(0,Math.min(W*.6,view.pr));view.pb=Math.max(0,Math.min(H*.6,view.pb));el.style.right=view.pr+"px";el.style.bottom=view.pb+"px";dirty=true;};
+  el.addEventListener("pointerdown",e=>{d={x:e.clientX,y:e.clientY,r:view.pr,b:view.pb};el.setPointerCapture(e.pointerId);e.stopPropagation();e.preventDefault();});
+  el.addEventListener("pointermove",e=>{if(!d)return;view.pr=d.r-(e.clientX-d.x);view.pb=d.b-(e.clientY-d.y);put();});
+  ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>d=null));addEventListener("resize",put);}
+$("#c-under").onchange=e=>{view.under=e.target.checked;dirty=true;};$("#c-hands").onchange=e=>{view.hands=e.target.checked;dirty=true;};$("#b-slow").onclick=()=>{view.slow=!view.slow;$("#b-slow").setAttribute("aria-pressed",view.slow);};
+$("#c-dims").onchange=e=>{view.dims=e.target.checked;dirty=true;};$("#c-names").onchange=e=>{view.names=e.target.checked;dirty=true;};
+$("#c-fam").onchange=e=>{famOn=e.target.checked;reg.forEach(paint);dirty=true;};
+$("#r-exp").oninput=e=>{view.exp=e.target.value/100;dirty=true;};
+document.addEventListener("keydown",e=>{if(e.target.closest("input,textarea"))return;if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click();});
+function frame(now){
+  const dt=Math.min(100,now-lastT);lastT=now;if(prog<1&&!paused){prog=Math.min(1,prog+dt/dur*(view.slow?.35:1));dirty=true;}
+  if(camS.goal){const g=camS.goal;let done=true;for(const k of["th","ph","r","tx","ty"]){const d=g[k]-camS[k];if(Math.abs(d)>.002*Math.max(1,Math.abs(g[k])*.05)){camS[k]+=d*.12;done=false;}else camS[k]=g[k];}if(done)camS.goal=null;dirty=true;}
+  if(dirty){try{mode.pose(step,prog);applyCam();layoutAnn();}catch(err){console.error(err);}const W=cv.clientWidth,Hh=cv.clientHeight,pip=mode===POINTS&&view.under;$("#pip").hidden=!pip;
+    R.setScissorTest(false);R.setViewport(0,0,W,Hh);R.setClearColor(0,0);R.render(scene,cam);
+    if(pip){const w=Math.round(W*.4),h=Math.round(Hh*.4),x=W-w-view.pr,y=view.pb,tx=view.px==null?camS.tx:view.px,vis=ann.map(o=>o.visible),hid=(view.ph||[]).filter(o=>o.visible);ann.forEach(o=>o.visible=false);hid.forEach(o=>o.visible=false);
+      cam2.aspect=w/h;cam2.updateProjectionMatrix();cam2.position.set(tx,-1.9,-3.6);cam2.up.set(0,1,0);cam2.lookAt(tx,0,0);
+      R.setScissorTest(true);R.setScissor(x,y,w,h);R.setViewport(x,y,w,h);R.setClearColor(0xd9dee6,1);R.render(scene,cam2);
+      R.setScissorTest(false);R.setViewport(0,0,W,Hh);R.setClearColor(0,0);ann.forEach((o,i)=>o.visible=vis[i]);hid.forEach(o=>o.visible=true);}
+    dirty=false;}
+  requestAnimationFrame(frame);}
+size();setMode(0);requestAnimationFrame(frame);
+})();
+</script>
+
+<footer class="sitefoot">
+  <span>© 2026 Thomas Léonard. Tous droits réservés. · Éditeur : DharmaGates</span>
+  <a href="mailto:dharmagates.contact@gmail.com">Écrire à l’éditeur</a>
+  <a href="../hannya-shingyo/mentions.html">Mentions légales et vie privée</a>
+  <span>3D : three.js r128, licence MIT</span>
+</footer>
+</body>
+</html>

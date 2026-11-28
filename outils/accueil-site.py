@@ -15,6 +15,7 @@ ICONS = {
   'sens': '<path class="s" d="M12 36 L38 25 L38 85 L12 96 Z"/><path class="s" d="M38 25 L64 36 L64 96 L38 85 Z"/><path class="s" d="M64 36 L90 25 L90 85 L64 96 Z"/><path class="s" d="M90 25 L110 33 L110 93 L90 85 Z"/><path class="h" d="M38 25 L64 36 L64 96 L38 85 Z"/><path class="h" d="M90 25 L110 33 L110 93 L90 85 Z"/><path class="d f" d="M19 42 L19 82 M25 39.5 L25 86 M31 37 L31 70 M45 37 L45 82 M51 39.5 L51 88 M57 42 L57 76 M71 42 L71 84 M77 39.5 L77 86 M83 37 L83 66 M96 36 L96 80 M103 39 L103 86"/><path class="a" d="M27 76 L35 72.6 L35 81.6 L27 85 Z"/>',  # livre de sutra en accordéon
   'textes': '<path class="s" d="M26 38 L102 38 Q107 62 102 86 L26 86 Z"/><path class="h" d="M26 38 L40 38 L40 86 L26 86 Z"/><path class="d f" d="M48 46 L48 78 M56 46 L56 70 M64 46 L64 78 M72 46 L72 64 M80 46 L80 78 M88 46 L88 72 M96 46 L96 78"/><path class="s" d="M102 36 Q112 36 112 45 L112 79 Q112 88 102 88 Q106 62 102 36 Z"/><path class="s" d="M19 30 Q11 30 11 37 L11 87 Q11 94 19 94 Q27 94 27 87 L27 37 Q27 30 19 30 Z"/><path class="d f" d="M15 36 L15 88 M23 36 L23 88"/><path class="a" d="M14 21 H24 Q26 21 26 23 V30 H12 V23 Q12 21 14 21 Z M12 94 H26 V101 Q26 103 24 103 H14 Q12 103 12 101 Z"/><path class="d" d="M27 62 Q36 66 34 76 Q32 86 40 92"/>',  # rouleau déroulé
   'reperes': '<path class="s brush" d="M79.5 24.3 L83.1 25.9 L86.5 28.0 L89.7 30.5 L92.6 33.3 L95.2 36.3 L97.6 39.7 L99.6 43.2 L101.2 47.0 L102.5 50.9 L103.4 54.9 L103.9 59.0 L104.0 63.2 L103.7 67.3 L102.9 71.4 L101.8 75.4 L100.3 79.3 L98.5 83.0 L96.3 86.6 L93.7 89.9 L90.8 92.9 L87.7 95.7 L84.3 98.1 L80.7 100.2 L76.9 102.0 L72.9 103.3 L68.9 104.3 L64.8 104.9 L60.6 105.0 L56.5 104.8 L52.4 104.2 L48.4 103.2 L44.5 101.8 L40.8 100.1 L37.3 98.0 L34.0 95.6 L30.9 92.9 L28.1 89.9 L25.7 86.7 L23.5 83.3 L21.8 79.7 L20.3 75.9 L19.2 72.1 L18.6 68.2 L18.2 64.2 L18.3 60.3 L18.7 56.4 L19.5 52.5 L20.7 48.8 L22.2 45.2 L24.0 41.8 L26.1 38.7 L28.5 35.7 L31.1 32.9 L33.9 30.3 L36.9 28.0 L40.1 26.0 L43.5 24.4 L47.1 23.0 L50.7 22.0 L54.4 21.3 L54.9 24.5 L51.4 25.1 L48.1 26.0 L44.8 27.3 L41.7 28.8 L38.8 30.7 L36.0 32.8 L33.4 35.2 L31.1 37.8 L29.2 40.7 L27.6 43.8 L26.3 47.0 L25.2 50.2 L24.5 53.6 L24.1 57.0 L24.0 60.4 L24.2 63.8 L24.7 67.1 L25.6 70.4 L26.7 73.5 L28.1 76.5 L29.8 79.4 L31.8 82.1 L34.0 84.6 L36.4 86.9 L39.0 88.9 L41.7 90.7 L44.6 92.2 L47.7 93.5 L50.8 94.4 L54.0 95.1 L57.2 95.5 L60.5 95.6 L63.7 95.3 L66.9 94.8 L70.1 94.0 L73.1 92.9 L76.1 91.5 L78.9 89.9 L81.6 88.0 L84.0 85.9 L86.3 83.6 L88.4 81.0 L90.2 78.3 L91.8 75.4 L93.1 72.4 L94.1 69.3 L94.9 66.0 L95.3 62.7 L95.5 59.4 L95.4 56.0 L94.9 52.7 L94.1 49.4 L93.1 46.1 L91.7 43.0 L90.1 39.9 L88.2 37.0 L86.0 34.3 L83.6 31.7 L80.9 29.3 L78.0 27.1 Z"/><path class="a" d="M86 92 h12 v12 h-12 Z"/>',  # ensō au pinceau, cachet
+  'rakusu': '<path class="s" d="M38 8 L46 8 L40 50 L32 50 Z"/><path class="s" d="M74 8 L82 8 L88 50 L80 50 Z"/><path class="s" d="M16 48 L104 48 L104 110 L16 110 Z"/><path class="h" d="M16 48 L104 48 L104 110 L16 110 Z M28 60 L28 98 L92 98 L92 60 Z" fill-rule="evenodd"/><path class="s" d="M28 60 L92 60 L92 98 L28 98 Z"/><path class="d f" d="M41 60 L41 98 M54 60 L54 98 M66 60 L66 98 M79 60 L79 98 M28 84 L41 84 M41 72 L54 72 M54 86 L66 86 M66 72 L79 72 M79 84 L92 84"/><path class="a" d="M24 56 H32 V64 H24 Z M88 56 H96 V64 H88 Z M24 94 H32 V102 H24 Z M88 94 H96 V102 H88 Z"/>',
 }
 
 # Motifs de hachures partagés par tous les dessins (un seul bloc par page)
@@ -37,10 +38,11 @@ FR = dict(
   cta='Apprendre à chanter le Sutra du cœur', tool='hannya-shingyo/fr/',
   g1='Pratiquer', g1d="Le corps, les gestes et la voix : ce qu'on fait au dojo.",
   g2='Comprendre le zen Sōtō', g2d="Le sens des textes que l'on chante, et d'où ils viennent.",
-  soon='Bientôt', ok='Disponible', roles_href='ceremonies/',
+  soon='Bientôt', ok='Disponible', roles_href='ceremonies/', rakusu_href='rakusu/',
   i_dojo=('Le dojo', "Entrer et saluer, zazen, kinhin, gasshō : les gestes expliqués simplement."),
   i_roles=('Les rôles au dojo', "Dōshi, kokyō, jisha, tenzo… qui fait quoi pendant zazen et la cérémonie, et ce qui varie d'un dojo à l'autre."),
   i_instr=('Les instruments', "Mokugyo, keisu, inkin, han, taiko… leur nom, leur rôle et leur son."),
+  i_rakusu=('Coudre le rakusu', "La coupe, les plis, les coutures et les points, montrés en 3D à l'échelle, étape par étape."),
   i_chant=('Chanter le Hannya Shingyō', "Écouter kanji par kanji, réciter avec les cloches ou au micro, mode dojo."),
   i_sens=('Le sens du Sutra du cœur', "Le texte ligne à ligne, ses mots clés et son histoire, avec les sources."),
   i_textes=('Les autres textes', "Sandōkai, Hōkyō zanmai, Fukanzazengi, les quatre grands vœux…"),
@@ -68,6 +70,7 @@ EN = dict(
   i_dojo=('The dojo', "Entering and bowing, zazen, kinhin, gasshō: the forms, simply explained."),
   i_roles=('Roles in the dojo', "Dōshi, kokyō, jisha, tenzo… who does what during zazen and the ceremony, and what varies from one dojo to another."),
   i_instr=('The instruments', "Mokugyo, keisu, inkin, han, taiko… their names, their role and their sound."),
+  i_rakusu=('Sewing the rakusu', "Cutting, folds, seams and stitches, shown in 3D to scale, step by step."),
   i_chant=('Chanting the Hannya Shingyō', "Listen kanji by kanji, recite with the bells or into the microphone, dojo mode."),
   i_sens=('The meaning of the Heart Sutra', "The text line by line, its key words and its history, with sources."),
   i_textes=('Other texts', "Sandōkai, Hōkyō zanmai, Fukanzazengi, the Four Great Vows…"),
@@ -155,6 +158,7 @@ def page(t):
 {item(t,'i_roles','roles',t.get('roles_href'))}
 {item(t,'i_instr','instr')}
 {item(t,'i_chant','chant',t['tool'])}
+{item(t,'i_rakusu','rakusu',t.get('rakusu_href'))}
       </ul>
     </section>
     <section class="gate" id="comprendre" aria-labelledby="g2">
