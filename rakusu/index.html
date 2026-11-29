@@ -499,7 +499,7 @@ const DV=[
     m:["Épaisseur affichée × 8"]}]}];
 const DCAM=[[0,.1,50,0,0],[0,.1,50,0,0],[.6,.3,42,-4,0],[.5,.4,50,0,3],[0,.45,26,0,0],[.75,.25,50,0,-2],[0,.1,46,0,-2],[1.2,.05,40,0,-.5]];
 DV.forEach(v=>v.steps.forEach((s,i)=>{const c=DCAM[i].slice();if(i<2||i===5||i===6)c[4]+=v.cy;if(i===2)c[4]+=v.cy/2;s.cam=c;}));
-const DIGUE={tab:"2. Une digue",src:"",cut:true,explode:true,v:0,get steps(){return DV[this.v].steps;},
+const DIGUE={tab:"2. Chaque bande",src:"",cut:true,explode:true,v:0,get steps(){return DV[this.v].steps;},
  build(){const c=DV[this.v],W=c.W,fT=c.top[0],fB=c.bot[0],h=W/2-.05,o={c};this.o=o;
    o.A=new THREE.Group();root.add(o.A);let m;
    m=panel(W,c.hT,fT,c.info[0]);m.position.y=c.hT/2;o.A.add(m);
@@ -538,7 +538,7 @@ const DIGUE={tab:"2. Une digue",src:"",cut:true,explode:true,v:0,get steps(){ret
    if(s===7){name(o.hem,[w+.35,-.5,0],c.nm[0],1);name(o.al,[w+.35,.5,0],c.nm[1],1);name(o.A,[w+.35,-1.25,.02],c.nm[2],1);}}
 };
 
-const CINQ={tab:"3. Cinq bandes",src:"",explode:true,
+const CINQ={tab:"3. Assembler les bandes",src:"",explode:true,
  steps:[
   {t:"Cinq bandes, digues horizontales faites",x:`<p>Avant ce chapitre, chaque bande a reçu sa digue horizontale, avec les plis et les deux coutures du chapitre 2 : C1 sur D1, B2 sur A2, A1 sur B1, B3 sur A3, C2 sur D2. La pièce du haut recouvre toujours celle du bas.</p><p>Les côtés, eux, sont encore <strong>à plat</strong> : aucun pli vertical n’est fait. C’est le travail de ce chapitre.</p><p>Les bandes n’ont pas la même largeur de coupe : 10,5 cm pour les trois du milieu, 8 cm pour les deux extérieures.</p>`,
    m:["Plus foncé = digue déjà cousue (ici, les digues horizontales)","Bandes 2, 3, 4 : 10,5 de large","Bandes 1 et 5 : 8 de large","Toutes : 18,5 de haut (16,5 + 2 de marges)"],cam:[0,.08,92,0,0]},
