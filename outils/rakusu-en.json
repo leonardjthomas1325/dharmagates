@@ -432,10 +432,6 @@
   "\"In section\""
  ],
  [
-  "`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : A1, l’ourlet de A1, la marge de B1, puis B1. Tous les bords coupés sont enfermés.</p><p>Pour les bandes 2 et 4, c’est l’inverse : la pièce longue (B2, B3) est en haut, porte l’ourlet et forme la digue sur A2 ou A3.</p>`",
-  "`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>For strips 2 and 4 it is the reverse: the long piece (B2, B3) is at the top, carries the hem and forms the dike over A2 or A3.</p>`"
- ],
- [
   "\"Épaisseur affichée × 8\"",
   "\"Thickness shown × 8\""
  ],
@@ -1458,5 +1454,277 @@
  [
   "\"Chapitre suivant\"",
   "\"Next chapter\""
+ ],
+ [
+  "\"Bande du centre\"",
+  "\"Centre strip\""
+ ],
+ [
+  "\"A1 : 9 × 10,5\"",
+  "\"A1: 9 × 10.5\""
+ ],
+ [
+  "\"B1 : 14 × 10,5\"",
+  "\"B1: 14 × 10.5\""
+ ],
+ [
+  "`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : A1, l’ourlet de A1, la marge de B1, puis B1. Tous les bords coupés sont enfermés.</p><p>Ici, la petite pièce (A1) est <strong>devant</strong>. Les quatre autres bandes se cousent avec les mêmes gestes, mais pas avec les mêmes pièces : choisis « Bandes 2 et 4 » ou « Bandes 1 et 5 » au-dessus de ce texte.</p>`",
+  "`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>Here the small piece (A1) is <strong>in front</strong>. The four other strips are sewn with the same movements, but not with the same pieces: choose “Strips 2 and 4” or “Strips 1 and 5” above this text.</p>`"
+ ],
+ [
+  "\"Bandes 2 et 4\"",
+  "\"Strips 2 and 4\""
+ ],
+ [
+  "\"B2 · 9,5 cm visibles + 1 cm de marge en haut\"",
+  "\"B2 · 9.5 cm visible + 1 cm allowance at the top\""
+ ],
+ [
+  "\"B2 · ces 2,5 cm deviennent la digue\"",
+  "\"B2 · these 2.5 cm become the dike\""
+ ],
+ [
+  "\"B2 · ourlet de 1 cm replié vers l’envers\"",
+  "\"B2 · 1 cm hem folded to the wrong side\""
+ ],
+ [
+  "\"A2 · 2,5 cm qui resteront cachés sous la digue\"",
+  "\"A2 · 2.5 cm that will stay hidden under the dike\""
+ ],
+ [
+  "\"A2 · 4,5 cm visibles + 1 cm de marge en bas\"",
+  "\"A2 · 4.5 cm visible + 1 cm allowance at the bottom\""
+ ],
+ [
+  "\"A2 · marge de 1 cm, enfermée sous la digue\"",
+  "\"A2 · 1 cm allowance, enclosed under the dike\""
+ ],
+ [
+  "\"ourlet de B2 · 1 cm\"",
+  "\"hem of B2 · 1 cm\""
+ ],
+ [
+  "\"marge de A2 · 1 cm\"",
+  "\"allowance of A2 · 1 cm\""
+ ],
+ [
+  "\"digue (B2) · 2,5 cm\"",
+  "\"dike (B2) · 2.5 cm\""
+ ],
+ [
+  "\"Les deux pièces des bandes 2 et 4\"",
+  "\"The two pieces of strips 2 and 4\""
+ ],
+ [
+  "`<p><strong>B2</strong>, la pièce longue, et <strong>A2</strong>, la pièce courte, endroit vers toi. Ici, c’est l’inverse du centre : la pièce <strong>longue</strong> va en haut et recouvre la courte.</p><p>La bande 4 se fait de la même façon, avec B3 et A3.</p>`",
+  "`<p><strong>B2</strong>, the long piece, and <strong>A2</strong>, the short piece, right side facing you. Here it is the reverse of the centre: the <strong>long</strong> piece goes at the top and covers the short one.</p><p>Strip 4 is made in the same way, with B3 and A3.</p>`"
+ ],
+ [
+  "\"B2 : 14 × 10,5\"",
+  "\"B2: 14 × 10.5\""
+ ],
+ [
+  "\"A2 : 9 × 10,5\"",
+  "\"A2: 9 × 10.5\""
+ ],
+ [
+  "\"Bande 4 : B3 sur A3, mêmes mesures\"",
+  "\"Strip 4: B3 on A3, same measurements\""
+ ],
+ [
+  "`<p>Sur B2 : une ligne à 1 cm du bas, une autre 2,5 cm plus haut. Il reste 10,5 cm au-dessus.</p><p>Sur A2 : une ligne à 1 cm du haut, une autre 2,5 cm plus bas. Il reste 5,5 cm en dessous.</p>`",
+  "`<p>On B2: a line 1 cm from the bottom, another 2.5 cm higher. 10.5 cm remain above.</p><p>On A2: a line 1 cm from the top, another 2.5 cm lower. 5.5 cm remain below.</p>`"
+ ],
+ [
+  "\"B2, depuis le bas : 1 · 2,5 · 10,5 = 14\"",
+  "\"B2, from the bottom: 1 · 2.5 · 10.5 = 14\""
+ ],
+ [
+  "\"A2, depuis le haut : 1 · 2,5 · 5,5 = 9\"",
+  "\"A2, from the top: 1 · 2.5 · 5.5 = 9\""
+ ],
+ [
+  "\"Rentrer 1 cm au bas de B2\"",
+  "\"Turn in 1 cm at the bottom of B2\""
+ ],
+ [
+  "`<p>Replie le centimètre du bas de B2 vers l’envers, sur la première ligne, et marque le pli au fer.</p>`",
+  "`<p>Fold the bottom centimetre of B2 to the wrong side, on the first line, and press the fold with the iron.</p>`"
+ ],
+ [
+  "\"Poser B2 sur A2, envers contre envers\"",
+  "\"Lay B2 on A2, wrong sides together\""
+ ],
+ [
+  "`<p>Retourne A2 et tourne-le tête en bas. Pose B2 dessus, endroit vers toi. Les deux envers se touchent.</p><p>La <strong>deuxième ligne de B2</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de A2</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p><p>A2 est plus court que B2 : il est entièrement caché derrière. Retourne l’ouvrage pour vérifier que les lignes tombent bien l’une sur l’autre.</p>`",
+  "`<p>Turn A2 over and upside down. Lay B2 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of B2</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of A2</strong> (1 cm from its edge). Pin through both lines.</p><p>A2 is shorter than B2: it is completely hidden behind it. Turn the work over to check that the lines fall on each other.</p>`"
+ ],
+ [
+  "\"A2 dépasse de 1 cm sous la ligne\"",
+  "\"A2 extends 1 cm below the line\""
+ ],
+ [
+  "\"A2 monte de 8 cm au-dessus de la ligne\"",
+  "\"A2 rises 8 cm above the line\""
+ ],
+ [
+  "\"Rabattre A2 vers le bas\"",
+  "\"Fold A2 down\""
+ ],
+ [
+  "`<p>Tire A2 par-derrière et rabats-le vers le bas : il prolonge B2, et son endroit redevient visible. Repasse devant et derrière.</p><p>La marge de 1 cm de A2 reste couchée vers le bas, enfermée entre la digue et A2.</p>`",
+  "`<p>Pull A2 from behind and fold it down: it continues B2, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of A2 stays lying downwards, enclosed between the dike and A2.</p>`"
+ ],
+ [
+  "\"Sous la couture : 2,5 cm de B2 + son ourlet\"",
+  "\"Under the seam: 2.5 cm of B2 + its hem\""
+ ],
+ [
+  "\"Derrière : marge de A2, puis A2\"",
+  "\"Behind: allowance of A2, then A2\""
+ ],
+ [
+  "`<p>Couds le bord plié de B2 sur A2, à 1 ou 2 mm du pli. La digue est faite : 2,5 cm du tissu de B2, tenus par deux lignes de points.</p><p>A2 a perdu 2,5 cm sous la digue : il en reste 4,5 visibles. La digue se trouve donc <strong>plus bas</strong> que sur la bande du centre.</p>`",
+  "`<p>Sew the folded edge of B2 onto A2, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the B2 fabric, held by two lines of stitches.</p><p>A2 has lost 2.5 cm under the dike: 4.5 remain visible. The dike therefore sits <strong>lower</strong> than on the centre strip.</p>`"
+ ],
+ [
+  "\"B2 visible : 9,5 · digue : 2,5 · A2 visible : 4,5\"",
+  "\"B2 visible: 9.5 · dike: 2.5 · A2 visible: 4.5\""
+ ],
+ [
+  "`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : B2, l’ourlet de B2, la marge de A2, puis A2. Tous les bords coupés sont enfermés.</p><p>Ici, la petite pièce (A2) est <strong>derrière</strong> : c’est la grande qui passe devant. Sur les bandes 1, 3 et 5, c’est la petite qui est devant.</p>`",
+  "`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: B2, the hem of B2, the allowance of A2, then A2. All the cut edges are enclosed.</p><p>Here the small piece (A2) is <strong>behind</strong>: the large one goes in front. On strips 1, 3 and 5, the small one is in front.</p>`"
+ ],
+ [
+  "\"Bandes 1 et 5\"",
+  "\"Strips 1 and 5\""
+ ],
+ [
+  "\"C1 · 4,5 cm visibles + 1 cm de marge en haut\"",
+  "\"C1 · 4.5 cm visible + 1 cm allowance at the top\""
+ ],
+ [
+  "\"C1 · ces 2,5 cm deviennent la digue\"",
+  "\"C1 · these 2.5 cm become the dike\""
+ ],
+ [
+  "\"C1 · ourlet de 1 cm replié vers l’envers\"",
+  "\"C1 · 1 cm hem folded to the wrong side\""
+ ],
+ [
+  "\"D1 · 2,5 cm qui resteront cachés sous la digue\"",
+  "\"D1 · 2.5 cm that will stay hidden under the dike\""
+ ],
+ [
+  "\"D1 · 9,5 cm visibles + 1 cm de marge en bas\"",
+  "\"D1 · 9.5 cm visible + 1 cm allowance at the bottom\""
+ ],
+ [
+  "\"D1 · marge de 1 cm, enfermée sous la digue\"",
+  "\"D1 · 1 cm allowance, enclosed under the dike\""
+ ],
+ [
+  "\"ourlet de C1 · 1 cm\"",
+  "\"hem of C1 · 1 cm\""
+ ],
+ [
+  "\"marge de D1 · 1 cm\"",
+  "\"allowance of D1 · 1 cm\""
+ ],
+ [
+  "\"digue (C1) · 2,5 cm\"",
+  "\"dike (C1) · 2.5 cm\""
+ ],
+ [
+  "\"Les deux pièces des bandes 1 et 5\"",
+  "\"The two pieces of strips 1 and 5\""
+ ],
+ [
+  "`<p><strong>C1</strong>, la pièce courte, et <strong>D1</strong>, la pièce longue, endroit vers toi. Comme au centre, la pièce courte va en haut et recouvre la longue.</p><p>Une seule chose change : ces deux bandes sont plus étroites, <strong>8 cm</strong> au lieu de 10,5. La bande 5 se fait de la même façon, avec C2 et D2.</p>`",
+  "`<p><strong>C1</strong>, the short piece, and <strong>D1</strong>, the long piece, right side facing you. As in the centre, the short piece goes at the top and covers the long one.</p><p>Only one thing changes: these two strips are narrower, <strong>8 cm</strong> instead of 10.5. Strip 5 is made in the same way, with C2 and D2.</p>`"
+ ],
+ [
+  "\"C1 : 9 × 8\"",
+  "\"C1: 9 × 8\""
+ ],
+ [
+  "\"D1 : 14 × 8\"",
+  "\"D1: 14 × 8\""
+ ],
+ [
+  "\"Bande 5 : C2 sur D2, mêmes mesures\"",
+  "\"Strip 5: C2 on D2, same measurements\""
+ ],
+ [
+  "`<p>Sur C1 : une ligne à 1 cm du bas, une autre 2,5 cm plus haut. Il reste 5,5 cm au-dessus.</p><p>Sur D1 : une ligne à 1 cm du haut, une autre 2,5 cm plus bas. Il reste 10,5 cm en dessous.</p>`",
+  "`<p>On C1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On D1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`"
+ ],
+ [
+  "\"C1, depuis le bas : 1 · 2,5 · 5,5 = 9\"",
+  "\"C1, from the bottom: 1 · 2.5 · 5.5 = 9\""
+ ],
+ [
+  "\"D1, depuis le haut : 1 · 2,5 · 10,5 = 14\"",
+  "\"D1, from the top: 1 · 2.5 · 10.5 = 14\""
+ ],
+ [
+  "\"Rentrer 1 cm au bas de C1\"",
+  "\"Turn in 1 cm at the bottom of C1\""
+ ],
+ [
+  "`<p>Replie le centimètre du bas de C1 vers l’envers, sur la première ligne, et marque le pli au fer.</p>`",
+  "`<p>Fold the bottom centimetre of C1 to the wrong side, on the first line, and press the fold with the iron.</p>`"
+ ],
+ [
+  "\"Poser C1 sur D1, envers contre envers\"",
+  "\"Lay C1 on D1, wrong sides together\""
+ ],
+ [
+  "`<p>Retourne D1 et tourne-le tête en bas. Pose C1 dessus, endroit vers toi. Les deux envers se touchent.</p><p>La <strong>deuxième ligne de C1</strong> (à 3,5 cm de son bord) vient exactement sur la <strong>première ligne de D1</strong> (à 1 cm de son bord). Épingle à travers les deux lignes.</p>`",
+  "`<p>Turn D1 over and upside down. Lay C1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of C1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of D1</strong> (1 cm from its edge). Pin through both lines.</p>`"
+ ],
+ [
+  "\"D1 dépasse de 1 cm sous la ligne\"",
+  "\"D1 extends 1 cm below the line\""
+ ],
+ [
+  "\"D1 monte de 13 cm au-dessus de la ligne\"",
+  "\"D1 rises 13 cm above the line\""
+ ],
+ [
+  "\"Rabattre D1 vers le bas\"",
+  "\"Fold D1 down\""
+ ],
+ [
+  "`<p>Tire D1 par-derrière et rabats-le vers le bas : il prolonge C1, et son endroit redevient visible. Repasse devant et derrière.</p><p>La marge de 1 cm de D1 reste couchée vers le bas, enfermée entre la digue et D1.</p>`",
+  "`<p>Pull D1 from behind and fold it down: it continues C1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of D1 stays lying downwards, enclosed between the dike and D1.</p>`"
+ ],
+ [
+  "\"Sous la couture : 2,5 cm de C1 + son ourlet\"",
+  "\"Under the seam: 2.5 cm of C1 + its hem\""
+ ],
+ [
+  "\"Derrière : marge de D1, puis D1\"",
+  "\"Behind: allowance of D1, then D1\""
+ ],
+ [
+  "`<p>Couds le bord plié de C1 sur D1, à 1 ou 2 mm du pli. La digue est faite : 2,5 cm du tissu de C1, tenus par deux lignes de points.</p><p>D1 a perdu 2,5 cm sous la digue : il en reste 9,5 visibles.</p>`",
+  "`<p>Sew the folded edge of C1 onto D1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the C1 fabric, held by two lines of stitches.</p><p>D1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`"
+ ],
+ [
+  "\"C1 visible : 4,5 · digue : 2,5 · D1 visible : 9,5\"",
+  "\"C1 visible: 4.5 · dike: 2.5 · D1 visible: 9.5\""
+ ],
+ [
+  "`<p>La bande est vue par la tranche, épaisseur grossie. De l’avant vers l’arrière, dans la digue : C1, l’ourlet de C1, la marge de D1, puis D1.</p><p>Comme au centre, la petite pièce est <strong>devant</strong>. Sur le rakusu fini, la digue des bandes 1, 3 et 5 est donc en haut, et celle des bandes 2 et 4 en bas.</p>`",
+  "`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: C1, the hem of C1, the allowance of D1, then D1.</p><p>As in the centre, the small piece is <strong>in front</strong>. On the finished rakusu, the dike of strips 1, 3 and 5 is therefore at the top, and that of strips 2 and 4 at the bottom.</p>`"
+ ],
+ [
+  "\"Bandes suivantes\"",
+  "\"Next strips\""
+ ],
+ [
+  "\"Choisir la bande\"",
+  "\"Choose the strip\""
  ]
 ]
