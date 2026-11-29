@@ -73,6 +73,9 @@ p{margin:0}
 .nav button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .nav button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .nav button:disabled{opacity:.4;cursor:default}
+.vars{display:flex;gap:6px;flex-wrap:wrap}
+.vars button{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.vars button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .dots{display:flex;gap:5px;flex-wrap:wrap}
 .dots button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--muted);font:500 .72rem var(--mono);cursor:pointer;padding:0}
 .dots button[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -141,6 +144,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
     </div>
 
     <section class="card" aria-live="polite">
+      <div class="vars" id="vars" role="group" hidden></div>
       <span class="stepnum" id="num"></span>
       <h2 id="title"></h2>
       <div id="text" style="display:grid;gap:8px"></div>
@@ -435,60 +439,103 @@ const COUPE={tab:"1. Cutting",src:"",
    dim(g,[16.5,5,z],[38.5,5,z],"22",[0,-.8,0]);dim(g,[40,6,z],[40,27,z],"21",[1,0,0]);note(g,[69,62,z],"left over: case 30 × 30");}
 };
 
-const DIGUE={tab:"2. One dike",src:"",cut:true,explode:true,
- steps:[
-  {t:"The two pieces of the centre strip",x:`<p><strong>A1</strong>, the short piece, and <strong>B1</strong>, the long piece, right side facing you. A1 will go at the top and cover B1.</p>`,
-   m:["A1: 9 × 10.5","B1: 14 × 10.5"],cam:[0,.1,50,0,0]},
-  {t:"Draw two lines on each piece",x:`<p>On A1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On B1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`,
-   m:["A1, from the bottom: 1 · 2.5 · 5.5 = 9","B1, from the top: 1 · 2.5 · 10.5 = 14"],cam:[0,.1,50,0,0]},
-  {t:"Turn in 1 cm at the bottom of A1",x:`<p>Fold the bottom centimetre of A1 to the wrong side, on the first line, and press the fold with the iron.</p>`,
-   m:["Hem: 1 cm, to the wrong side"],cam:[.6,.3,42,-4,0]},
-  {t:"Lay A1 on B1, wrong sides together",x:`<p>Turn B1 over and upside down. Lay A1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of A1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of B1</strong> (1 cm from its edge). Pin through both lines.</p>`,
-   m:["B1 extends 1 cm below the line","B1 rises 13 cm above the line"],cam:[.5,.4,50,0,3]},
-  {t:"First seam, on the line",x:`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`,
-   m:["One stitch about every 4 mm","Sew from edge to edge, allowances included"],cam:[0,.45,26,0,0]},
-  {t:"Fold B1 down",x:`<p>Pull B1 from behind and fold it down: it continues A1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of B1 stays lying downwards, enclosed between the dike and B1.</p>`,
-   m:["Under the seam: 2.5 cm of A1 + its hem","Behind: allowance of B1, then B1"],cam:[.75,.25,50,0,-2]},
-  {t:"Second seam, close to the fold",x:`<p>Sew the folded edge of A1 onto B1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the A1 fabric, held by two lines of stitches.</p><p>B1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`,
-   m:["The sewn dike turns darker","A1 visible: 4.5 · dike: 2.5 · B1 visible: 9.5","Total: 16.5 (+ 1 of allowance at top and bottom)"],cam:[0,.1,46,0,-2]},
-  {t:"In section",x:`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>For strips 2 and 4 it is the reverse: the long piece (B2, B3) is at the top, carries the hem and forms the dike over A2 or A3.</p>`,
-   m:["Thickness shown × 8"],cam:[1.2,.05,40,0,-.5]}],
- build(){const W=10.5,o={};this.o=o;
+const DV=[
+ {top:"A1",bot:"B1",W:10.5,hT:5.5,hB:10.5,cy:0,l:{W:"10.5",HT:"9",HB:"14",hT:"5.5",hB:"10.5",vT:"4.5",vB:"9.5",up:"13"},lab:"Centre strip",
+  info:["A1 · 4.5 cm visible + 1 cm allowance at the top","A1 · these 2.5 cm become the dike","A1 · 1 cm hem folded to the wrong side","B1 · 2.5 cm that will stay hidden under the dike","B1 · 9.5 cm visible + 1 cm allowance at the bottom","B1 · 1 cm allowance, enclosed under the dike"],nm:["hem of A1 · 1 cm","allowance of B1 · 1 cm","dike (A1) · 2.5 cm"],
+  steps:[
+   {t:"The two pieces of the centre strip",x:`<p><strong>A1</strong>, the short piece, and <strong>B1</strong>, the long piece, right side facing you. A1 will go at the top and cover B1.</p>`,
+    m:["A1: 9 × 10.5","B1: 14 × 10.5"]},
+   {t:"Draw two lines on each piece",x:`<p>On A1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On B1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`,
+    m:["A1, from the bottom: 1 · 2.5 · 5.5 = 9","B1, from the top: 1 · 2.5 · 10.5 = 14"]},
+   {t:"Turn in 1 cm at the bottom of A1",x:`<p>Fold the bottom centimetre of A1 to the wrong side, on the first line, and press the fold with the iron.</p>`,
+    m:["Hem: 1 cm, to the wrong side"]},
+   {t:"Lay A1 on B1, wrong sides together",x:`<p>Turn B1 over and upside down. Lay A1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of A1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of B1</strong> (1 cm from its edge). Pin through both lines.</p>`,
+    m:["B1 extends 1 cm below the line","B1 rises 13 cm above the line"]},
+   {t:"First seam, on the line",x:`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`,
+    m:["One stitch about every 4 mm","Sew from edge to edge, allowances included"]},
+   {t:"Fold B1 down",x:`<p>Pull B1 from behind and fold it down: it continues A1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of B1 stays lying downwards, enclosed between the dike and B1.</p>`,
+    m:["Under the seam: 2.5 cm of A1 + its hem","Behind: allowance of B1, then B1"]},
+   {t:"Second seam, close to the fold",x:`<p>Sew the folded edge of A1 onto B1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the A1 fabric, held by two lines of stitches.</p><p>B1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`,
+    m:["The sewn dike turns darker","A1 visible: 4.5 · dike: 2.5 · B1 visible: 9.5","Total: 16.5 (+ 1 of allowance at top and bottom)"]},
+   {t:"In section",x:`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: A1, the hem of A1, the allowance of B1, then B1. All the cut edges are enclosed.</p><p>Here the small piece (A1) is <strong>in front</strong>. The four other strips are sewn with the same movements, but not with the same pieces: choose “Strips 2 and 4” or “Strips 1 and 5” above this text.</p>`,
+    m:["Thickness shown × 8"]}]},
+ {top:"B2",bot:"A2",W:10.5,hT:10.5,hB:5.5,cy:5,l:{W:"10.5",HT:"14",HB:"9",hT:"10.5",hB:"5.5",vT:"9.5",vB:"4.5",up:"8"},lab:"Strips 2 and 4",
+  info:["B2 · 9.5 cm visible + 1 cm allowance at the top","B2 · these 2.5 cm become the dike","B2 · 1 cm hem folded to the wrong side","A2 · 2.5 cm that will stay hidden under the dike","A2 · 4.5 cm visible + 1 cm allowance at the bottom","A2 · 1 cm allowance, enclosed under the dike"],nm:["hem of B2 · 1 cm","allowance of A2 · 1 cm","dike (B2) · 2.5 cm"],
+  steps:[
+   {t:"The two pieces of strips 2 and 4",x:`<p><strong>B2</strong>, the long piece, and <strong>A2</strong>, the short piece, right side facing you. Here it is the reverse of the centre: the <strong>long</strong> piece goes at the top and covers the short one.</p><p>Strip 4 is made in the same way, with B3 and A3.</p>`,
+    m:["B2: 14 × 10.5","A2: 9 × 10.5","Strip 4: B3 on A3, same measurements"]},
+   {t:"Draw two lines on each piece",x:`<p>On B2: a line 1 cm from the bottom, another 2.5 cm higher. 10.5 cm remain above.</p><p>On A2: a line 1 cm from the top, another 2.5 cm lower. 5.5 cm remain below.</p>`,
+    m:["B2, from the bottom: 1 · 2.5 · 10.5 = 14","A2, from the top: 1 · 2.5 · 5.5 = 9"]},
+   {t:"Turn in 1 cm at the bottom of B2",x:`<p>Fold the bottom centimetre of B2 to the wrong side, on the first line, and press the fold with the iron.</p>`,
+    m:["Hem: 1 cm, to the wrong side"]},
+   {t:"Lay B2 on A2, wrong sides together",x:`<p>Turn A2 over and upside down. Lay B2 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of B2</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of A2</strong> (1 cm from its edge). Pin through both lines.</p><p>A2 is shorter than B2: it is completely hidden behind it. Turn the work over to check that the lines fall on each other.</p>`,
+    m:["A2 extends 1 cm below the line","A2 rises 8 cm above the line"]},
+   {t:"First seam, on the line",x:`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`,
+    m:["One stitch about every 4 mm","Sew from edge to edge, allowances included"]},
+   {t:"Fold A2 down",x:`<p>Pull A2 from behind and fold it down: it continues B2, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of A2 stays lying downwards, enclosed between the dike and A2.</p>`,
+    m:["Under the seam: 2.5 cm of B2 + its hem","Behind: allowance of A2, then A2"]},
+   {t:"Second seam, close to the fold",x:`<p>Sew the folded edge of B2 onto A2, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the B2 fabric, held by two lines of stitches.</p><p>A2 has lost 2.5 cm under the dike: 4.5 remain visible. The dike therefore sits <strong>lower</strong> than on the centre strip.</p>`,
+    m:["The sewn dike turns darker","B2 visible: 9.5 · dike: 2.5 · A2 visible: 4.5","Total: 16.5 (+ 1 of allowance at top and bottom)"]},
+   {t:"In section",x:`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: B2, the hem of B2, the allowance of A2, then A2. All the cut edges are enclosed.</p><p>Here the small piece (A2) is <strong>behind</strong>: the large one goes in front. On strips 1, 3 and 5, the small one is in front.</p>`,
+    m:["Thickness shown × 8"]}]},
+ {top:"C1",bot:"D1",W:8,hT:5.5,hB:10.5,cy:0,l:{W:"8",HT:"9",HB:"14",hT:"5.5",hB:"10.5",vT:"4.5",vB:"9.5",up:"13"},lab:"Strips 1 and 5",
+  info:["C1 · 4.5 cm visible + 1 cm allowance at the top","C1 · these 2.5 cm become the dike","C1 · 1 cm hem folded to the wrong side","D1 · 2.5 cm that will stay hidden under the dike","D1 · 9.5 cm visible + 1 cm allowance at the bottom","D1 · 1 cm allowance, enclosed under the dike"],nm:["hem of C1 · 1 cm","allowance of D1 · 1 cm","dike (C1) · 2.5 cm"],
+  steps:[
+   {t:"The two pieces of strips 1 and 5",x:`<p><strong>C1</strong>, the short piece, and <strong>D1</strong>, the long piece, right side facing you. As in the centre, the short piece goes at the top and covers the long one.</p><p>Only one thing changes: these two strips are narrower, <strong>8 cm</strong> instead of 10.5. Strip 5 is made in the same way, with C2 and D2.</p>`,
+    m:["C1: 9 × 8","D1: 14 × 8","Strip 5: C2 on D2, same measurements"]},
+   {t:"Draw two lines on each piece",x:`<p>On C1: a line 1 cm from the bottom, another 2.5 cm higher. 5.5 cm remain above.</p><p>On D1: a line 1 cm from the top, another 2.5 cm lower. 10.5 cm remain below.</p>`,
+    m:["C1, from the bottom: 1 · 2.5 · 5.5 = 9","D1, from the top: 1 · 2.5 · 10.5 = 14"]},
+   {t:"Turn in 1 cm at the bottom of C1",x:`<p>Fold the bottom centimetre of C1 to the wrong side, on the first line, and press the fold with the iron.</p>`,
+    m:["Hem: 1 cm, to the wrong side"]},
+   {t:"Lay C1 on D1, wrong sides together",x:`<p>Turn D1 over and upside down. Lay C1 on it, right side facing you. The two wrong sides touch.</p><p>The <strong>second line of C1</strong> (3.5 cm from its edge) falls exactly on the <strong>first line of D1</strong> (1 cm from its edge). Pin through both lines.</p>`,
+    m:["D1 extends 1 cm below the line","D1 rises 13 cm above the line"]},
+   {t:"First seam, on the line",x:`<p>Sew on the line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`,
+    m:["One stitch about every 4 mm","Sew from edge to edge, allowances included"]},
+   {t:"Fold D1 down",x:`<p>Pull D1 from behind and fold it down: it continues C1, and its right side shows again. Iron front and back.</p><p>The 1 cm allowance of D1 stays lying downwards, enclosed between the dike and D1.</p>`,
+    m:["Under the seam: 2.5 cm of C1 + its hem","Behind: allowance of D1, then D1"]},
+   {t:"Second seam, close to the fold",x:`<p>Sew the folded edge of C1 onto D1, 1 or 2 mm from the fold. The dike is made: 2.5 cm of the C1 fabric, held by two lines of stitches.</p><p>D1 has lost 2.5 cm under the dike: 9.5 remain visible.</p>`,
+    m:["The sewn dike turns darker","C1 visible: 4.5 · dike: 2.5 · D1 visible: 9.5","Total: 16.5 (+ 1 of allowance at top and bottom)"]},
+   {t:"In section",x:`<p>The strip is seen edge-on, thickness enlarged. From front to back, in the dike: C1, the hem of C1, the allowance of D1, then D1.</p><p>As in the centre, the small piece is <strong>in front</strong>. On the finished rakusu, the dike of strips 1, 3 and 5 is therefore at the top, and that of strips 2 and 4 at the bottom.</p>`,
+    m:["Thickness shown × 8"]}]}];
+const DCAM=[[0,.1,50,0,0],[0,.1,50,0,0],[.6,.3,42,-4,0],[.5,.4,50,0,3],[0,.45,26,0,0],[.75,.25,50,0,-2],[0,.1,46,0,-2],[1.2,.05,40,0,-.5]];
+DV.forEach(v=>v.steps.forEach((s,i)=>{const c=DCAM[i].slice();if(i<2||i===5||i===6)c[4]+=v.cy;if(i===2)c[4]+=v.cy/2;s.cam=c;}));
+const DIGUE={tab:"2. One dike",src:"",cut:true,explode:true,v:0,get steps(){return DV[this.v].steps;},
+ build(){const c=DV[this.v],W=c.W,fT=c.top[0],fB=c.bot[0],h=W/2-.05,o={c};this.o=o;
    o.A=new THREE.Group();root.add(o.A);let m;
-   m=panel(W,5.5,"A","A1 · 4.5 cm visible + 1 cm allowance at the top");m.position.y=2.75;o.A.add(m);
-   m=panel(W,2.5,"A","A1 · these 2.5 cm become the dike",{dark:.8});m.position.y=-1.25;o.A.add(m);m.userData.vd=[mat("A",{}),m.material[4]];o.dk=m;
-   o.hem=new THREE.Group();o.hem.position.set(0,-2.5,-T/2);o.A.add(o.hem);m=panel(W,1,"A","A1 · 1 cm hem folded to the wrong side");m.position.set(0,-.5,T/2);o.hem.add(m);
+   m=panel(W,c.hT,fT,c.info[0]);m.position.y=c.hT/2;o.A.add(m);
+   m=panel(W,2.5,fT,c.info[1],{dark:.8});m.position.y=-1.25;o.A.add(m);m.userData.vd=[mat(fT,{}),m.material[4]];o.dk=m;
+   o.hem=new THREE.Group();o.hem.position.set(0,-2.5,-T/2);o.A.add(o.hem);m=panel(W,1,fT,c.info[2]);m.position.set(0,-.5,T/2);o.hem.add(m);
    o.cA=[chalk(o.A,-W/2,-2.5,W/2,-2.5,0),chalk(o.A,-W/2,0,W/2,0,0)];
    o.B=new THREE.Group();root.add(o.B);
-   m=panel(W,2.5,"B","B1 · 2.5 cm that will stay hidden under the dike");m.position.y=-1.25;o.B.add(m);
-   m=panel(W,10.5,"B","B1 · 9.5 cm visible + 1 cm allowance at the bottom");m.position.y=-7.75;o.B.add(m);
-   o.al=new THREE.Group();o.al.position.set(0,0,T/2);o.B.add(o.al);m=panel(W,1,"B","B1 · 1 cm allowance, enclosed under the dike");m.position.set(0,.5,-T/2);o.al.add(m);
+   m=panel(W,2.5,fB,c.info[3]);m.position.y=-1.25;o.B.add(m);
+   m=panel(W,c.hB,fB,c.info[4]);m.position.y=-2.5-c.hB/2;o.B.add(m);
+   o.al=new THREE.Group();o.al.position.set(0,0,T/2);o.B.add(o.al);m=panel(W,1,fB,c.info[5]);m.position.set(0,.5,-T/2);o.al.add(m);
    o.cB=[chalk(o.B,-W/2,0,W/2,0,0),chalk(o.B,-W/2,-2.5,W/2,-2.5,0)];
-   o.s1=seam(root,5.2,-.02,-5.2,-.02,0);o.s2=seam(root,5.2,-2.36,-5.2,-2.36,0);o.nd=mkNeedle();root.add(o.nd);},
- pose(s,p){const o=this.o,k=k_(s,p),E=view.exp*3;
+   o.s1=seam(root,h,-.02,-h,-.02,0);o.s2=seam(root,h,-2.36,-h,-2.36,0);o.nd=mkNeedle();root.add(o.nd);},
+ pose(s,p){const o=this.o,k=k_(s,p),E=view.exp*3,X=o.c.W/2+1.25;
    [...o.cA,...o.cB].forEach(g=>showLine(g,k(1)*(view.cut?0:1)));o.nd.visible=false;o.dk.material[4]=o.dk.userData.vd[s>6||(s===6&&p>.97)?1:0];
    o.hem.rotation.x=Math.PI*k(2);o.hem.position.z=-T/2-E*.4;
    const m=k(3),lift=Math.sin(Math.PI*m),op=k(5);
-   o.A.position.set(lerp(-6.5,0,m),lerp(1.5,0,m),lift*6+E);
-   o.B.position.set(lerp(6.5,0,m),lerp(6,0,m),(s<5?lerp(0,-T,m)+lift*2:lerp(-T,-2*T,op))-E);
+   o.A.position.set(lerp(-X,0,m),lerp(1.5,0,m),lift*6+E);
+   o.B.position.set(lerp(X,0,m),lerp(6,0,m),(s<5?lerp(0,-T,m)+lift*2:lerp(-T,-2*T,op))-E);
    o.B.rotation.x=s<5?Math.PI*m:Math.PI*(1-op);o.al.rotation.x=Math.PI*seg(op,.5,1);o.al.position.z=T/2+E*.4;
    const z=o.A.position.z+T/2+.02;o.s1.position.z=z;o.s2.position.z=z;
    reveal(o.s1,view.cut?0:s<4?0:s>4?1:p);reveal(o.s2,view.cut?0:s<6?0:s>6?1:p);
-   const sm=s===4?o.s1:s===6?o.s2:null;if(sm&&p>0&&p<1&&!view.cut){o.nd.visible=true;const u=(p*sm.userData.n)%1;aim(o.nd,V(5.05-sm.count*.4-.1,(s===4?-.02:-2.36)+.03,z+.03+Math.sin(Math.PI*u)*.12),V(-1,.05,.12-.3*Math.abs(u-.5)).normalize());}
+   const sm=s===4?o.s1:s===6?o.s2:null;if(sm&&p>0&&p<1&&!view.cut){o.nd.visible=true;const u=(p*sm.userData.n)%1;aim(o.nd,V(o.c.W/2-.3-sm.count*.4,(s===4?-.02:-2.36)+.03,z+.03+Math.sin(Math.PI*u)*.12),V(-1,.05,.12-.3*Math.abs(u-.5)).normalize());}
    setGatha(s===4&&p<1?o.s1.count:-1);},
- ann(s){const o=this.o,L=-6.3,Rr=6.3,z=T;
-   name(o.A,[0,2.9,z],"A1");name(o.B,[0,-7.5,z],"B1");
-   if(s===0){dim(o.A,[-5.25,6.4,0],[5.25,6.4,0],"10.5",[0,.9,0]);dim(o.A,[L,-3.5,0],[L,5.5,0],"9",[-1.1,0,0]);dim(o.B,[Rr,-13,0],[Rr,1,0],"14",[1.1,0,0]);dim(o.B,[-5.25,-13.9,0],[5.25,-13.9,0],"10.5",[0,-.9,0]);}
-   if(s===1){dim(o.A,[L,-3.5,0],[L,-2.5,0],"1",[-1,0,0]);dim(o.A,[L,-2.5,0],[L,0,0],"2.5",[-1.1,0,0]);dim(o.A,[L,0,0],[L,5.5,0],"5.5",[-1.1,0,0]);
-     dim(o.B,[Rr,1,0],[Rr,0,0],"1",[1,0,0]);dim(o.B,[Rr,0,0],[Rr,-2.5,0],"2.5",[1.1,0,0]);dim(o.B,[Rr,-2.5,0],[Rr,-13,0],"10.5",[1.2,0,0]);}
-   if(s===2){name(o.hem,[3,-.5,-z],"hem",1);dim(o.A,[L,-2.5,0],[L,-1.5,0],"1 folded",[-1.6,0,0]);}
-   if(s===3||s===4){dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[Rr,-1,z],[Rr,0,z],"1",[1,0,0]);dim(root,[Rr,0,z],[Rr,13,z],"13",[1.1,0,0]);}
-   if(s===4)dim(root,[4.1,.9,z],[3.7,.9,z],"4 mm",[0,.9,0]);
-   if(s>=5&&s<7){name(root,[-3,-1.25,z*2],"dike",1);}
+ ann(s){const o=this.o,c=o.c,l=c.l,w=c.W/2,L=-w-1.05,Rr=w+1.05,z=T,hT=c.hT,yb=-(c.hB+2.5);
+   name(o.A,[0,hT/2+.15,z],c.top);if(!((s===3||s===4)&&c.hB<hT))name(o.B,[0,-2.5-c.hB/2+.5,z],c.bot);
+   if(s===0){dim(o.A,[-w,hT+.9,0],[w,hT+.9,0],l.W,[0,.9,0]);dim(o.A,[L,-3.5,0],[L,hT,0],l.HT,[-1.1,0,0]);dim(o.B,[Rr,yb,0],[Rr,1,0],l.HB,[1.1,0,0]);dim(o.B,[-w,yb-.9,0],[w,yb-.9,0],l.W,[0,-.9,0]);}
+   if(s===1){dim(o.A,[L,-3.5,0],[L,-2.5,0],"1",[-1,0,0]);dim(o.A,[L,-2.5,0],[L,0,0],"2.5",[-1.1,0,0]);dim(o.A,[L,0,0],[L,hT,0],l.hT,[-1.1,0,0]);
+     dim(o.B,[Rr,1,0],[Rr,0,0],"1",[1,0,0]);dim(o.B,[Rr,0,0],[Rr,-2.5,0],"2.5",[1.1,0,0]);dim(o.B,[Rr,-2.5,0],[Rr,yb,0],l.hB,[1.2,0,0]);}
+   if(s===2){name(o.hem,[w-2.25,-.5,-z],"hem",1);dim(o.A,[L,-2.5,0],[L,-1.5,0],"1 folded",[-1.6,0,0]);}
+   if(s===3||s===4){dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[Rr,-1,z],[Rr,0,z],"1",[1,0,0]);dim(root,[Rr,0,z],[Rr,-yb,z],l.up,[1.1,0,0]);}
+   if(s===4)dim(root,[w-1.15,.9,z],[w-1.55,.9,z],"4 mm",[0,.9,0]);
+   if(s>=5&&s<7){name(root,[-w+2.25,-1.25,z*2],"dike",1);}
    if(s===5)dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);
-   if(s===6){dim(root,[L,0,z],[L,4.5,z],"4.5",[-1.1,0,0]);dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[L,-12,z],[L,-2.5,z],"9.5",[-1.1,0,0]);
-     dim(root,[Rr,4.5,z],[Rr,5.5,z],"allowance 1",[1.6,0,0]);dim(root,[Rr,-13,z],[Rr,-12,z],"allowance 1",[1.6,0,0]);note(root,[8.6,-2.36,z],"1–2 mm from the fold");}
-   if(s===7){name(o.hem,[5.6,-.5,0],"hem of A1 · 1 cm",1);name(o.al,[5.6,.5,0],"allowance of B1 · 1 cm",1);name(o.A,[5.6,-1.25,.02],"dike (A1) · 2.5 cm",1);}}
+   if(s===6){dim(root,[L,0,z],[L,hT-1,z],l.vT,[-1.1,0,0]);dim(root,[L,-2.5,z],[L,0,z],"2.5",[-1.1,0,0]);dim(root,[L,yb+1,z],[L,-2.5,z],l.vB,[-1.1,0,0]);
+     dim(root,[Rr,hT-1,z],[Rr,hT,z],"allowance 1",[1.6,0,0]);dim(root,[Rr,yb,z],[Rr,yb+1,z],"allowance 1",[1.6,0,0]);note(root,[w+3.35,-2.36,z],"1–2 mm from the fold");}
+   if(s===7){name(o.hem,[w+.35,-.5,0],c.nm[0],1);name(o.al,[w+.35,.5,0],c.nm[1],1);name(o.A,[w+.35,-1.25,.02],c.nm[2],1);}}
 };
 
 const CINQ={tab:"3. Five strips",src:"",explode:true,
@@ -871,7 +918,11 @@ function goCam(c,flip){camS.goal={th:c[0]+(flip?Math.PI:0),ph:c[1],r:c[2]*(cam.a
 $("#tabs").innerHTML=MODES.map((m,i)=>`<button role="tab" data-i="${i}" aria-selected="false">${m.tab}</button>`).join("");
 $("#tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>setMode(+b.dataset.i));
 function setMode(i){mode=MODES[i];$("#tabs").querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-selected",k===i));
-  $("#src").hidden=true;$("#b-cut").hidden=!mode.cut;$("#l-hands").hidden=$("#l-under").hidden=mode!==POINTS;$("#l-exp").hidden=!mode.explode;goStep(0,true);}
+  $("#src").hidden=true;$("#b-cut").hidden=!mode.cut;$("#l-hands").hidden=$("#l-under").hidden=mode!==POINTS;$("#l-exp").hidden=!mode.explode;$("#vars").hidden=mode!==DIGUE;DIGUE.v=0;markVar();goStep(0,true);}
+$("#vars").setAttribute("aria-label","Choose the strip");$("#vars").innerHTML=DV.map((v,i)=>`<button data-i="${i}" aria-pressed="false">${v.lab}</button>`).join("");
+function markVar(){$("#vars").querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===DIGUE.v));}
+function setVar(i,end){DIGUE.v=i;markVar();goStep(end?DIGUE.steps.length-1:0,true);}
+$("#vars").querySelectorAll("button").forEach(b=>b.onclick=()=>setVar(+b.dataset.i));
 function build(){clearScene();mode.build(step);}
 function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(force||mode===POINTS)build();
   const st=mode.steps[step];$("#num").textContent=`${mode.tab} · step ${step+1} of ${mode.steps.length}`;$("#title").textContent=uc(st.t);$("#text").innerHTML=ucH(st.x);
@@ -881,15 +932,15 @@ function goStep(i,force){step=Math.max(0,Math.min(mode.steps.length-1,i));if(for
   $("#dots").innerHTML=mode.steps.map((s,k)=>`<button aria-label="Step ${k+1}: ${s.t}" ${k===step?'aria-current="true"':""} data-k="${k}">${k+1}</button>`).join("");
   $("#dots").querySelectorAll("button").forEach(b=>b.onclick=()=>goStep(+b.dataset.k));
   const last=step===mode.steps.length-1,mi=MODES.indexOf(mode);$("#prev").disabled=step===0&&mi===0;$("#next").disabled=last&&mi===MODES.length-1;
-  $("#next").textContent=last&&mi<MODES.length-1?"Next chapter":"Next";
+  $("#next").textContent=last&&mode===DIGUE&&DIGUE.v<DV.length-1?"Next strips":last&&mi<MODES.length-1?"Next chapter":"Next";
   view.cut=!!mode.cut&&step===mode.steps.length-1&&mode===DIGUE;$("#b-cut").setAttribute("aria-pressed",view.cut);setClip(view.cut);
   view.back=false;$("#b-back").setAttribute("aria-pressed",false);
   clearAnn();if(mode.ann)mode.ann(step);
   goCam(st.cam);if(force){Object.assign(camS,camS.goal);camS.goal=null;}
   $("#vprev").disabled=$("#prev").disabled;$("#vnext").disabled=$("#next").disabled;$("#vnext").textContent=$("#next").textContent+" ›";$("#vlab").textContent=`${step+1} / ${mode.steps.length} · ${uc(st.t)}`;
   prog=reduce?1:0;dur=st.dur||(st.long?16000:6500);setPause(false);dirty=true;}
-$("#prev").onclick=()=>{if(step>0)goStep(step-1);else{const i=MODES.indexOf(mode);if(i>0){setMode(i-1);goStep(mode.steps.length-1);}}};
-$("#next").onclick=()=>{if(step<mode.steps.length-1)goStep(step+1);else{const i=MODES.indexOf(mode);if(i<MODES.length-1)setMode(i+1);}};
+$("#prev").onclick=()=>{if(step>0)goStep(step-1);else if(mode===DIGUE&&DIGUE.v>0)setVar(DIGUE.v-1,true);else{const i=MODES.indexOf(mode);if(i>0){setMode(i-1);if(mode===DIGUE)setVar(DV.length-1,true);else goStep(mode.steps.length-1);}}};
+$("#next").onclick=()=>{if(step<mode.steps.length-1)goStep(step+1);else if(mode===DIGUE&&DIGUE.v<DV.length-1)setVar(DIGUE.v+1);else{const i=MODES.indexOf(mode);if(i<MODES.length-1)setMode(i+1);}};
 $("#vprev").onclick=()=>$("#prev").click();$("#vnext").onclick=()=>$("#next").click();
 function setPause(v){paused=v;$("#b-pause").setAttribute("aria-pressed",v);$("#b-pause").textContent=v?"Resume":"Pause";}
 $("#b-pause").onclick=()=>setPause(!paused);
@@ -904,7 +955,7 @@ $("#b-cut").onclick=()=>{view.cut=!view.cut;$("#b-cut").setAttribute("aria-press
 $("#c-under").onchange=e=>{view.under=e.target.checked;dirty=true;};$("#c-hands").onchange=e=>{view.hands=e.target.checked;dirty=true;};$("#b-slow").onclick=()=>{view.slow=!view.slow;$("#b-slow").setAttribute("aria-pressed",view.slow);};
 function setUnit(v,redraw){UNIT.on=v;try{localStorage.setItem("rakusu-unite",v?"in":"cm");}catch(e){}
   $("#b-unit").setAttribute("aria-pressed",v);$("#u-name").textContent=UNIT.nom[v?1:0];$("#u-note").hidden=!v;
-  if(redraw){const k=step;setMode(MODES.indexOf(mode));goStep(k,true);}}
+  if(redraw){const k=step,dv=DIGUE.v;setMode(MODES.indexOf(mode));DIGUE.v=dv;markVar();goStep(k,true);}}
 $("#b-unit").onclick=()=>setUnit(!UNIT.on,true);
 $("#c-dims").onchange=e=>{view.dims=e.target.checked;dirty=true;};$("#c-names").onchange=e=>{view.names=e.target.checked;dirty=true;};
 $("#c-fam").onchange=e=>{famOn=e.target.checked;reg.forEach(paint);dirty=true;};
