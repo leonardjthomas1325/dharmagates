@@ -54,8 +54,6 @@ HTML = [
  ('for="r-exp">Éclaté <input', 'for="r-exp">Exploded <input'),
  ('<button id="prev">Précédent</button>', '<button id="prev">Previous</button>'),
  ('<button id="next" class="primary">Suivant</button>', '<button id="next" class="primary">Next</button>'),
- ('Mesures et méthode : rakusu façon lignée Deshimaru. Trois points restent à confirmer sur un rakusu réel : le débord des petits carrés sur le cadre (« à un tiers », soit environ 0,8 cm), le sens de l’aiguille de pin une fois le rakusu porté, et la hauteur exacte de sa pointe.',
-  'Measurements and method: a rakusu in the Deshimaru lineage style. Three points remain to be confirmed on a real rakusu: how far the small squares overlap the frame (“a third”, about 0.8 cm), which way the pine needle points when the rakusu is worn, and the exact height of its point.'),
  ('L’épaisseur du tissu est légèrement grossie pour que les couches se lisent. La couture d’un rakusu se fait normalement en atelier, avec un enseignant.',
   'The thickness of the fabric is slightly enlarged so that the layers can be read. A rakusu is normally sewn in a workshop, with a teacher.'),
  ('<script src="three.min.js"></script>', '<script src="../../rakusu/three.min.js"></script>'),

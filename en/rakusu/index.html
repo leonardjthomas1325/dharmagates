@@ -155,8 +155,6 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <p class="src" id="src"></p>
     </section>
   </div>
-
-  <p class="warn" id="u-warn">Measurements and method: a rakusu in the Deshimaru lineage style. Three points remain to be confirmed on a real rakusu: how far the small squares overlap the frame (“a third”, about 0.8 cm), which way the pine needle points when the rakusu is worn, and the exact height of its point.</p>
   <p class="foot" id="u-note" hidden>In inches, each measurement is converted and then rounded to 1/16 (1/32 for millimetres). Sums may therefore be off by 1/16. The reference measurements remain those in cm.</p>
   <p class="foot">The thickness of the fabric is slightly enlarged so that the layers can be read. A rakusu is normally sewn in a workshop, with a teacher.</p>
 </div>
@@ -904,9 +902,8 @@ $("#b-cut").onclick=()=>{view.cut=!view.cut;$("#b-cut").setAttribute("aria-press
   el.addEventListener("pointermove",e=>{if(!d)return;view.pr=d.r-(e.clientX-d.x);view.pb=d.b-(e.clientY-d.y);put();});
   ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>d=null));addEventListener("resize",put);}
 $("#c-under").onchange=e=>{view.under=e.target.checked;dirty=true;};$("#c-hands").onchange=e=>{view.hands=e.target.checked;dirty=true;};$("#b-slow").onclick=()=>{view.slow=!view.slow;$("#b-slow").setAttribute("aria-pressed",view.slow);};
-const WARN0=$("#u-warn").innerHTML;
 function setUnit(v,redraw){UNIT.on=v;try{localStorage.setItem("rakusu-unite",v?"in":"cm");}catch(e){}
-  $("#b-unit").setAttribute("aria-pressed",v);$("#u-name").textContent=UNIT.nom[v?1:0];$("#u-note").hidden=!v;$("#u-warn").innerHTML=ucH(WARN0);
+  $("#b-unit").setAttribute("aria-pressed",v);$("#u-name").textContent=UNIT.nom[v?1:0];$("#u-note").hidden=!v;
   if(redraw){const k=step;setMode(MODES.indexOf(mode));goStep(k,true);}}
 $("#b-unit").onclick=()=>setUnit(!UNIT.on,true);
 $("#c-dims").onchange=e=>{view.dims=e.target.checked;dirty=true;};$("#c-names").onchange=e=>{view.names=e.target.checked;dirty=true;};
