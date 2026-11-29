@@ -192,8 +192,8 @@
   "\"Where each piece attaches\""
  ],
  [
-  "`<p>Les cotes orange donnent la place de chaque pièce par rapport au bord intérieur du cadre et aux coins du rakusu.</p><p><strong>Petits carrés</strong> : ils dépassent d’environ 0,8 cm sur le cadre (un tiers du carré, à confirmer) et de 1,7 cm sur le centre, dans les deux sens. <strong>Bretelles</strong> : côte à côte, 4 cm chacune, la première au ras du bord extérieur. Elles recouvrent le côté du haut du cadre sur ses 4 cm. <strong>Centre</strong> : il passe de 1 cm sous le cadre, tout autour.</p><p>Pousse le curseur « Éclaté » : un trait fin relie chaque pièce à l’endroit où elle se coud.</p>`",
-  "`<p>The orange dimensions give the place of each piece relative to the inner edge of the frame and to the corners of the rakusu.</p><p><strong>Small squares</strong>: they overlap the frame by about 0.8 cm (a third of the square, to be confirmed) and the centre by 1.7 cm, in both directions. <strong>Straps</strong>: side by side, 4 cm each, the first one flush with the outer edge. They cover the 4 cm of the top side of the frame. <strong>Centre</strong>: it goes 1 cm under the frame, all round.</p><p>Push the “Exploded” slider: a thin line links each piece to the place where it is sewn.</p>`"
+  "`<p>Les cotes orange donnent la place de chaque pièce par rapport au bord intérieur du cadre et aux coins du rakusu.</p><p><strong>Petits carrés</strong> : ils dépassent d’environ 0,8 cm sur le cadre (un tiers du carré) et de 1,7 cm sur le centre, dans les deux sens. <strong>Bretelles</strong> : côte à côte, 4 cm chacune, la première au ras du bord extérieur. Elles recouvrent le côté du haut du cadre sur ses 4 cm. <strong>Centre</strong> : il passe de 1 cm sous le cadre, tout autour.</p><p>Pousse le curseur « Éclaté » : un trait fin relie chaque pièce à l’endroit où elle se coud.</p>`",
+  "`<p>The orange dimensions give the place of each piece relative to the inner edge of the frame and to the corners of the rakusu.</p><p><strong>Small squares</strong>: they overlap the frame by about 0.8 cm (a third of the square) and the centre by 1.7 cm, in both directions. <strong>Straps</strong>: side by side, 4 cm each, the first one flush with the outer edge. They cover the 4 cm of the top side of the frame. <strong>Centre</strong>: it goes 1 cm under the frame, all round.</p><p>Push the “Exploded” slider: a thin line links each piece to the place where it is sewn.</p>`"
  ],
  [
   "\"Carré : environ 0,8 sur le cadre + 1,7 sur le centre\"",
@@ -924,8 +924,8 @@
   "`<p>Place a square at each corner of the centre, astride the inner corner of the frame: a third of the square on the frame, two thirds on the centre. Sew it all round in rakusu stitch, through all the layers.</p><p>Make each stitch in two movements: push the needle straight down, pull the thread, then come back up from the back. On the back, the stitches should draw a neat square.</p>`"
  ],
  [
-  "\"Débord sur le cadre : un tiers, environ 0,8 (à confirmer)\"",
-  "\"Overlap on the frame: a third, about 0.8 (to be confirmed)\""
+  "\"Débord sur le cadre : un tiers, environ 0,8\"",
+  "\"Overlap on the frame: a third, about 0.8\""
  ],
  [
   "\"Sur le centre : environ 1,7\"",
