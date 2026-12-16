@@ -1095,7 +1095,7 @@ function mkPin(zf,zb,col,r){r=r||.05;const g=new THREE.Group(),sm=r>.05?new THRE
  // ===== Chapitre 2 : les pièces arrivent avec ce qui a été tracé et écrit au chapitre 1 ; épinglage ; pli au fer =====
  const D=DIGUE,oB=D.build,oP=D.pose,oA=D.ann,MAP=[0,1,3,3,4,5,6,6,7],DVX=[BND[2],BND[1],BND[0]];
  function mkIron(){const g=new THREE.Group(),m=plain(0xbfc5cd,{metalness:.4,roughness:.3}),h=plain(0x2c3442,{roughness:.6});
-  const sh=new THREE.Shape();sh.moveTo(-2.2,-1.1);sh.lineTo(1.2,-1.1);sh.quadraticCurveTo(2.6,0,1.2,1.1);sh.lineTo(-2.2,1.1);sh.lineTo(-2.2,-1.1);
+  const sh=new THREE.Shape();sh.moveTo(-2.2,-1.1);sh.lineTo(.1,-1.1);sh.quadraticCurveTo(1.7,-.95,2.9,0);sh.quadraticCurveTo(1.7,.95,.1,1.1);sh.lineTo(-2.2,1.1);sh.lineTo(-2.2,-1.1);
   g.add(new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.5,bevelEnabled:false}),m));
   const hd=new THREE.Mesh(new THREE.BoxGeometry(2.6,.45,.45),h);hd.position.set(-.4,0,1.5);g.add(hd);
   [-1.5,.7].forEach(x=>{const p=new THREE.Mesh(new THREE.BoxGeometry(.35,.35,1),h);p.position.set(x,0,.95);g.add(p);});
@@ -1132,14 +1132,14 @@ function mkPin(zf,zb,col,r){r=r||.05;const g=new THREE.Group(),sm=r>.05?new THRE
   {const zb=o.B.position.z-T/2-.03;o.s1b.position.z=o.s2b.position.z=zb;reveal(o.s1b,os===5&&op>0&&op<1?0:o.s1.count/o.s1.userData.n);reveal(o.s2b,o.s2.count/o.s2.userData.n);
    const zf=o.A.position.z+T/2,zk=o.B.position.z-T/2;o.th.forEach((m,i)=>{m.visible=view.cut&&(i?o.s2:o.s1).count>=(i?o.s2:o.s1).userData.n&&!(os===5&&op<1);m.position.z=(zf+zk)/2;m.scale.z=zf-zk+.02;});}
   const h=s<6?0:s===6?ease(seg(p,.25,.6)):1;o.hem.rotation.x=Math.PI*h;if(s===6)o.B.position.z-=Math.sin(Math.PI*h)*1.3;
-  const iv=s===6&&p>.55&&p<.98&&!view.cut;o.iron.visible=iv;if(iv){const u=seg(p,.58,.95);o.iron.position.set(lerp(w+3,-w-3,u),-1.6,o.A.position.z+T/2+.05);}
+  const iv=s===6&&p>.55&&p<.98&&!view.cut;o.iron.visible=iv;if(iv){const u=seg(p,.58,.95);o.iron.rotation.z=Math.PI;o.iron.position.set(lerp(w+3,-w-3,u),-1.6,o.A.position.z+T/2+.05);}
   o.pins.forEach((pn,i)=>{let a=0;if(s===3)a=ease(seg(p,.06+.22*i,.26+.22*i));if(s===4){const r=(w-o.px[i])/W;a=1-seg(p,Math.max(0,r-.1),Math.max(.04,r-.04));}pn.visible=a>0&&!view.cut;pn.position.z=o.A.position.z+(1-a)*3;});};
  D.ann=function(s){const os=MAP[s],o=this.o,c=o.c,w=c.W/2;
   if(s===6){note(root,[w+5.2,-2.5,T],"le pli tombe sur le trait jaune");return;}
   oA.call(this,os);const fl=os===3||os===4,rm=i=>{const x=ann[i];if(x&&x.isSprite&&x.userData.ann==="names"){x.parent&&x.parent.remove(x);ann.splice(i,1);}};
   if(!fl)rm(1);rm(0);
   if(s===3)note(root,[0,-4.7,T],"les épingles suivent le trait rouge");};
- window.__pipOn=()=>(mode===DIGUE&&(step===3||step===4))||(mode===CINQ&&(step===4||step===5||step===9||step===10||step===11||step===15||step===16||step===17));
+ window.__pipOn=()=>(mode===DIGUE&&step>=2&&step<=7)||(mode===CINQ&&(step===4||step===5||step===9||step===10||step===11||step===15||step===16||step===17));
  window.__pipCam=()=>mode===DIGUE?[[0,-1.5,-21],[0,.8,0]]:(step>14?[[0,-2,-47],[0,0,0]]:step>8?[[1.75,-2,-40],[1.75,0,0]]:[[-1.75,-2,-40],[-1.75,0,0]]);
  // ===== Chapitre 3 : la cascade, puis l'assemblage avec les traits, les épingles et le fer =====
  const C=CINQ,cB=C.build,cP=C.pose,cA=C.ann,CS=C.steps,CM=[0,0,1,3,3,4,5,6,6,7,7,7,7,7,7,8,8,8,8,8,8,9,0],LAST=22,RQ=P=>[lerp(0,.26,P),.27,lerp(.28,.44,P),lerp(.46,.7,P),P<.5?lerp(.72,.84,P/.5):.85,lerp(.86,1,P)],BC={1:-10.75,2:-6,3:0,4:6,5:10.75};
@@ -1242,7 +1242,7 @@ function mkPin(zf,zb,col,r){r=r||.05;const g=new THREE.Group(),sm=r>.05?new THRE
   if(S===7)B.position.z-=Math.sin(Math.PI*h)*1.3;
   // la bande 4 retournée passe sous tout l'ouvrage (centre et bande 2 déjà cousus)
   if(S>=9&&S<=12){const f=S===9?ease(seg(P,0,1)):S===12?1-ease(P):1;o.bands[3].position.z-=f*3.5*T;}
-  const iv=(S===7||S===13||S===19)&&P>.55&&P<.98;o.iron.visible=iv;o.iron2.visible=iv&&S===19;if(iv){const u=seg(P,.58,.95);o.iron.rotation.z=o.iron2.rotation.z=Math.PI/2;o.iron.position.set(S===7?-3.4:S===13?3.4:-9.4,lerp(11,-11,u),(S===19?LV:2*LV)+T/2+.05);o.iron2.position.set(9.4,lerp(11,-11,u),LV+T/2+.05);}
+  const iv=(S===7||S===13||S===19)&&P>.55&&P<.98;o.iron.visible=iv;o.iron2.visible=iv&&S===19;if(iv){const u=seg(P,.58,.95);o.iron.rotation.z=o.iron2.rotation.z=-Math.PI/2;o.iron.position.set(S===7?-3.4:S===13?3.4:-9.4,lerp(11,-11,u),(S===19?LV:2*LV)+T/2+.05);o.iron2.position.set(9.4,lerp(11,-11,u),LV+T/2+.05);}
   o.pins.forEach((pn,i)=>{let a=0;if(S===4)a=ease(seg(P,.06+.22*i,.26+.22*i));if(S===5){const r=(9.25-o.py[i])/18.5;a=1-seg(P,Math.max(0,r-.1),Math.max(.04,r-.04));}pn.visible=a>0;pn.position.z=(1-a)*3;});
   o.pinsR.forEach((pn,i)=>{let a=0;if(S===10)a=ease(seg(P,.06+.22*i,.26+.22*i));if(S===11){const r=(9.25-o.py[i])/18.5;a=1-seg(P,Math.max(0,r-.1),Math.max(.04,r-.04));}pn.visible=a>0;pn.position.z=(1-a)*3;});
   o.pins2.forEach((pn,k)=>{const i=k%3;let a=0;if(S===16)a=ease(seg(P,.06+.22*i,.26+.22*i));if(S===17){const r=(9.25-o.py[i])/18.5;a=1-seg(P,Math.max(0,r-.1),Math.max(.04,r-.04));}pn.visible=a>0;pn.position.z=(1-a)*3;});
