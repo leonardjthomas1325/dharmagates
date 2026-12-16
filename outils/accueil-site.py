@@ -38,7 +38,7 @@ FR = dict(
   cta='Apprendre à chanter le Sutra du cœur', tool='hannya-shingyo/fr/',
   g1='Pratiquer', g1d="Le corps, les gestes et la voix : ce qu'on fait au dojo.",
   g2='Comprendre le zen Sōtō', g2d="Le sens des textes que l'on chante, et d'où ils viennent.",
-  soon='Bientôt', ok='Disponible', rakusu_href='rakusu/',
+  soon='Bientôt', wip='En cours', ok='Disponible',
   i_dojo=('Le dojo', "Entrer et saluer, zazen, kinhin, gasshō : les gestes expliqués simplement."),
   i_roles=('Les rôles au dojo', "Dōshi, kokyō, jisha, tenzo… qui fait quoi pendant zazen et la cérémonie, et ce qui varie d'un dojo à l'autre."),
   i_instr=('Les instruments', "Mokugyo, keisu, inkin, han, taiko… leur nom, leur rôle et leur son."),
@@ -66,7 +66,7 @@ EN = dict(
   cta='Learn to chant the Heart Sutra', tool='../hannya-shingyo/',
   g1='Practice', g1d="Body, gestures and voice: what we do in the dojo.",
   g2='Understanding Sōtō Zen', g2d="What the chanted texts mean, and where they come from.",
-  soon='Coming soon', ok='Available', rakusu_href='rakusu/',
+  soon='Coming soon', wip='Work in progress', ok='Available',
   i_dojo=('The dojo', "Entering and bowing, zazen, kinhin, gasshō: the forms, simply explained."),
   i_roles=('Roles in the dojo', "Dōshi, kokyō, jisha, tenzo… who does what during zazen and the ceremony, and what varies from one dojo to another."),
   i_instr=('The instruments', "Mokugyo, keisu, inkin, han, taiko… their names, their role and their sound."),
@@ -82,13 +82,14 @@ EN = dict(
   copy='© 2026 Thomas Léonard. All rights reserved. · Publisher: DharmaGates',
 )
 
-def item(t, key, icon, href=None):
+def item(t, key, icon, href=None, tag=None):
+    # Sans href : ligne non cliquable, étiquette « Bientôt » (ou tag, ex. « En cours » pour une page protégée)
     title, d = t[key]
     pic = f'<span class="pic" aria-hidden="true"><svg viewBox="0 0 120 120">{ICONS[icon]}</svg></span>'
     body = f'<span class="t"><b>{title}</b><small>{d}</small></span>'
     if href:
         return f'      <li><a class="item" href="{href}">{pic}{body}<span class="go" aria-hidden="true">→</span></a></li>'
-    return f'      <li><div class="item soon">{pic}{body}<span class="tag">{t["soon"]}</span></div></li>'
+    return f'      <li><div class="item soon">{pic}{body}<span class="tag">{tag or t["soon"]}</span></div></li>'
 
 def page(t):
     r = t['root']
@@ -158,7 +159,7 @@ def page(t):
 {item(t,'i_roles','roles',t.get('roles_href'))}
 {item(t,'i_instr','instr')}
 {item(t,'i_chant','chant',t['tool'])}
-{item(t,'i_rakusu','rakusu',t.get('rakusu_href'))}
+{item(t,'i_rakusu','rakusu',tag=t['wip'])}
       </ul>
     </section>
     <section class="gate" id="comprendre" aria-labelledby="g2">
