@@ -31,16 +31,4 @@
   <url>
     <loc>https://dharmagates.eu/hannya-shingyo/mentions.html</loc>
   </url>
-  <url>
-    <loc>https://dharmagates.eu/rakusu/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dharmagates.eu/rakusu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dharmagates.eu/en/rakusu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dharmagates.eu/rakusu/"/>
-  </url>
-  <url>
-    <loc>https://dharmagates.eu/en/rakusu/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dharmagates.eu/rakusu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dharmagates.eu/en/rakusu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dharmagates.eu/rakusu/"/>
-  </url>
 </urlset>
