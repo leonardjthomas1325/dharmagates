@@ -1726,5 +1726,853 @@
  [
   "\"Choisir la bande\"",
   "\"Choose the strip\""
+ ],
+ [
+  "\"Ligne de coupe\"",
+  "\"Cutting line\""
+ ],
+ [
+  "\"Épingle : elle pique sur la ligne du dessus et ressort sur la ligne du dessous\"",
+  "\"Pin: it goes in on the top line and comes out on the line underneath\""
+ ],
+ [
+  "\"Ciseaux : coupe au milieu du trait, d’un geste net\"",
+  "\"Scissors: cut in the middle of the line, in one clean stroke\""
+ ],
+ [
+  "\"Le tissu est coupé ici\"",
+  "\"The fabric is cut here\""
+ ],
+ [
+  "\"La latte : elle guide la craie d’un bord à l’autre du rectangle\"",
+  "\"The ruler: it guides the chalk from one edge of the rectangle to the other\""
+ ],
+ [
+  "\"La craie de tailleur (ou un crayon craie) : elle suit le bord de la latte\"",
+  "\"Tailor’s chalk (or a chalk pencil): it follows the edge of the ruler\""
+ ],
+ [
+  "\"Trait de craie, tracé à la latte\"",
+  "\"Chalk line, drawn along the ruler\""
+ ],
+ [
+  "\"coupe\"",
+  "\"cut\""
+ ],
+ [
+  "\"pli\"",
+  "\"fold\""
+ ],
+ [
+  "\"couture\"",
+  "\"seam\""
+ ],
+ [
+  "\"repère\"",
+  "\"guide\""
+ ],
+ [
+  "`<p>À part, dans la <strong>soie blanche</strong> : la soie du dos (20 × 30 cm) et celle de la pochette (30 × 30 cm). Prévois aussi un peu de coton blanc pour doubler la soie du dos.</p>`",
+  "`<p>Separately, in the <strong>white silk</strong>: the silk for the back (20 × 30 cm) and the silk for the case (30 × 30 cm). Also allow a little white cotton to line the silk of the back.</p>`"
+ ],
+ [
+  "\"Le plan de coupe, centre d’un seul tenant\"",
+  "\"The cutting plan, centre in one piece\""
+ ],
+ [
+  "`<p>Mêmes pièces, mêmes mesures de coupe. Le tissu fait <strong>60 × 125 cm</strong> : le centre y tient dans un seul rectangle de 47,5 × 23 cm. Les dix pièces A, B, C et D y seront tracées, puis coupées.</p><p>Le cadre longe la lisière sur toute la longueur. Sous le rectangle du centre : les deux bretelles, la pochette, la pièce du cou et les quatre petits carrés. Il reste une chute de 30 × 51 cm.</p>`",
+  "`<p>Same pieces, same cutting measurements. The fabric is <strong>60 × 125 cm</strong>: the centre fits in a single rectangle of 47.5 × 23 cm. The ten pieces A, B, C and D will be drawn on it, then cut.</p><p>The frame runs along the selvedge for the whole length. Under the centre rectangle: the two straps, the case, the neck piece and the four small squares. An offcut of 30 × 51 cm is left.</p>`"
+ ],
+ [
+  "`<p>Toutes les pièces suivent le <strong>droit-fil</strong> : leurs bords sont parallèles à la lisière.</p>`",
+  "`<p>All the pieces follow the <strong>straight grain</strong>: their edges are parallel to the selvedge.</p>`"
+ ],
+ [
+  "\"Trace le contour de chaque pièce à la craie avant de couper.\"",
+  "\"Chalk the outline of each piece before cutting.\""
+ ],
+ [
+  "\"Tissu : 60 × 125, pochette comprise\"",
+  "\"Fabric: 60 × 125, case included\""
+ ],
+ [
+  "\"Centre : 47,5 × 23, d’un seul tenant\"",
+  "\"Centre: 47.5 × 23, in one piece\""
+ ],
+ [
+  "\"Soie blanche : 30 × 50\"",
+  "\"White silk: 30 × 50\""
+ ],
+ [
+  "\"Chute : 30 × 51\"",
+  "\"Offcut: 30 × 51\""
+ ],
+ [
+  "\"Couper le rectangle du centre\"",
+  "\"Cut out the centre rectangle\""
+ ],
+ [
+  "`<p>Coupe d’abord le rectangle du centre, d’un seul tenant : <strong>47,5 × 23 cm</strong>. Les ciseaux suivent le pointillé : un côté, le bas, puis l’autre côté. Coupe net, dans le droit-fil.</p><p>Tu travailles ensuite sur ce seul morceau, posé à plat sur la table : c’est plus simple pour mesurer et tracer droit que sur le grand tissu.</p><p>Garde le rectangle dans le même sens que sur le plan : le haut reste en haut.</p>`",
+  "`<p>First cut out the centre rectangle, in one piece: <strong>47.5 × 23 cm</strong>. The scissors follow the dotted line: one side, the bottom, then the other side. Cut cleanly, on the straight grain.</p><p>You then work on this single piece, laid flat on the table: it is easier to measure and draw straight than on the large fabric.</p><p>Keep the rectangle the same way round as on the plan: the top stays at the top.</p>`"
+ ],
+ [
+  "\"Rectangle du centre : 47,5 × 23\"",
+  "\"Centre rectangle: 47.5 × 23\""
+ ],
+ [
+  "\"Rien n’est encore tracé dessus\"",
+  "\"Nothing is drawn on it yet\""
+ ],
+ [
+  "\"Tracer les lignes de coupe\"",
+  "\"Draw the cutting lines\""
+ ],
+ [
+  "`<p>Pose le rectangle à plat, endroit vers toi. Avec la latte et la craie, trace d’abord les lignes de coupe, <strong>en pointillé</strong> pour ne pas les confondre avec les autres.</p><p>Quatre lignes dans la hauteur séparent les cinq bandes : à 8, 18,5, 29 et 39,5 cm du bord gauche. Une ligne en travers, à 9 cm du haut, sépare les pièces courtes, en haut, des pièces longues, en bas.</p><p>On ne coupe pas encore : tous les traits se font d’abord sur le rectangle entier.</p>`",
+  "`<p>Lay the rectangle flat, right side facing you. With the ruler and the chalk, first draw the cutting lines, <strong>dotted</strong> so as not to confuse them with the others.</p><p>Four lines down the height separate the five strips: at 8, 18.5, 29 and 39.5 cm from the left edge. One line across, 9 cm from the top, separates the short pieces, at the top, from the long pieces, at the bottom.</p><p>Nothing is cut yet: all the lines are first drawn on the whole rectangle.</p>`"
+ ],
+ [
+  "\"Largeurs : 8 · 10,5 · 10,5 · 10,5 · 8 = 47,5\"",
+  "\"Widths: 8 · 10.5 · 10.5 · 10.5 · 8 = 47.5\""
+ ],
+ [
+  "\"Hauteurs : 9 (pièces courtes) · 14 (pièces longues)\"",
+  "\"Heights: 9 (short pieces) · 14 (long pieces)\""
+ ],
+ [
+  "\"Pointillé = ligne de coupe\"",
+  "\"Dotted = cutting line\""
+ ],
+ [
+  "\"Tracer les traits dans la hauteur\"",
+  "\"Draw the lines down the height\""
+ ],
+ [
+  "`<p>Trace maintenant les traits pleins, <strong>d’un bord à l’autre du rectangle</strong> : la latte ne s’arrête pas à la ligne de coupe.</p><p>Dans chaque bande : un trait à 1 cm de chaque bord, puis un autre 2,5 cm plus loin. Une exception : sur les bandes 1 et 5, le bord extérieur ne reçoit que le trait à 1 cm.</p>`",
+  "`<p>Now draw the solid lines, <strong>from one edge of the rectangle to the other</strong>: the ruler does not stop at the cutting line.</p><p>In each strip: one line 1 cm from each edge, then another 2.5 cm further in. One exception: on strips 1 and 5, the outer edge only gets the line at 1 cm.</p>`"
+ ],
+ [
+  "\"Bandes 2, 3, 4 : 1 · 2,5 · 3,5 · 2,5 · 1 = 10,5\"",
+  "\"Strips 2, 3, 4: 1 · 2.5 · 3.5 · 2.5 · 1 = 10.5\""
+ ],
+ [
+  "\"Bande 1 : 1 · 3,5 · 2,5 · 1 = 8\"",
+  "\"Strip 1: 1 · 3.5 · 2.5 · 1 = 8\""
+ ],
+ [
+  "\"Bande 5 : 1 · 2,5 · 3,5 · 1 = 8\"",
+  "\"Strip 5: 1 · 2.5 · 3.5 · 1 = 8\""
+ ],
+ [
+  "\"18 traits, chacun sur les 23 cm de haut\"",
+  "\"18 lines, each over the full 23 cm of height\""
+ ],
+ [
+  "\"Tracer les traits en travers\"",
+  "\"Draw the lines across\""
+ ],
+ [
+  "`<p>Six traits, d’un bord à l’autre du rectangle : à 1 cm du haut et à 1 cm du bas, puis de chaque côté de la ligne de coupe, à 1 cm et à 3,5 cm d’elle.</p><p>La coupe est à la même hauteur partout : chaque trait sert aux cinq bandes, d’un seul coup de latte.</p>`",
+  "`<p>Six lines, from one edge of the rectangle to the other: 1 cm from the top and 1 cm from the bottom, then on each side of the cutting line, 1 cm and 3.5 cm from it.</p><p>The cut is at the same height everywhere: each line serves all five strips, in a single stroke along the ruler.</p>`"
+ ],
+ [
+  "\"Depuis le haut : 1 · 4,5 · 2,5 · 1 · coupe · 1 · 2,5 · 9,5 · 1 = 23\"",
+  "\"From the top: 1 · 4.5 · 2.5 · 1 · cut · 1 · 2.5 · 9.5 · 1 = 23\""
+ ],
+ [
+  "\"Traits à 1 · 5,5 · 8 · 10 · 12,5 · 22 cm du haut\"",
+  "\"Lines at 1 · 5.5 · 8 · 10 · 12.5 · 22 cm from the top\""
+ ],
+ [
+  "\"Écrire les noms, lire les traits\"",
+  "\"Write the names, read the lines\""
+ ],
+ [
+  "`<p>Écris le nom de chaque pièce. Sur les bandes 2 et 4, écris-le <strong>tête en bas</strong> : dans le rectangle, ces deux bandes sont à l’envers, pièce courte en haut. Elles feront un demi-tour après la coupe, et leur pièce longue passera en haut.</p><p>Tous les traits sont à la craie, mais ils n’ont pas le même rôle. Les couleurs le montrent. <strong>Pointillé</strong> : on coupe ici. <strong>Bleu</strong> : on plie ici, 1 cm vers l’envers. <strong>Rouge</strong> : on coud ici, c’est la première couture de la digue. <strong>Jaune</strong> : repère ; un bord plié, ou le cadre, viendra se poser dessus.</p><p>Un même trait change parfois de rôle d’une bande à l’autre : c’est toujours la pièce qui recouvre qui se plie.</p>`",
+  "`<p>Write the name of each piece. On strips 2 and 4, write it <strong>upside down</strong>: in the rectangle, these two strips are the wrong way up, short piece at the top. They will make a half-turn after cutting, and their long piece will then be at the top.</p><p>All the lines are in chalk, but they do not have the same role. The colours show it. <strong>Dotted</strong>: cut here. <strong>Blue</strong>: fold here, 1 cm towards the wrong side. <strong>Red</strong>: sew here, this is the first seam of the dike. <strong>Yellow</strong>: guide line; a folded edge, or the frame, will come to rest on it.</p><p>The same line sometimes changes role from one strip to the next: it is always the covering piece that is folded.</p>`"
+ ],
+ [
+  "\"Pointillé : coupe\"",
+  "\"Dotted: cut\""
+ ],
+ [
+  "\"Bleu : pli de 1 cm\"",
+  "\"Blue: 1 cm fold\""
+ ],
+ [
+  "\"Rouge : première couture\"",
+  "\"Red: first seam\""
+ ],
+ [
+  "\"Jaune : repère (bord plié, ou cadre)\"",
+  "\"Yellow: guide line (folded edge, or frame)\""
+ ],
+ [
+  "\"Couper, bande par bande\"",
+  "\"Cut, strip by strip\""
+ ],
+ [
+  "`<p>Coupe d’abord les quatre pointillés de la hauteur : tu obtiens les cinq bandes. Coupe ensuite chaque bande en deux sur son pointillé en travers, et épingle tout de suite ses deux pièces ensemble : les traits restent lisibles et les pièces ne se mélangent pas.</p><p>Fais faire un demi-tour aux bandes 2 et 4 : leur pièce longue passe en haut, et les noms se lisent à l’endroit.</p><p>Coupe au milieu du trait, d’un geste net.</p>`",
+  "`<p>First cut the four dotted lines down the height: you get the five strips. Then cut each strip in two along its dotted line across, and pin its two pieces together straight away: the lines stay readable and the pieces do not get mixed up.</p><p>Give strips 2 and 4 a half-turn: their long piece goes to the top, and the names read the right way up.</p><p>Cut in the middle of the line, in one clean stroke.</p>`"
+ ],
+ [
+  "\"4 coupes dans la hauteur, puis 5 en travers\"",
+  "\"4 cuts down the height, then 5 across\""
+ ],
+ [
+  "\"Bandes 2 et 4 : un demi-tour\"",
+  "\"Strips 2 and 4: a half-turn\""
+ ],
+ [
+  "\"Bandes 2, 3, 4 : 10,5 de large · bandes 1 et 5 : 8\"",
+  "\"Strips 2, 3, 4: 10.5 wide · strips 1 and 5: 8\""
+ ],
+ [
+  "\"Les cinq bandes, prêtes à coudre\"",
+  "\"The five strips, ready to sew\""
+ ],
+ [
+  "`<p>Les traits disent déjà tout : chaque pli tombera sur un trait bleu, chaque première couture suivra un trait rouge, chaque bord plié viendra se poser sur un trait jaune.</p><p>Sur les bandes 1, 3 et 5, la pièce courte est en haut ; sur les bandes 2 et 4, c’est la longue. La bande du centre recouvrira ses deux voisines ; les bandes 2 et 4 recouvriront les bandes 1 et 5.</p>`",
+  "`<p>The lines already say everything: each fold will fall on a blue line, each first seam will follow a red line, each folded edge will come to rest on a yellow line.</p><p>On strips 1, 3 and 5, the short piece is at the top; on strips 2 and 4, it is the long one. The centre strip will cover its two neighbours; strips 2 and 4 will cover strips 1 and 5.</p>`"
+ ],
+ [
+  "\"Entre deux pièces : 1 · 2,5 de chaque côté de la coupe\"",
+  "\"Between two pieces: 1 · 2.5 on each side of the cut\""
+ ],
+ [
+  "\"Largeurs : 8 + 10,5 + 10,5 + 10,5 + 8 = 47,5\"",
+  "\"Widths: 8 + 10.5 + 10.5 + 10.5 + 8 = 47.5\""
+ ],
+ [
+  "`Tissu : ${FW} × ${FH} cm, pochette comprise`",
+  "`Fabric: ${FW} × ${FH} cm, case included`"
+ ],
+ [
+  "\"Petit carré F\"",
+  "\"Small square F\""
+ ],
+ [
+  "\" : 4 × 4 cm\"",
+  "\": 4 × 4 cm\""
+ ],
+ [
+  "\"pochette 30 × 30\"",
+  "\"case 30 × 30\""
+ ],
+ [
+  "\"chute\"",
+  "\"offcut\""
+ ],
+ [
+  "\"F : 4 × 4\"",
+  "\"F: 4 × 4\""
+ ],
+ [
+  "\"Pochette : 30 × 30 cm\"",
+  "\"Case: 30 × 30 cm\""
+ ],
+ [
+  "\"Soie blanche : 30 × 50 cm\"",
+  "\"White silk: 30 × 50 cm\""
+ ],
+ [
+  "\"Soie de la pochette : 30 × 30 cm\"",
+  "\"Silk for the case: 30 × 30 cm\""
+ ],
+ [
+  "\"Soie du dos : 20 × 30 cm\"",
+  "\"Silk for the back: 20 × 30 cm\""
+ ],
+ [
+  "\"soie de la pochette\"",
+  "\"silk for the case\""
+ ],
+ [
+  "\"soie du dos\"",
+  "\"silk for the back\""
+ ],
+ [
+  "`${nm} : ${h} × ${nf(w)} cm`",
+  "`${nm}: ${h} × ${nf(w)} cm`"
+ ],
+ [
+  "\"Trait de pli : on replie 1 cm vers l’envers\"",
+  "\"Fold line: 1 cm is folded towards the wrong side\""
+ ],
+ [
+  "\"Trait de couture : la première couture suit ce trait\"",
+  "\"Seam line: the first seam follows this line\""
+ ],
+ [
+  "\"Repère : un bord plié, ou le cadre, viendra se poser ici\"",
+  "\"Guide line: a folded edge, or the frame, will come to rest here\""
+ ],
+ [
+  "\"centre 47,5 × 23\"",
+  "\"centre 47.5 × 23\""
+ ],
+ [
+  "\"soie blanche\"",
+  "\"white silk\""
+ ],
+ [
+  "\"le rectangle du centre : une seule pièce, rien de tracé\"",
+  "\"the centre rectangle: a single piece, nothing drawn\""
+ ],
+ [
+  "\"chaque trait va d’un bord à l’autre\"",
+  "\"each line runs from one edge to the other\""
+ ],
+ [
+  "\"bande 2 : tête en bas\"",
+  "\"strip 2: upside down\""
+ ],
+ [
+  "\"bande 4 : tête en bas\"",
+  "\"strip 4: upside down\""
+ ],
+ [
+  "\"bandes 2 et 4 : un demi-tour, la pièce longue en haut\"",
+  "\"strips 2 and 4: a half-turn, long piece at the top\""
+ ],
+ [
+  "\"bande \"",
+  "\"strip \""
+ ],
+ [
+  "\"Le milieu du plan, de près\"",
+  "\"The middle of the plan, close up\""
+ ],
+ [
+  "`<p>Sous le rectangle du centre, à droite des deux bretelles, il reste une colonne de <strong>30 cm de large</strong>. Trois choses s’y rangent.</p><p>La <strong>pochette</strong> : un carré de 30 × 30 cm, juste sous le rectangle du centre.</p><p>Dessous, côte à côte : la <strong>pièce du cou</strong>, 22 cm de large sur 21 de haut, et les <strong>quatre petits carrés F</strong>, de 4 × 4 cm chacun, rangés deux par deux dans un carré de 8 × 8. En largeur : 22 + 4 + 4 = 30.</p><p>Tout le bas de la colonne est une chute de 30 × 51 cm.</p>`",
+  "`<p>Under the centre rectangle, to the right of the two straps, a column <strong>30 cm wide</strong> is left. Three things fit in it.</p><p>The <strong>case</strong>: a square of 30 × 30 cm, just under the centre rectangle.</p><p>Below, side by side: the <strong>neck piece</strong>, 22 cm wide by 21 high, and the <strong>four small squares F</strong>, 4 × 4 cm each, arranged two by two in a square of 8 × 8. Across the width: 22 + 4 + 4 = 30.</p><p>The whole bottom of the column is an offcut of 30 × 51 cm.</p>`"
+ ],
+ [
+  "\"Pochette : 30 × 30\"",
+  "\"Case: 30 × 30\""
+ ],
+ [
+  "\"Pièce du cou : 22 de large × 21 de haut\"",
+  "\"Neck piece: 22 wide × 21 high\""
+ ],
+ [
+  "\"Petits carrés F : 4 × 4, quatre fois\"",
+  "\"Small squares F: 4 × 4, four of them\""
+ ],
+ [
+  "\"Largeur : 22 + 4 + 4 = 30\"",
+  "\"Width: 22 + 4 + 4 = 30\""
+ ],
+ [
+  "\"pochette\"",
+  "\"case\""
+ ],
+ [
+  "\"4 carrés F\"",
+  "\"4 F squares\""
+ ],
+ [
+  "\"Envers de la couture : des points plus longs, qui se chevauchent\"",
+  "\"Back of the seam: longer stitches, which overlap\""
+ ],
+ [
+  "\"Le fer : il marque le pli avant la deuxième couture\"",
+  "\"The iron: it sets the fold before the second seam\""
+ ],
+ [
+  "`<p>Elles arrivent de la coupe avec tout ce qui y a été tracé et écrit : leur nom, et les traits, dont la couleur dit le rôle. Il n’y a rien à retracer.</p>`",
+  "`<p>They come from the cutting with everything that was drawn and written there: their name, and the lines, whose colour tells their role. There is nothing to redraw.</p>`"
+ ],
+ [
+  "\"Les traits qui servent ici\"",
+  "\"The lines used here\""
+ ],
+ [
+  "`<p>Pour coudre ${t} sur ${b}, quatre traits comptent. Les autres pâlissent : ils serviront plus tard, pour assembler les bandes et poser le cadre.</p><p>Sur ${t} : le trait <strong>bleu</strong>, à 1 cm du bas, est le pli. Le trait <strong>rouge</strong>, 2,5 cm plus haut, est la couture.</p><p>Sur ${b} : le trait <strong>rouge</strong>, à 1 cm du haut, est la couture. Le trait <strong>jaune</strong>, 2,5 cm plus bas, est le repère : le pli viendra s’y poser.</p>`",
+  "`<p>To sew ${t} onto ${b}, four lines matter. The others fade: they will be used later, to join the strips and lay the frame.</p><p>On ${t}: the <strong>blue</strong> line, 1 cm from the bottom, is the fold. The <strong>red</strong> line, 2.5 cm higher, is the seam.</p><p>On ${b}: the <strong>red</strong> line, 1 cm from the top, is the seam. The <strong>yellow</strong> line, 2.5 cm lower, is the guide: the fold will come to rest on it.</p>`"
+ ],
+ [
+  "`<p>Retourne ${b} et tourne-le tête en bas. Pose ${t} dessus, endroit vers toi, <strong>sans rien plier</strong> : le bas de ${t} reste à plat. Les deux envers se touchent.</p><p>Le trait <strong>rouge</strong> de ${t} vient exactement au-dessus du trait <strong>rouge</strong> de ${b}. Celui de ${b} est maintenant dessous, côté table.</p>`",
+  "`<p>Turn ${b} over and upside down. Lay ${t} on it, right side facing you, <strong>without folding anything</strong>: the bottom of ${t} stays flat. The two wrong sides touch.</p><p>The <strong>red</strong> line of ${t} falls exactly above the <strong>red</strong> line of ${b}. The one on ${b} is now underneath, against the table.</p>`"
+ ],
+ [
+  "`<p>${b} est plus court que ${t} : il est entièrement caché derrière.</p>`",
+  "`<p>${b} is shorter than ${t}: it is entirely hidden behind.</p>`"
+ ],
+ [
+  "\"Épingler à travers les deux traits rouges\"",
+  "\"Pin through the two red lines\""
+ ],
+ [
+  "`<p>Pique chaque épingle sur le trait rouge de ${t}, fais-la passer sous les deux tissus et ressortir sur ce même trait.</p><p>Retourne l’ouvrage pour contrôler : au dos, l’épingle doit courir sur le trait rouge de ${b}. La petite fenêtre montre ce dos. Si l’épingle s’écarte du trait, déplace ${b} et repique.</p>`",
+  "`<p>Push each pin in on the red line of ${t}, pass it under both fabrics and bring it out on the same line.</p><p>Turn the work over to check: on the back, the pin must run along the red line of ${b}. The small window shows this back. If the pin strays from the line, move ${b} and pin again.</p>`"
+ ],
+ [
+  "\"Trois épingles, d’un bord à l’autre\"",
+  "\"Three pins, from one edge to the other\""
+ ],
+ [
+  "\"Dessus : trait rouge de \"",
+  "\"Top: red line of \""
+ ],
+ [
+  "\"Dos : trait rouge de \"",
+  "\"Back: red line of \""
+ ],
+ [
+  "\"Première couture, sur le trait rouge\"",
+  "\"First seam, on the red line\""
+ ],
+ [
+  "`<p>Couds sur le trait rouge au point de rakusu, à travers les deux tissus. Un droitier coud de droite à gauche.</p>`",
+  "`<p>Sew on the red line in rakusu stitch, through both fabrics. A right-handed person sews from right to left.</p>`"
+ ],
+ [
+  "`<p>Retire chaque épingle juste avant que l’aiguille l’atteigne. Regarde le dos de temps en temps : les points doivent rester sur le trait rouge de ${b}.</p>`",
+  "`<p>Take out each pin just before the needle reaches it. Look at the back from time to time: the stitches must stay on the red line of ${b}.</p>`"
+ ],
+ [
+  "`<p>Le bas de ${t} n’est pas encore plié : il recouvre pour l’instant le trait jaune de ${b}.</p>`",
+  "`<p>The bottom of ${t} is not folded yet: for now it covers the yellow line of ${b}.</p>`"
+ ],
+ [
+  "\"Sous la couture : 3,5 cm de \"",
+  "\"Under the seam: 3.5 cm of \""
+ ],
+ [
+  "\", encore à plat\"",
+  "\", still flat\""
+ ],
+ [
+  "\"Derrière : marge de \"",
+  "\"Behind: allowance of \""
+ ],
+ [
+  "\", puis \"",
+  "\", then \""
+ ],
+ [
+  "\"Plier 1 cm au fer, sur le trait bleu\"",
+  "\"Fold 1 cm with the iron, on the blue line\""
+ ],
+ [
+  "`<p>Repasse les deux pièces bien à plat. Tire légèrement ${b} vers le bas : il ne doit pas rester de bulle sous la digue.</p><p>Replie le centimètre du bas de ${t} vers l’envers, sur son trait <strong>bleu</strong>, et marque le pli au fer. Le bord plié tombe exactement sur le trait <strong>jaune</strong> de ${b}.</p>`",
+  "`<p>Iron both pieces quite flat. Pull ${b} gently downwards: no bubble must remain under the dike.</p><p>Fold the bottom centimetre of ${t} towards the wrong side, on its <strong>blue</strong> line, and set the fold with the iron. The folded edge falls exactly on the <strong>yellow</strong> line of ${b}.</p>`"
+ ],
+ [
+  "\"Le pli se fait sur le trait bleu de \"",
+  "\"The fold is made on the blue line of \""
+ ],
+ [
+  "\"Le bord plié se pose sur le trait jaune de \"",
+  "\"The folded edge rests on the yellow line of \""
+ ],
+ [
+  "`<p>Sur l’endroit, rien n’a disparu : les deux coutures et les traits de craie sont toujours là. Sur la tranche, deux fils rouges montrent où les deux lignes de points traversent les épaisseurs.</p>`",
+  "`<p>On the right side, nothing has disappeared: the two seams and the chalk lines are still there. On the edge, two red threads show where the two lines of stitches go through the layers.</p>`"
+ ],
+ [
+  "\"Ligne de points : elle traverse toutes les épaisseurs\"",
+  "\"Line of stitches: it goes through all the layers\""
+ ],
+ [
+  "\"le pli tombe sur le trait jaune\"",
+  "\"the fold falls on the yellow line\""
+ ],
+ [
+  "\"les épingles suivent le trait rouge\"",
+  "\"the pins follow the red line\""
+ ],
+ [
+  "\"La cascade : qui recouvre qui\"",
+  "\"The cascade: which covers which\""
+ ],
+ [
+  "`<p>Avant d’assembler, regarde l’ordre. La bande du centre se pose <strong>en premier</strong> et recouvre ses deux voisines. Les bandes 2 et 4 recouvrent à leur tour les bandes 1 et 5. Chaque bande passe sous celle qui est plus près du centre : c’est une cascade, du centre vers les bords.</p><p>Deux règles pour ne jamais se tromper : <strong>les plis regardent toujours vers le bas</strong> sur les digues horizontales, et <strong>vers l’extérieur</strong> sur les digues verticales. Au centre seulement, on voit les deux plis verticaux.</p><p>Les traits de la coupe le disent déjà : le trait bleu du pli est toujours sur la bande qui recouvre, le trait jaune sur celle qui est recouverte.</p>`",
+  "`<p>Before joining, look at the order. The centre strip is laid <strong>first</strong> and covers its two neighbours. Strips 2 and 4 in turn cover strips 1 and 5. Each strip passes under the one nearer the centre: it is a cascade, from the centre to the edges.</p><p>Two rules so as never to go wrong: <strong>the folds always face downwards</strong> on the horizontal dikes, and <strong>outwards</strong> on the vertical dikes. Only at the centre do you see both vertical folds.</p><p>The lines from the cutting already say so: the blue fold line is always on the covering strip, the yellow line on the covered one.</p>`"
+ ],
+ [
+  "\"Ordre : 3 → 2 et 4 → 1 et 5\"",
+  "\"Order: 3 → 2 and 4 → 1 and 5\""
+ ],
+ [
+  "\"Digues horizontales : pli en bas\"",
+  "\"Horizontal dikes: fold at the bottom\""
+ ],
+ [
+  "\"Digues verticales : pli vers l’extérieur\"",
+  "\"Vertical dikes: fold outwards\""
+ ],
+ [
+  "`<p>Chaque bande garde ses noms et ses traits dans la hauteur, tracés à la coupe. Des traits en travers, il reste le trait rouge, sous la première couture de chaque digue, et le repère jaune du cadre, à 1 cm du haut et du bas. Les autres sont pris dans la digue.</p>`",
+  "`<p>Each strip keeps its names and its lines down the height, drawn at the cutting. Of the lines across, there remain the red line, under the first seam of each dike, and the yellow guide line of the frame, 1 cm from the top and from the bottom. The others are caught in the dike.</p>`"
+ ],
+ [
+  "`<p>Rien à tracer : les traits dans la hauteur sont là depuis la coupe.</p><p>Sur la bande du centre, de chaque côté : le trait <strong>bleu</strong>, à 1 cm du bord, est le pli. Le trait <strong>rouge</strong>, 2,5 cm plus loin, est la couture.</p><p>Sur les bandes 2 et 4, du côté du centre : le trait <strong>rouge</strong>, à 1 cm du bord, est la couture. Le trait <strong>jaune</strong>, 2,5 cm plus loin, est le repère où le pli du centre viendra se poser. De leur autre côté, elles portent à leur tour un trait bleu et un trait rouge : elles recouvriront les bandes 1 et 5.</p><p>Sur les bandes 1 et 5 : rouge et jaune du côté de leur voisine, et le repère jaune du cadre à 1 cm du bord extérieur.</p>`",
+  "`<p>Nothing to draw: the lines down the height have been there since the cutting.</p><p>On the centre strip, on each side: the <strong>blue</strong> line, 1 cm from the edge, is the fold. The <strong>red</strong> line, 2.5 cm further in, is the seam.</p><p>On strips 2 and 4, on the centre side: the <strong>red</strong> line, 1 cm from the edge, is the seam. The <strong>yellow</strong> line, 2.5 cm further in, is the guide where the fold of the centre will come to rest. On their other side, they in turn carry a blue line and a red line: they will cover strips 1 and 5.</p><p>On strips 1 and 5: red and yellow on the side of their neighbour, and the yellow guide line of the frame 1 cm from the outer edge.</p>`"
+ ],
+ [
+  "\"Bandes 2 et 4 : 1 · 2,5 · 3,5 · 2,5 · 1 = 10,5\"",
+  "\"Strips 2 and 4: 1 · 2.5 · 3.5 · 2.5 · 1 = 10.5\""
+ ],
+ [
+  "\"Bandes 1 et 5 : 1 · 3,5 · 2,5 · 1 = 8\"",
+  "\"Strips 1 and 5: 1 · 3.5 · 2.5 · 1 = 8\""
+ ],
+ [
+  "`<p>Les trois autres bandes s’écartent : on ne s’occupe que du centre et de la bande 2.</p><p>Retourne la bande 2 et glisse-la sous le centre, envers contre envers, <strong>sans plier le bord du centre</strong>.</p><p>Le trait <strong>rouge</strong> du centre vient exactement au-dessus du trait <strong>rouge</strong> de la bande 2, qui est maintenant dessous, côté table.</p><p>Vérifie la hauteur : 2,5 cm entre le bas de la digue du centre et le haut de celle de la bande 2.</p>`",
+  "`<p>The three other strips move away: we deal only with the centre and strip 2.</p><p>Turn strip 2 over and slide it under the centre, wrong sides together, <strong>without folding the edge of the centre</strong>.</p><p>The <strong>red</strong> line of the centre falls exactly above the <strong>red</strong> line of strip 2, which is now underneath, against the table.</p><p>Check the height: 2.5 cm between the bottom of the centre’s dike and the top of the dike of strip 2.</p>`"
+ ],
+ [
+  "\"La bande 2 dépasse de 1 cm au-delà du trait rouge\"",
+  "\"Strip 2 extends 1 cm beyond the red line\""
+ ],
+ [
+  "\"Trait rouge sur trait rouge\"",
+  "\"Red line on red line\""
+ ],
+ [
+  "`<p>Pique trois épingles sur le trait rouge du centre : chacune passe sous les deux tissus et ressort sur ce même trait.</p><p>Retourne l’ouvrage pour contrôler : au dos, les épingles doivent courir sur le trait rouge de la bande 2. La petite fenêtre montre ce dos. Si une épingle s’écarte du trait, déplace la bande 2 et repique.</p>`",
+  "`<p>Push three pins in on the red line of the centre: each one passes under both fabrics and comes out on the same line.</p><p>Turn the work over to check: on the back, the pins must run along the red line of strip 2. The small window shows this back. If a pin strays from the line, move strip 2 and pin again.</p>`"
+ ],
+ [
+  "\"Trois épingles, du haut en bas\"",
+  "\"Three pins, from top to bottom\""
+ ],
+ [
+  "\"Dessus : trait rouge du centre\"",
+  "\"Top: red line of the centre\""
+ ],
+ [
+  "\"Dos : trait rouge de la bande 2\"",
+  "\"Back: red line of strip 2\""
+ ],
+ [
+  "\"Première couture : sur le trait rouge\"",
+  "\"First seam: on the red line\""
+ ],
+ [
+  "`<p>Couds exactement sur le trait rouge, au point de rakusu, à travers les deux tissus, d’un bout à l’autre de la bande.</p><p>C’est la couture qui sera au bord de la digue, côté centre.</p>`",
+  "`<p>Sew exactly on the red line, in rakusu stitch, through both fabrics, from one end of the strip to the other.</p><p>This seam will be at the edge of the dike, on the centre side.</p>`"
+ ],
+ [
+  "`<p>Retire chaque épingle juste avant que l’aiguille l’atteigne. Au dos, les points suivent le trait rouge de la bande 2.</p>`",
+  "`<p>Take out each pin just before the needle reaches it. On the back, the stitches follow the red line of strip 2.</p>`"
+ ],
+ [
+  "\"Où : sur le trait rouge du centre, à 3,5 cm de son bord\"",
+  "\"Where: on the red line of the centre, 3.5 cm from its edge\""
+ ],
+ [
+  "`<p>Le bord du centre n’est pas encore plié : il recouvre pour l’instant le trait jaune de la bande 2.</p>`",
+  "`<p>The edge of the centre is not folded yet: for now it covers the yellow line of strip 2.</p>`"
+ ],
+ [
+  "\"Sur la bande 2 : 3,5 cm du centre, encore à plat\"",
+  "\"On strip 2: 3.5 cm of the centre, still flat\""
+ ],
+ [
+  "\"Plier 1 cm du centre au fer, sur le trait bleu\"",
+  "\"Fold 1 cm of the centre with the iron, on the blue line\""
+ ],
+ [
+  "`<p>Repasse à plat, en tirant légèrement la bande 2 vers la gauche pour chasser les bulles.</p><p>Replie le premier centimètre du centre vers l’envers, sur son trait <strong>bleu</strong>, et marque le pli au fer. Le bord plié tombe sur le trait <strong>jaune</strong> de la bande 2. Le pli emporte le bout de la digue horizontale.</p>`",
+  "`<p>Iron flat, pulling strip 2 gently to the left to chase out the bubbles.</p><p>Fold the first centimetre of the centre towards the wrong side, on its <strong>blue</strong> line, and set the fold with the iron. The folded edge falls on the <strong>yellow</strong> line of strip 2. The fold takes the end of the horizontal dike with it.</p>`"
+ ],
+ [
+  "\"Le pli se fait sur le trait bleu du centre\"",
+  "\"The fold is made on the blue line of the centre\""
+ ],
+ [
+  "\"Le bord plié se pose sur le trait jaune de la bande 2\"",
+  "\"The folded edge rests on the yellow line of strip 2\""
+ ],
+ [
+  "\"À droite : glisser la bande 4 sous le centre\"",
+  "\"On the right: slide strip 4 under the centre\""
+ ],
+ [
+  "`<p>Les mêmes gestes de l’autre côté du centre, dans le même ordre, deux fois plus vite. La bande 2 reste cousue à gauche pendant ce temps.</p><p>Retourne la bande 4 et glisse-la sous le centre, envers contre envers, sans plier le bord du centre. Trait rouge sur trait rouge.</p><p>Elle passe sous tout l’ouvrage, bande 2 comprise : vue de dessus, on ne la voit plus. La petite fenêtre montre le dos.</p>`",
+  "`<p>The same gestures on the other side of the centre, in the same order, twice as fast. Strip 2 stays sewn on the left meanwhile.</p><p>Turn strip 4 over and slide it under the centre, wrong sides together, without folding the edge of the centre. Red line on red line.</p><p>It passes under the whole work, strip 2 included: seen from above, it can no longer be seen. The small window shows the back.</p>`"
+ ],
+ [
+  "\"La bande 4 dépasse de 1 cm au-delà du trait rouge\"",
+  "\"Strip 4 extends 1 cm beyond the red line\""
+ ],
+ [
+  "\"À droite : épingler sur les traits rouges\"",
+  "\"On the right: pin on the red lines\""
+ ],
+ [
+  "`<p>Trois épingles sur le trait rouge du centre. Au dos, elles courent sur le trait rouge de la bande 4 : la petite fenêtre le montre.</p>`",
+  "`<p>Three pins on the red line of the centre. On the back, they run along the red line of strip 4: the small window shows it.</p>`"
+ ],
+ [
+  "\"Dos : trait rouge de la bande 4\"",
+  "\"Back: red line of strip 4\""
+ ],
+ [
+  "\"À droite : première couture\"",
+  "\"On the right: first seam\""
+ ],
+ [
+  "`<p>Couds sur le trait rouge, d’un bout à l’autre de la bande, en retirant les épingles à mesure.</p>`",
+  "`<p>Sew on the red line, from one end of the strip to the other, taking out the pins as you go.</p>`"
+ ],
+ [
+  "\"À droite : rabattre la bande 4\"",
+  "\"On the right: fold strip 4 back\""
+ ],
+ [
+  "`<p>Tire la bande 4 par-derrière et rabats-la vers la droite : son endroit redevient visible. Sa marge de 1 cm reste couchée sous la digue.</p>`",
+  "`<p>Pull strip 4 from behind and fold it back to the right: its right side shows again. Its 1 cm allowance stays lying under the dike.</p>`"
+ ],
+ [
+  "\"Sur la bande 4 : 3,5 cm du centre, encore à plat\"",
+  "\"On strip 4: 3.5 cm of the centre, still flat\""
+ ],
+ [
+  "\"À droite : plier 1 cm au fer\"",
+  "\"On the right: fold 1 cm with the iron\""
+ ],
+ [
+  "`<p>Repasse à plat, puis replie le centimètre du bord du centre vers l’envers, sur son trait bleu, au fer. Le pli tombe sur le trait jaune de la bande 4.</p>`",
+  "`<p>Iron flat, then fold the centimetre at the edge of the centre towards the wrong side, on its blue line, with the iron. The fold falls on the yellow line of strip 4.</p>`"
+ ],
+ [
+  "\"Le bord plié se pose sur le trait jaune de la bande 4\"",
+  "\"The folded edge rests on the yellow line of strip 4\""
+ ],
+ [
+  "\"À droite : deuxième couture\"",
+  "\"On the right: second seam\""
+ ],
+ [
+  "`<p>Couds le bord plié du centre sur la bande 4, à 1 ou 2 mm du pli. Les deux digues verticales du centre sont faites.</p>`",
+  "`<p>Sew the folded edge of the centre onto strip 4, 1 or 2 mm from the fold. The two vertical dikes of the centre are done.</p>`"
+ ],
+ [
+  "\"Bandes 1 et 5 : les glisser sous les bandes 2 et 4\"",
+  "\"Strips 1 and 5: slide them under strips 2 and 4\""
+ ],
+ [
+  "`<p>Dernier raccord, des deux côtés à la fois et toujours en accéléré : les gestes sont ceux du premier raccord.</p><p>Les bandes 2 et 4 recouvrent à leur tour les bandes 1 et 5 : leur bord libre porte déjà son trait bleu et son trait rouge.</p><p>Retourne la bande 1 et glisse-la sous la bande 2, envers contre envers, sans plier le bord de la bande 2. Fais de même avec la bande 5, sous la bande 4. Trait rouge sur trait rouge. La petite fenêtre montre le dos.</p>`",
+  "`<p>Last join, on both sides at once and still speeded up: the gestures are those of the first join.</p><p>Strips 2 and 4 in turn cover strips 1 and 5: their free edge already carries its blue line and its red line.</p><p>Turn strip 1 over and slide it under strip 2, wrong sides together, without folding the edge of strip 2. Do the same with strip 5, under strip 4. Red line on red line. The small window shows the back.</p>`"
+ ],
+ [
+  "\"Les bandes 1 et 5 dépassent de 1 cm au-delà du trait rouge\"",
+  "\"Strips 1 and 5 extend 1 cm beyond the red line\""
+ ],
+ [
+  "\"Bandes 1 et 5 : épingler sur les traits rouges\"",
+  "\"Strips 1 and 5: pin on the red lines\""
+ ],
+ [
+  "`<p>Trois épingles de chaque côté, sur le trait rouge des bandes 2 et 4. Au dos, elles courent sur le trait rouge des bandes 1 et 5 : la petite fenêtre le montre.</p>`",
+  "`<p>Three pins on each side, on the red line of strips 2 and 4. On the back, they run along the red line of strips 1 and 5: the small window shows it.</p>`"
+ ],
+ [
+  "\"Dessus : trait rouge des bandes 2 et 4\"",
+  "\"Top: red line of strips 2 and 4\""
+ ],
+ [
+  "\"Dos : trait rouge des bandes 1 et 5\"",
+  "\"Back: red line of strips 1 and 5\""
+ ],
+ [
+  "\"Bandes 1 et 5 : première couture\"",
+  "\"Strips 1 and 5: first seam\""
+ ],
+ [
+  "`<p>Couds sur le trait rouge des bandes 2 et 4, d’un bout à l’autre, en retirant les épingles à mesure.</p>`",
+  "`<p>Sew on the red line of strips 2 and 4, from one end to the other, taking out the pins as you go.</p>`"
+ ],
+ [
+  "\"Où : sur le trait rouge des bandes 2 et 4, à 3,5 cm de leur bord\"",
+  "\"Where: on the red line of strips 2 and 4, 3.5 cm from their edge\""
+ ],
+ [
+  "\"Bandes 1 et 5 : rabattre\"",
+  "\"Strips 1 and 5: fold back\""
+ ],
+ [
+  "`<p>Tire les bandes 1 et 5 par-derrière et rabats-les vers l’extérieur : leur endroit redevient visible. Leur marge de 1 cm reste couchée sous la digue.</p>`",
+  "`<p>Pull strips 1 and 5 from behind and fold them back outwards: their right side shows again. Their 1 cm allowance stays lying under the dike.</p>`"
+ ],
+ [
+  "\"Sur les bandes 1 et 5 : 3,5 cm des bandes 2 et 4, encore à plat\"",
+  "\"On strips 1 and 5: 3.5 cm of strips 2 and 4, still flat\""
+ ],
+ [
+  "\"Bandes 1 et 5 : plier 1 cm au fer\"",
+  "\"Strips 1 and 5: fold 1 cm with the iron\""
+ ],
+ [
+  "`<p>Repasse à plat, puis replie le centimètre du bord des bandes 2 et 4 vers l’envers, sur leur trait bleu, au fer. Le pli tombe sur le trait jaune des bandes 1 et 5.</p>`",
+  "`<p>Iron flat, then fold the centimetre at the edge of strips 2 and 4 towards the wrong side, on their blue line, with the iron. The fold falls on the yellow line of strips 1 and 5.</p>`"
+ ],
+ [
+  "\"Le bord plié se pose sur le trait jaune des bandes 1 et 5\"",
+  "\"The folded edge rests on the yellow line of strips 1 and 5\""
+ ],
+ [
+  "\"Bandes 1 et 5 : deuxième couture\"",
+  "\"Strips 1 and 5: second seam\""
+ ],
+ [
+  "`<p>Couds le bord plié des bandes 2 et 4 sur les bandes 1 et 5, à 1 ou 2 mm du pli. Les quatre digues verticales sont faites : les cinq bandes ne font plus qu’un seul morceau.</p>`",
+  "`<p>Sew the folded edge of strips 2 and 4 onto strips 1 and 5, 1 or 2 mm from the fold. The four vertical dikes are done: the five strips are now a single piece.</p>`"
+ ],
+ [
+  "\"Vérifier la place du cadre\"",
+  "\"Check the place of the frame\""
+ ],
+ [
+  "`<p>Le centre doit mesurer <strong>27,5 × 16,5 cm</strong>. Les repères jaunes tracés à la coupe forment maintenant ce rectangle : à 1 cm du haut et du bas de chaque bande, et à 1 cm du bord extérieur des bandes 1 et 5.</p><p>Vérifie-le à la latte, et repasse le trait là où les repères ne tombent pas en face. Il reste 1 cm de marge tout autour, soit 29,5 × 18,5 cm en tout. Le cadre viendra se poser sur ce trait.</p><p>« Voir l’envers » montre les parties cachées de chaque bande.</p>`",
+  "`<p>The centre must measure <strong>27.5 × 16.5 cm</strong>. The yellow guide lines drawn at the cutting now form this rectangle: 1 cm from the top and from the bottom of each strip, and 1 cm from the outer edge of strips 1 and 5.</p><p>Check it with the ruler, and redraw the line where the guides do not meet. A 1 cm allowance remains all round, 29.5 × 18.5 cm in all. The frame will be laid on this line.</p><p>“Show the back” reveals the hidden parts of each strip.</p>`"
+ ],
+ [
+  "\"En coupe : la cascade des cinq bandes\"",
+  "\"In section: the cascade of the five strips\""
+ ],
+ [
+  "`<p>Le centre est coupé à l’horizontale et vu par la tranche, épaisseur très grossie. On lit la cascade : le centre devant, les bandes 2 et 4 dessous, les bandes 1 et 5 tout au fond.</p><p>Dans chaque digue verticale, de l’avant vers l’arrière : la bande du dessus, son ourlet de 1 cm, la marge de 1 cm de la bande du dessous, puis la bande du dessous. Deux lignes de points traversent : la première sur le trait rouge, la deuxième au ras du pli. Entre elles, la digue reste creuse : c’est une petite poche ouverte en haut et en bas.</p>`",
+  "`<p>The centre is cut horizontally and seen edge-on, thickness greatly enlarged. The cascade can be read: the centre in front, strips 2 and 4 underneath, strips 1 and 5 right at the back.</p><p>In each vertical dike, from front to back: the strip on top, its 1 cm hem, the 1 cm allowance of the strip underneath, then the strip underneath. Two lines of stitches go through: the first on the red line, the second right at the fold. Between them, the dike stays hollow: it is a small pocket open at the top and at the bottom.</p>`"
+ ],
+ [
+  "\"Digue : 2,5 de large\"",
+  "\"Dike: 2.5 wide\""
+ ],
+ [
+  "\"Ourlet et marge : 1 + 1, cachés dans la digue\"",
+  "\"Hem and allowance: 1 + 1, hidden in the dike\""
+ ],
+ [
+  "\"Épaisseur affichée très grossie\"",
+  "\"Thickness shown greatly enlarged\""
+ ],
+ [
+  "`Bande ${b.id} : pièce du haut`",
+  "`Strip ${b.id}: top piece`"
+ ],
+ [
+  "`Bande ${b.id} : digue horizontale, pli en bas`",
+  "`Strip ${b.id}: horizontal dike, fold at the bottom`"
+ ],
+ [
+  "`Bande ${b.id} : pièce du bas`",
+  "`Strip ${b.id}: bottom piece`"
+ ],
+ [
+  "\"Tissu vu par la tranche\"",
+  "\"Fabric seen edge-on\""
+ ],
+ [
+  "\"Ligne de points qui traverse toutes les couches\"",
+  "\"Line of stitches going through all the layers\""
+ ],
+ [
+  "\"1. le centre, en premier\"",
+  "\"1. the centre, first\""
+ ],
+ [
+  "\"2. bande 2 dessous\"",
+  "\"2. strip 2 underneath\""
+ ],
+ [
+  "\"2. bande 4 dessous\"",
+  "\"2. strip 4 underneath\""
+ ],
+ [
+  "\"3. bande 1\"",
+  "\"3. strip 1\""
+ ],
+ [
+  "\"3. bande 5\"",
+  "\"3. strip 5\""
+ ],
+ [
+  "\"chevrons jaunes : sens du pli\"",
+  "\"yellow chevrons: direction of the fold\""
+ ],
+ [
+  "\"centre (bande 3)\"",
+  "\"centre (strip 3)\""
+ ],
+ [
+  "\"bande 2\"",
+  "\"strip 2\""
+ ],
+ [
+  "\"bande 4\"",
+  "\"strip 4\""
+ ],
+ [
+  "\"bande 1\"",
+  "\"strip 1\""
+ ],
+ [
+  "\"bande 5\"",
+  "\"strip 5\""
+ ],
+ [
+  "\"ourlet, puis marge, dans la digue\"",
+  "\"hem, then allowance, in the dike\""
+ ],
+ [
+  "\"rouge : les deux lignes de points\"",
+  "\"red: the two lines of stitches\""
+ ],
+ [
+  "\"trait rouge sur trait rouge\"",
+  "\"red line on red line\""
+ ],
+ [
+  "\"bande 2 retournée : on voit son envers\"",
+  "\"strip 2 turned over: its wrong side shows\""
+ ],
+ [
+  "\"1re couture : sur le trait rouge\"",
+  "\"1st seam: on the red line\""
+ ],
+ [
+  "\"la bande 4 est dessous : la petite fenêtre la montre\"",
+  "\"strip 4 is underneath: the small window shows it\""
+ ],
+ [
+  "\"trait rouge sur trait rouge, des deux côtés\"",
+  "\"red line on red line, on both sides\""
+ ],
+ [
+  "\"bandes 1 et 5 dessous : voir la petite fenêtre\"",
+  "\"strips 1 and 5 underneath: see the small window\""
+ ],
+ [
+  "\"les épingles suivent les traits rouges\"",
+  "\"the pins follow the red lines\""
+ ],
+ [
+  "\"Poser le cadre sur le repère jaune\"",
+  "\"Lay the frame on the yellow guide line\""
+ ],
+ [
+  "`<p>Le cadre est <strong>une seule bande</strong> de tissu, qui fait tout le tour du centre. Elle est pliée en deux dans sa longueur et se pose à cheval sur le bord du centre : une moitié se voit devant, l’autre derrière.</p>`",
+  "`<p>The frame is <strong>a single strip</strong> of fabric that runs all the way round the centre. It is folded in half lengthwise and sits astride the edge of the centre: one half shows in front, the other behind.</p>`"
+ ],
+ [
+  "`<p>Le centre arrive tel que le chapitre 3 l’a laissé : coutures faites, noms et traits de craie encore visibles.</p><p>Pars du coin en haut à gauche. Pose le bord rentré de devant sur le <strong>repère jaune</strong> du haut, à 1 cm du bord du centre : c’est le rectangle vérifié à la fin du chapitre 3. Ne fixe que la face avant.</p>`",
+  "`<p>The centre arrives as chapter 3 left it: seams done, names and chalk lines still visible.</p><p>Start from the top left corner. Lay the turned-in front edge on the top <strong>yellow guide line</strong>, 1 cm from the edge of the centre: it is the rectangle checked at the end of chapter 3. Fix the front face only.</p>`"
+ ],
+ [
+  "`<p>À chaque coin, la bande tourne à l’équerre. Les <strong>8 cm</strong> d’angle disparaissent dans le pli : 4 cm filent jusqu’au bord extérieur, 4 cm reviennent, et un triangle se replie dessous, à 45°. Le repère suivant de la bande retombe ainsi sur le coin du rectangle jaune.</p><p>Ordre : haut, droite, bas, gauche. Le dernier angle, en haut à gauche, se ferme avec les deux bouts de la bande.</p>`",
+  "`<p>At each corner, the strip turns at a right angle. The <strong>8 cm</strong> of the corner disappear into the fold: 4 cm run to the outer edge, 4 cm come back, and a triangle folds underneath, at 45°. The next mark on the strip thus falls on the corner of the yellow rectangle.</p><p>Order: top, right, bottom, left. The last corner, top left, is closed with the two ends of the strip.</p>`"
+ ],
+ [
+  "\"Bord intérieur du cadre = le repère jaune : 27,5 × 16,5\"",
+  "\"Inner edge of the frame = the yellow guide line: 27.5 × 16.5\""
+ ],
+ [
+  "`<p>Une fois la face avant cousue, les traits de craie ont fini de servir : brosse-les. Ils n’apparaissent plus dans la suite.</p>`",
+  "`<p>Once the front face is sewn, the chalk lines have done their work: brush them off. They no longer appear in what follows.</p>`"
  ]
 ]

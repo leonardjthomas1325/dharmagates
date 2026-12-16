@@ -66,6 +66,7 @@ JS = [
  ('const PINNAME={N:"N",U:"H",D:"B",L:"G",R:"D",P:"P",E:"F"};', 'const PINNAME={N:"K",U:"T",D:"B",L:"L",R:"R",P:"P",E:"E"};'),
  ('[["N",2.15,2.85],["H",3.2,.85],["B",3.2,3.8],["G",1.05,2.3],["D",8.5,2.3],["P",6,.45],["F",8.05,3.75]]', '[["K",2.15,2.85],["T",3.2,.85],["B",3.2,3.8],["L",1.05,2.3],["R",8.5,2.3],["P",6,.45],["E",8.05,3.75]]'),
  ('lab=String(m[0]).replace(".",",")', 'lab=String(m[0])'),
+ ('const nf=v=>String(v).replace(".",",");', 'const nf=v=>String(v);'),
 ]
 WORDS = {'"Reprendre"': '"Resume"', '"Suivant"': '"Next"', '"Précédent"': '"Previous"', '"bretelle"': '"strap"',
          '"1re"': '"1st"', '"2e"': '"2nd"', '"angle"': '"corner"', '"fin"': '"end"', '"ourlet"': '"hem"',
